@@ -1,5 +1,6 @@
 import {Composition} from 'remotion';
 import {LongVideo} from './LongVideo';
+import {TechCheck} from './scenes/TechCheck';
 import {GlyphTest} from './scenes/GlyphTest';
 
 export const FPS = 30;
@@ -18,5 +19,6 @@ export const Root: React.FC = () => (
     defaultProps={{vid: 'VID_001', text: 'Test'}}
   />
   <Composition id="GlyphTest" component={GlyphTest} width={WIDTH} height={HEIGHT} fps={FPS} durationInFrames={1} />
+  <Composition id="TechCheck" component={TechCheck} width={WIDTH} height={HEIGHT} fps={FPS} durationInFrames={60} />
   </>
 );

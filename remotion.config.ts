@@ -6,3 +6,4 @@ const CHROMIUM = '/opt/pw-browsers/chromium';
 if (fs.existsSync(CHROMIUM)) Config.setBrowserExecutable(CHROMIUM);
 Config.setVideoImageFormat('jpeg');
 Config.setPublicDir('public');
+Config.setChromiumOpenGlRenderer('swangle'); // GPU yok: yazılım WebGL (ANGLE+SwiftShader)
