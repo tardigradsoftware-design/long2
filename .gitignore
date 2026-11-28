@@ -9,3 +9,5 @@ audio/raw
 .env
 audio/*.mp3
 audio/*.wav
+work/SHOWCASE/
+work/_setup/

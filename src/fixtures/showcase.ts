@@ -22,7 +22,8 @@ const S = [
   'Abone ol ve sonraki videoya geç.', // s17 cta
 ];
 export const showcaseAlignment = syntheticAlignment('SHOWCASE', S, 30, 0.42, 0.5);
-const sc = (id: string, kind: any, from: string, to: string, props: any, extra: any = {}) => ({id, kind, from, to, props, sfx: [], emphasize: [], ...extra});
+const AUTO: Record<string, any[]> = {data: [{at: 'start', name: 'tick'}], problem: [{at: 'start', name: 'blip'}], solution: [{at: 'start', name: 'chime'}], reveal: [{at: 'start', name: 'thud'}], mockup: [{at: 'w2', name: 'click'}]};
+const sc = (id: string, kind: any, from: string, to: string, props: any, extra: any = {}) => ({id, kind, from, to, props, sfx: [...(extra.transition ? [{at: 'start', name: 'whoosh', gain: 0.8}] : []), ...(AUTO[kind] ?? [])], emphasize: [], ...extra});
 export const showcasePlan: Plan = {
   id: 'SHOWCASE', style: 'premium', format: {width: 1920, height: 1080, fps: 30}, subtitles: {enabled: true, wordsPerPage: 6, box: true},
   scenes: [

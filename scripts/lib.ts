@@ -11,6 +11,7 @@ export const writeJson = (f: string, d: unknown) => {
   fs.writeFileSync(f, JSON.stringify(d, null, 2));
 };
 export const normId = (s: string) => {
+  if (/^(SHOWCASE|TEST_\d+)$/i.test(s)) return s.toUpperCase(); // altyapı testi kimlikleri
   const m = /(\d{1,3})/.exec(s);
   if (!m) throw new Error(`Geçersiz ID: ${s}`);
   return `VID_${m[1].padStart(3, '0')}`;

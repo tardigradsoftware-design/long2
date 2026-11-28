@@ -13,7 +13,9 @@
     "publish": "tsx scripts/publish.ts",
     "make": "tsx scripts/make.ts",
     "typecheck": "tsc",
-    "stills": "tsx scripts/stills.ts"
+    "stills": "tsx scripts/stills.ts",
+    "analyze": "tsx scripts/analyze-audio.ts",
+    "mix": "tsx scripts/mix.ts"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.9",

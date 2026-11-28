@@ -1,0 +1,750 @@
+{
+  "id": "VID_001",
+  "style": "infographic",
+  "topic": "Şu an e-Devlet’te adına bekleyen ama haberin",
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "subtitles": {
+    "enabled": true,
+    "wordsPerPage": 7,
+    "box": true
+  },
+  "scenes": [
+    {
+      "id": "sc01",
+      "kind": "open",
+      "from": "s1",
+      "to": "s1",
+      "props": {
+        "title": "Şu an e-Devlet’te adına bekleyen ama haberin",
+        "kicker": "_todo: 1-3 kelimelik üst başlık"
+      },
+      "emphasize": [
+        "zamanaşımına"
+      ],
+      "sfx": [],
+      "_text": "Şu an e-Devlet’te adına bekleyen ama haberin olmadığı için zamanaşımına uğrayıp devlete devredilmek üzere",
+      "camera": {
+        "move": "push"
+      }
+    },
+    {
+      "id": "sc02",
+      "kind": "illustration",
+      "from": "s2",
+      "to": "s2",
+      "props": {
+        "illustration": "coins",
+        "title": "Üstelik çoğu kişi sadece"
+      },
+      "emphasize": [],
+      "sfx": [
+        {
+          "at": "start",
+          "name": "whoosh",
+          "gain": 0.8
+        }
+      ],
+      "_text": "Üstelik çoğu kişi sadece tek bir ekrana bakıp çıktığı için asıl büyük birikimleri ve",
+      "camera": {
+        "move": "drift"
+      },
+      "transition": {
+        "name": "wipe",
+        "frames": 14
+      }
+    },
+    {
+      "id": "sc03",
+      "kind": "kinetic",
+      "from": "s3",
+      "to": "s3",
+      "props": {},
+      "emphasize": [],
+      "sfx": [
+        {
+          "at": "start",
+          "name": "whoosh",
+          "gain": 0.8
+        }
+      ],
+      "_text": "Şimdi üç farklı kaynağı tek seferde tarayıp bu paraları doğrudan kendi IBAN’ına nasıl çekeceğine",
+      "camera": {
+        "move": "pull"
+      },
+      "transition": {
+        "name": "slice",
+        "frames": 14
+      }
+    },
+    {
+      "id": "sc04",
+      "kind": "minimal",
+      "from": "s4",
+      "to": "s4",
+      "props": {
+        "title": "İlk hamle, SGK şahıs ödemelerini kontrol etmek"
+      },
+      "emphasize": [
+        "SGK"
+      ],
+      "sfx": [
+        {
+          "at": "start",
+          "name": "whoosh",
+          "gain": 0.8
+        }
+      ],
+      "_text": "İlk hamle, SGK şahıs ödemelerini kontrol etmek",
+      "camera": {
+        "move": "panRight"
+      },
+      "transition": {
+        "name": "shapeWipe",
+        "frames": 14
+      }
+    },
+    {
+      "id": "sc05",
+      "kind": "mockup",
+      "from": "s5",
+      "to": "s5",
+      "props": {
+        "url": "portal.ornek.gov",
+        "query": "_todo",
+        "title": "_todo: ekran başlığı",
+        "rows": [],
+        "_todo": "rows: 2-3 örnek satır {a,b,tag}"
+      },
+      "emphasize": [
+        "TC"
+      ],
+      "sfx": [
+        {
+          "at": "start",
+          "name": "whoosh",
+          "gain": 0.8
+        },
+        {
+          "at": "w3",
+          "name": "click"
+        }
+      ],
+      "_text": "Tarayıcıdan veya mobil uygulamadan e-Devlet’e T.C. kimlik numaran ve şifrenle giriş yap",
+      "camera": {
+        "move": "push"
+      },
+      "transition": {
+        "name": "wipe",
+        "frames": 14
+      }
+    },
+    {
+      "id": "sc06",
+      "kind": "mockup",
+      "from": "s6",
+      "to": "s6",
+      "props": {
+        "url": "portal.ornek.gov",
+        "query": "Şahıs Ödemeleri Sorgulama",
+        "title": "_todo: ekran başlığı",
+        "rows": [],
+        "_todo": "rows: 2-3 örnek satır {a,b,tag}"
+      },
+      "emphasize": [],
+      "sfx": [
+        {
+          "at": "start",
+          "name": "whoosh",
+          "gain": 0.8
+        },
+        {
+          "at": "w3",
+          "name": "click"
+        }
+      ],
+      "_text": "Üstteki arama çubuğuna Şahıs Ödemeleri Sorgulama yaz ve Sosyal Güvenlik Kurumu’na ait hizmete tıkla",
+      "camera": {
+        "move": "panLeft"
+      },
+      "transition": {
+        "name": "slice",
+        "frames": 14
+      }
+    },
+    {
+      "id": "sc07",
+      "kind": "kinetic",
+      "from": "s7",
+      "to": "s7",
+      "props": {},
+      "emphasize": [],
+      "sfx": [
+        {
+          "at": "start",
+          "name": "whoosh",
+          "gain": 0.8
+        }
+      ],
+      "_text": "Açılan tabloda rapor parası, emzirme ödeneği, yol gideri, cenaze yardımı veya fazla prim iadesi",
+      "camera": {
+        "move": "push"
+      },
+      "transition": {
+        "name": "shapeWipe",
+        "frames": 14
+      }
+    },
+    {
+      "id": "sc08",
+      "kind": "minimal",
+      "from": "s8",
+      "to": "s8",
+      "props": {
+        "title": "Hemen ardından, eski işyerlerinden kalan otomatik bireysel emeklilik birikimlerini"
+      },
+      "emphasize": [
+        "Hemen"
+      ],
+      "sfx": [
+        {
+          "at": "start",
+          "name": "whoosh",
+          "gain": 0.8
+        }
+      ],
+      "_text": "Hemen ardından, eski işyerlerinden kalan otomatik bireysel emeklilik birikimlerini taramak",
+      "camera": {
+        "move": "drift"
+      },
+      "transition": {
+        "name": "wipe",
+        "frames": 14
+      }
+    },
+    {
+      "id": "sc09",
+      "kind": "mockup",
+      "from": "s9",
+      "to": "s9",
+      "props": {
+        "url": "portal.ornek.gov",
+        "query": "dön, Bireysel Emeklilik ve Otomatik Katılım Sistemlerinde Devlet Katkısı ve Birikim Sorgulama",
+        "title": "_todo: ekran başlığı",
+        "rows": [],
+        "_todo": "rows: 2-3 örnek satır {a,b,tag}"
+      },
+      "emphasize": [],
+      "sfx": [
+        {
+          "at": "start",
+          "name": "whoosh",
+          "gain": 0.8
+        },
+        {
+          "at": "w3",
+          "name": "click"
+        }
+      ],
+      "_text": "Tekrar arama çubuğuna dön, Bireysel Emeklilik ve Otomatik Katılım Sistemlerinde Devlet Katkısı ve Birikim",
+      "camera": {
+        "move": "pull"
+      },
+      "transition": {
+        "name": "slice",
+        "frames": 14
+      }
+    },
+    {
+      "id": "sc10",
+      "kind": "illustration",
+      "from": "s10",
+      "to": "s10",
+      "props": {
+        "illustration": "coins",
+        "title": "Geçmişte çalıştığın firmaların senin"
+      },
+      "emphasize": [
+        "BES"
+      ],
+      "sfx": [
+        {
+          "at": "start",
+          "name": "whoosh",
+          "gain": 0.8
+        }
+      ],
+      "_text": "Geçmişte çalıştığın firmaların senin adına kesip unuttuğun otomatik BES fonlarını ve şirket adını buradan",
+      "camera": {
+        "move": "panRight"
+      },
+      "transition": {
+        "name": "shapeWipe",
+        "frames": 14
+      }
+    },
+    {
+      "id": "sc11",
+      "kind": "kinetic",
+      "from": "s11",
+      "to": "s11",
+      "props": {},
+      "emphasize": [
+        "binlerce"
+      ],
+      "sfx": [
+        {
+          "at": "start",
+          "name": "whoosh",
+          "gain": 0.8
+        }
+      ],
+      "_text": "Çoğu kişi benim adıma ne para kalmış olabilir ki deyip bu iki ekranı açmadan",
+      "camera": {
+        "move": "push"
+      },
+      "transition": {
+        "name": "wipe",
+        "frames": 14
+      }
+    },
+    {
+      "id": "sc12",
+      "kind": "problem",
+      "from": "s12",
+      "to": "s13",
+      "props": {
+        "title": "Şimdi üçüncü ve en çok",
+        "illustration": "hourglass"
+      },
+      "emphasize": [
+        "zamanaşımına"
+      ],
+      "sfx": [
+        {
+          "at": "start",
+          "name": "whoosh",
+          "gain": 0.8
+        }
+      ],
+      "_text": "Şimdi üçüncü ve en çok unutulan banka ekranına geçiyoruz. Sıradaki hamle, zamanaşımına uğrayan banka",
+      "camera": {
+        "move": "panLeft"
+      },
+      "transition": {
+        "name": "slice",
+        "frames": 14
+      }
+    },
+    {
+      "id": "sc13",
+      "kind": "mockup",
+      "from": "s14",
+      "to": "s14",
+      "props": {
+        "url": "portal.ornek.gov",
+        "query": "Mevduat ve Katılım Fonu Zamanaşımı Sorgulama",
+        "title": "_todo: ekran başlığı",
+        "rows": [],
+        "_todo": "rows: 2-3 örnek satır {a,b,tag}"
+      },
+      "emphasize": [
+        "Zamanaşımı"
+      ],
+      "sfx": [
+        {
+          "at": "start",
+          "name": "whoosh",
+          "gain": 0.8
+        },
+        {
+          "at": "w3",
+          "name": "click"
+        }
+      ],
+      "_text": "Arama çubuğuna Mevduat ve Katılım Fonu Zamanaşımı Sorgulama yaz",
+      "camera": {
+        "move": "push"
+      },
+      "transition": {
+        "name": "shapeWipe",
+        "frames": 14
+      }
+    },
+    {
+      "id": "sc14",
+      "kind": "illustration",
+      "from": "s15",
+      "to": "s15",
+      "props": {
+        "illustration": "coins",
+        "title": "Son on yıldır işlem"
+      },
+      "emphasize": [],
+      "sfx": [
+        {
+          "at": "start",
+          "name": "whoosh",
+          "gain": 0.8
+        }
+      ],
+      "_text": "Son on yıldır işlem yapmadığın eski bir maaş ya da öğrenci hesabında unutulan para",
+      "camera": {
+        "move": "drift"
+      },
+      "transition": {
+        "name": "wipe",
+        "frames": 14
+      }
+    },
+    {
+      "id": "sc15",
+      "kind": "kinetic",
+      "from": "s16",
+      "to": "s16",
+      "props": {},
+      "emphasize": [
+        "SGK",
+        "BES"
+      ],
+      "sfx": [
+        {
+          "at": "start",
+          "name": "whoosh",
+          "gain": 0.8
+        }
+      ],
+      "_text": "Senin e-Devlet taramanda hiç beklemediğin bir SGK veya BES bakiyesi çıktı mı",
+      "camera": {
+        "move": "pull"
+      },
+      "transition": {
+        "name": "slice",
+        "frames": 14
+      }
+    },
+    {
+      "id": "sc16",
+      "kind": "minimal",
+      "from": "s17",
+      "to": "s17",
+      "props": {
+        "title": "Çıktıysa aşağıya yaz, herkes kontrol etmenin ne kadar kritik"
+      },
+      "emphasize": [
+        "kritik"
+      ],
+      "sfx": [
+        {
+          "at": "start",
+          "name": "whoosh",
+          "gain": 0.8
+        }
+      ],
+      "_text": "Çıktıysa aşağıya yaz, herkes kontrol etmenin ne kadar kritik olduğunu görsün",
+      "camera": {
+        "move": "panRight"
+      },
+      "transition": {
+        "name": "shapeWipe",
+        "frames": 14
+      }
+    },
+    {
+      "id": "sc17",
+      "kind": "kinetic",
+      "from": "s18",
+      "to": "s18",
+      "props": {},
+      "emphasize": [
+        "SGK"
+      ],
+      "sfx": [
+        {
+          "at": "start",
+          "name": "whoosh",
+          "gain": 0.8
+        }
+      ],
+      "_text": "Atlamaman gereken detay, SGK ödemelerini otomatik olarak banka hesabına bağlamak",
+      "camera": {
+        "move": "push"
+      },
+      "transition": {
+        "name": "wipe",
+        "frames": 14
+      }
+    },
+    {
+      "id": "sc18",
+      "kind": "mockup",
+      "from": "s19",
+      "to": "s19",
+      "props": {
+        "url": "portal.ornek.gov",
+        "query": "Şahıs Ödemeleri Banka Hesabı Tanımlama",
+        "title": "_todo: ekran başlığı",
+        "rows": [],
+        "_todo": "rows: 2-3 örnek satır {a,b,tag}"
+      },
+      "emphasize": [
+        "TL",
+        "IBAN"
+      ],
+      "sfx": [
+        {
+          "at": "start",
+          "name": "whoosh",
+          "gain": 0.8
+        },
+        {
+          "at": "w3",
+          "name": "click"
+        }
+      ],
+      "_text": "Arama çubuğuna Şahıs Ödemeleri Banka Hesabı Tanımlama yaz, Yeni Hesap Ekle butonuna bas, sadece",
+      "camera": {
+        "move": "panLeft"
+      },
+      "transition": {
+        "name": "slice",
+        "frames": 14
+      }
+    },
+    {
+      "id": "sc19",
+      "kind": "solution",
+      "from": "s20",
+      "to": "s20",
+      "props": {
+        "title": "Böylece PTT şubelerinde sıra beklemeden",
+        "items": [
+          "_todo",
+          "_todo",
+          "_todo"
+        ]
+      },
+      "emphasize": [
+        "PTT"
+      ],
+      "sfx": [
+        {
+          "at": "start",
+          "name": "whoosh",
+          "gain": 0.8
+        }
+      ],
+      "_text": "Böylece PTT şubelerinde sıra beklemeden biriken tüm ödemeler doğrudan hesabına aktarılır",
+      "camera": {
+        "move": "push"
+      },
+      "transition": {
+        "name": "shapeWipe",
+        "frames": 14
+      }
+    },
+    {
+      "id": "sc20",
+      "kind": "minimal",
+      "from": "s21",
+      "to": "s21",
+      "props": {
+        "title": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm"
+      },
+      "emphasize": [
+        "kritik"
+      ],
+      "sfx": [
+        {
+          "at": "start",
+          "name": "whoosh",
+          "gain": 0.8
+        }
+      ],
+      "_text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek",
+      "camera": {
+        "move": "drift"
+      },
+      "transition": {
+        "name": "wipe",
+        "frames": 14
+      }
+    },
+    {
+      "id": "sc21",
+      "kind": "kinetic",
+      "from": "s22",
+      "to": "s22",
+      "props": {},
+      "emphasize": [
+        "IBAN"
+      ],
+      "sfx": [
+        {
+          "at": "start",
+          "name": "whoosh",
+          "gain": 0.8
+        }
+      ],
+      "_text": "Ekranda gördüğün üç sorgulama ekranı ve IBAN tanımlama özet kartının ekran görüntüsünü alıp yılda",
+      "camera": {
+        "move": "pull"
+      },
+      "transition": {
+        "name": "slice",
+        "frames": 14
+      }
+    },
+    {
+      "id": "sc22",
+      "kind": "minimal",
+      "from": "s23",
+      "to": "s23",
+      "props": {
+        "title": "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda"
+      },
+      "emphasize": [],
+      "sfx": [
+        {
+          "at": "start",
+          "name": "whoosh",
+          "gain": 0.8
+        }
+      ],
+      "_text": "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol",
+      "camera": {
+        "move": "panRight"
+      },
+      "transition": {
+        "name": "shapeWipe",
+        "frames": 14
+      }
+    },
+    {
+      "id": "sc23",
+      "kind": "solution",
+      "from": "s24",
+      "to": "s25",
+      "props": {
+        "title": "Peki ekranda ödeme görünüyor ama",
+        "items": [
+          "_todo",
+          "_todo",
+          "_todo"
+        ]
+      },
+      "emphasize": [],
+      "sfx": [
+        {
+          "at": "start",
+          "name": "whoosh",
+          "gain": 0.8
+        }
+      ],
+      "_text": "Peki ekranda ödeme görünüyor ama PTT’ye aktarıldı ya da kuruma iade edildi yazıyorsa paranı",
+      "camera": {
+        "move": "push"
+      },
+      "transition": {
+        "name": "wipe",
+        "frames": 14
+      }
+    },
+    {
+      "id": "sc24",
+      "kind": "minimal",
+      "from": "s26",
+      "to": "s26",
+      "props": {
+        "title": "Ekranda ödemen PTT’ye aktarıldı veya kuruma iade edildi görünüyorsa,"
+      },
+      "emphasize": [
+        "PTT",
+        "SGK"
+      ],
+      "sfx": [
+        {
+          "at": "start",
+          "name": "whoosh",
+          "gain": 0.8
+        }
+      ],
+      "_text": "Ekranda ödemen PTT’ye aktarıldı veya kuruma iade edildi görünüyorsa, nüfus cüzdanınla PTT şubesine gidip",
+      "camera": {
+        "move": "panLeft"
+      },
+      "transition": {
+        "name": "slice",
+        "frames": 14
+      }
+    },
+    {
+      "id": "sc25",
+      "kind": "data",
+      "from": "s27",
+      "to": "s27",
+      "props": {
+        "variant": "counter",
+        "value": 5,
+        "suffix": "",
+        "decimals": 0,
+        "label": "_todo: kısa etiket"
+      },
+      "emphasize": [
+        "IBAN",
+        "5",
+        "15"
+      ],
+      "sfx": [
+        {
+          "at": "start",
+          "name": "whoosh",
+          "gain": 0.8
+        }
+      ],
+      "_text": "Süreç net işler: IBAN tanımladığın gün sistem güncellenir, mevcut şahıs ödemeleri genellikle 5 ila",
+      "camera": {
+        "move": "push"
+      },
+      "transition": {
+        "name": "shapeWipe",
+        "frames": 14
+      }
+    },
+    {
+      "id": "sc26",
+      "kind": "cta",
+      "from": "s28",
+      "to": "s28",
+      "props": {
+        "title": "Devamı için",
+        "button": "ABONE OL",
+        "endScreen": true
+      },
+      "emphasize": [
+        "unutma"
+      ],
+      "sfx": [
+        {
+          "at": "start",
+          "name": "whoosh",
+          "gain": 0.8
+        }
+      ],
+      "_text": "Haklarını koruyan ve tek kuruşunu sistemde bırakmayan yeni rehberler için abone olmayı unutma",
+      "camera": {
+        "move": "drift"
+      },
+      "transition": {
+        "name": "wipe",
+        "frames": 14
+      }
+    }
+  ],
+  "endScreen": {
+    "id": null
+  }
+}
