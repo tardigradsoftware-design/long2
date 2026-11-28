@@ -1,0 +1,117 @@
+{
+  "id": "VID_008",
+  "endScreenId": "VID_006",
+  "text": "Garantili cihazın bozuldu, yetkili servis önüne 'kullanıcı hatası' yazıp yüksek tamir faturası çıkardı. 6502 sayılı Tüketici Kanunu’nun ilk altı ay kuralı, ispat yükünü tamamen satıcının sırtına yüklüyor. Tek kuruş tamir parası ödemeden cihazını sıfırıyla değiştirmenin veya paranı geri almanın yolu burada. Öncelikle, ilk altı ay ispat yükü kuralını bilmek. Ürünü teslim aldığın tarihten itibaren ilk altı ay içinde ortaya çıkan arızalarda kanun, kusurun satış anında var olduğunu kabul eder. Yani cihazı senin bozduğunu satıcı teknik olarak kanıtlamak zorundadır; ispat yükü tüketiciye yüklenemez. Bunun yanında, ücret onayı vermeden servis belgesini teslim almak. Servis senden ücretli tamir onayı istediğinde kesinlikle onay verme. Ürünü teslim alırken üzerinde cihaz seri numarası, başvuru tarihi, arıza açıklaması ve Kullanıcı Hatası ifadesi yazılı imzalı teknik servis formunu ve alış faturanı mutlaka sakla. Yetkili servis sana bu arıza kullanıcı hatası, tamir ücretini ödemeden cihazı yapmayız derse vereceğin net cevap şu: İlk altı ayda ispat yükü sizdedir, ücret onayı vermiyorum, kaşeli servis raporunuzu teslim edin. Şimdi kanunun sana verdiği dört güçlü seçimlik hakka geçiyoruz. Gelelim asıl kısma, dört seçimlik hakkından en avantajlısını seçmek. Kanuna göre sadece ücretsiz onarımı beklemek zorunda değilsin; ürünün ayıpsız sıfır misli ile değişimini ya da ödediğin fatura bedelinin iadesini doğrudan seçme hakkın vardır. Sana da garantili telefon, bilgisayar veya beyaz eşya için kullanıcı hatası denilip yüksek tamir faturası çıkarıldı mı? Hangi markada yaşadığını aşağıya yaz, herkes bilsin. Bir diğer önemli nokta, e-Devlet Tüketici Hakem Heyeti başvurusu yapmak. e-Devlet’te Tüketici Hakem Heyetlerine Başvuru yazıp uygulamaya gir, Yeni Başvuru’ya tıkla. Faturandaki satıcı vergi numarasını gir, tutarı yaz ve talep türü olarak Ayıpsız Misli ile Değişim veya Bedel İadesi seç. Açıklama kutusuna ürünün ilk altı ayda arızalandığını, 6502 sayılı kanun madde 10 gereği ispat yükünün satıcıda olduğunu yazıp fatura ve servis formunu PDF olarak yükle. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. Başvuru belgelerini ve 6 ay kuralını unutmamak için ekrandaki garanti hakları özet kartının ekran görüntüsünü alabilirsin. Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol. Peki hakem heyeti sürecinde bilirkişi ücretini kim öder ve karar sonrası satıcı direnirse ne yapılır? Son olarak, ücretsiz bilirkişi incelemesi ve icra. Heyet cihazı tarafsız bilirkişiye ücretsiz inceletir; lehine karar çıktığında satıcı uymazsa kararla birlikte doğrudan icra takibi başlatıp hakkını alırsın. Süreç takvimi nettir: e-Devlet TÜBİS başvurusu sonrası ücretsiz bilirkişi incelemesi yapılır ve ortalama 2 ila 4 ay içinde sıfır ürün değişimi veya tam para iadesi kararı kesinleşir. Yetkili servisin kullanıcı hatası bahanesini e-Devlet Tüketici Hakem Heyeti ile nasıl bozacağını gördün; aynı ücretsiz ekranı kullanarak bankanın her yıl kestiği kredi kartı aidatlarını da geriye dönük 10 yıla kadar nakit geri alabilirsin. Ekrandaki videoda tam başvuru adımlarını anlattım, hemen oradan devam et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Garantili cihazın bozuldu, yetkili servis önüne 'kullanıcı hatası' yazıp yüksek tamir faturası çıkardı."
+    },
+    {
+      "i": "s2",
+      "t": "6502 sayılı Tüketici Kanunu’nun ilk altı ay kuralı, ispat yükünü tamamen satıcının sırtına yüklüyor."
+    },
+    {
+      "i": "s3",
+      "t": "Tek kuruş tamir parası ödemeden cihazını sıfırıyla değiştirmenin veya paranı geri almanın yolu burada."
+    },
+    {
+      "i": "s4",
+      "t": "Öncelikle, ilk altı ay ispat yükü kuralını bilmek."
+    },
+    {
+      "i": "s5",
+      "t": "Ürünü teslim aldığın tarihten itibaren ilk altı ay içinde ortaya çıkan arızalarda kanun, kusurun satış anında var olduğunu kabul eder."
+    },
+    {
+      "i": "s6",
+      "t": "Yani cihazı senin bozduğunu satıcı teknik olarak kanıtlamak zorundadır; ispat yükü tüketiciye yüklenemez."
+    },
+    {
+      "i": "s7",
+      "t": "Bunun yanında, ücret onayı vermeden servis belgesini teslim almak."
+    },
+    {
+      "i": "s8",
+      "t": "Servis senden ücretli tamir onayı istediğinde kesinlikle onay verme."
+    },
+    {
+      "i": "s9",
+      "t": "Ürünü teslim alırken üzerinde cihaz seri numarası, başvuru tarihi, arıza açıklaması ve Kullanıcı Hatası ifadesi yazılı imzalı teknik servis formunu ve alış faturanı mutlaka sakla."
+    },
+    {
+      "i": "s10",
+      "t": "Yetkili servis sana bu arıza kullanıcı hatası, tamir ücretini ödemeden cihazı yapmayız derse vereceğin net cevap şu: İlk altı ayda ispat yükü sizdedir, ücret onayı vermiyorum, kaşeli servis raporunuzu teslim edin."
+    },
+    {
+      "i": "s11",
+      "t": "Şimdi kanunun sana verdiği dört güçlü seçimlik hakka geçiyoruz."
+    },
+    {
+      "i": "s12",
+      "t": "Gelelim asıl kısma, dört seçimlik hakkından en avantajlısını seçmek."
+    },
+    {
+      "i": "s13",
+      "t": "Kanuna göre sadece ücretsiz onarımı beklemek zorunda değilsin; ürünün ayıpsız sıfır misli ile değişimini ya da ödediğin fatura bedelinin iadesini doğrudan seçme hakkın vardır."
+    },
+    {
+      "i": "s14",
+      "t": "Sana da garantili telefon, bilgisayar veya beyaz eşya için kullanıcı hatası denilip yüksek tamir faturası çıkarıldı mı?"
+    },
+    {
+      "i": "s15",
+      "t": "Hangi markada yaşadığını aşağıya yaz, herkes bilsin."
+    },
+    {
+      "i": "s16",
+      "t": "Bir diğer önemli nokta, e-Devlet Tüketici Hakem Heyeti başvurusu yapmak. e-Devlet’te Tüketici Hakem Heyetlerine Başvuru yazıp uygulamaya gir, Yeni Başvuru’ya tıkla."
+    },
+    {
+      "i": "s17",
+      "t": "Faturandaki satıcı vergi numarasını gir, tutarı yaz ve talep türü olarak Ayıpsız Misli ile Değişim veya Bedel İadesi seç."
+    },
+    {
+      "i": "s18",
+      "t": "Açıklama kutusuna ürünün ilk altı ayda arızalandığını, 6502 sayılı kanun madde 10 gereği ispat yükünün satıcıda olduğunu yazıp fatura ve servis formunu PDF olarak yükle."
+    },
+    {
+      "i": "s19",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s20",
+      "t": "Başvuru belgelerini ve 6 ay kuralını unutmamak için ekrandaki garanti hakları özet kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s21",
+      "t": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol."
+    },
+    {
+      "i": "s22",
+      "t": "Peki hakem heyeti sürecinde bilirkişi ücretini kim öder ve karar sonrası satıcı direnirse ne yapılır?"
+    },
+    {
+      "i": "s23",
+      "t": "Son olarak, ücretsiz bilirkişi incelemesi ve icra."
+    },
+    {
+      "i": "s24",
+      "t": "Heyet cihazı tarafsız bilirkişiye ücretsiz inceletir; lehine karar çıktığında satıcı uymazsa kararla birlikte doğrudan icra takibi başlatıp hakkını alırsın."
+    },
+    {
+      "i": "s25",
+      "t": "Süreç takvimi nettir: e-Devlet TÜBİS başvurusu sonrası ücretsiz bilirkişi incelemesi yapılır ve ortalama 2 ila 4 ay içinde sıfır ürün değişimi veya tam para iadesi kararı kesinleşir."
+    },
+    {
+      "i": "s26",
+      "t": "Yetkili servisin kullanıcı hatası bahanesini e-Devlet Tüketici Hakem Heyeti ile nasıl bozacağını gördün; aynı ücretsiz ekranı kullanarak bankanın her yıl kestiği kredi kartı aidatlarını da geriye dönük 10 yıla kadar nakit geri alabilirsin."
+    },
+    {
+      "i": "s27",
+      "t": "Ekrandaki videoda tam başvuru adımlarını anlattım, hemen oradan devam et."
+    }
+  ],
+  "hook": "Garantili cihazın bozuldu, yetkili servis önüne 'kullanıcı hatası' yazıp yüksek tamir faturası çıkardı. 6502 sayılı Tüketici Kanunu’nun ilk altı ay kuralı, ispat yükünü tamamen satıcının sırtına yüklüyor.",
+  "titleShort": "Garantili cihazın bozuldu, yetkili servis önüne 'kullanıcı"
+}

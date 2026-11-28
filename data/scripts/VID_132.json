@@ -1,0 +1,101 @@
+{
+  "id": "VID_132",
+  "endScreenId": "VID_078",
+  "text": "Biletin ve check-in kaydın olduğu halde uçak fazla bilet satıldığı yani overbooking olduğu için kapıda bırakıldın. Dikkat: Kapıda sana uzatılan küçük uçuş kuponunu imzaladığın saniye gönüllü feragat tuzağına düşer ve 600 Euro’ya kadar nakit tazminat hakkını yakarsın. İlk aşamada, 'gönüllü feragat' tuzağına düşmemek. Kapı görevlisi sana küçük bir hediye kuponu veya mil teklif edip gönüllü vazgeçme formu imzalatırsa yasal nakit tazminat hakkından vazgeçmiş olursun; teklif yetersizse kesinlikle gönüllü olmadığını belirt. Ardından, uçağa kabul edilmeme yazısı al. Bankodaki görevliden SHY-Yolcu Yönetmeliği gereği iraden dışında uçağa alınmadığını belirten resmi 'Denied Boarding' yani Uçağa Kabul Edilmeme Belgesi’ni mutlaka imzalı olarak al. Kapı görevlisi sana uçak dolu, bir sonraki sefere alacağız, şu 50 Euro’luk uçuş kuponunu imzala derse vereceğin net cevap şu: Gönüllü feragat etmiyorum ve kupon kabul etmiyorum, resmi uçağa kabul edilmeme belgemle nakit tazminat hakkımı istiyorum. Şimdi anında doğan nakit tazminat tutarlarına geçiyoruz. Hemen peşinden, anında doğan nakit tazminat tutarını bil. Mesafeye göre iç hatlarda 100 Euro, 1500 km’ye kadar dış hatlarda 250 Euro, 3500 km’ye kadar 400 Euro ve daha uzun uçuşlarda 600 Euro karşılığı TL nakit tazminatı kupon yerine doğrudan banka hesabına isteme hakkın vardır. Senin de biletin olduğu halde uçak fazla bilet satıldığı için kapıda bırakıldığın bir yolculuk oldu mu? Hangi havayolunda yaşadığını aşağıya yaz. Kritik kontrol, aynı anda ücretsiz bilet ve konaklama hakkın saklıdır. Tazminata ek olarak havayolu seni ya en erken başka bir uçuşla hatta gerekirse rakip havayoluyla ücretsiz göndermek ya da bilet paranı tam iade etmek, bekleme süresinde yemek, transfer ve otel masrafını eksiksiz karşılamak zorundadır. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. Overbooking 100-600 Euro tablosunu unutmamak için ekrandaki yolcu hakları kartının ekran görüntüsünü alabilirsin. Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol. Havayolu 30 gün içinde nakit ödemeni yapmazsa hangi ücretsiz e-Devlet ekranından paranı alacaksın? Ve son olarak, ödeme yapılmazsa SHGM’ye başvur. Aldığın belge ve biniş kartınla önce havayolu web sitesinden talep aç, 30 gün içinde ödenmezse e-Devlet Sivil Havacılık Genel Müdürlüğü Yolcu Hakları ekranından ücretsiz şikayetle paranı al. Süreç takvimi nettir: Overbooking anında otel ve yeni bilet anında sağlanır; 600 Euro’ya kadar nakit tazminatı havayolu 30 günde yatırmazsa SHGM ve TÜBİS üzerinden kesin olarak tahsil edilir. Uçak dolu yani overbooking durumunda 600 Euro’ya kadar nakit tazminat ve otel hakkını öğrendin; bindiğin uçuşun sonunda ise valizin kırık çıkarsa veya kaybolursa bagaj salonundan dışarı adım atmadan yapman gereken tek bir kritik hamle vardır. Ekrandaki videoda kayıp ve hasarlı bagaj tazminatını anlattım, hemen izle.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Biletin ve check-in kaydın olduğu halde uçak fazla bilet satıldığı yani overbooking olduğu için kapıda bırakıldın."
+    },
+    {
+      "i": "s2",
+      "t": "Dikkat: Kapıda sana uzatılan küçük uçuş kuponunu imzaladığın saniye gönüllü feragat tuzağına düşer ve 600 Euro’ya kadar nakit tazminat hakkını yakarsın."
+    },
+    {
+      "i": "s3",
+      "t": "İlk aşamada, 'gönüllü feragat' tuzağına düşmemek."
+    },
+    {
+      "i": "s4",
+      "t": "Kapı görevlisi sana küçük bir hediye kuponu veya mil teklif edip gönüllü vazgeçme formu imzalatırsa yasal nakit tazminat hakkından vazgeçmiş olursun; teklif yetersizse kesinlikle gönüllü olmadığını belirt."
+    },
+    {
+      "i": "s5",
+      "t": "Ardından, uçağa kabul edilmeme yazısı al."
+    },
+    {
+      "i": "s6",
+      "t": "Bankodaki görevliden SHY-Yolcu Yönetmeliği gereği iraden dışında uçağa alınmadığını belirten resmi 'Denied Boarding' yani Uçağa Kabul Edilmeme Belgesi’ni mutlaka imzalı olarak al."
+    },
+    {
+      "i": "s7",
+      "t": "Kapı görevlisi sana uçak dolu, bir sonraki sefere alacağız, şu 50 Euro’luk uçuş kuponunu imzala derse vereceğin net cevap şu: Gönüllü feragat etmiyorum ve kupon kabul etmiyorum, resmi uçağa kabul edilmeme belgemle nakit tazminat hakkımı istiyorum."
+    },
+    {
+      "i": "s8",
+      "t": "Şimdi anında doğan nakit tazminat tutarlarına geçiyoruz."
+    },
+    {
+      "i": "s9",
+      "t": "Hemen peşinden, anında doğan nakit tazminat tutarını bil."
+    },
+    {
+      "i": "s10",
+      "t": "Mesafeye göre iç hatlarda 100 Euro, 1500 km’ye kadar dış hatlarda 250 Euro, 3500 km’ye kadar 400 Euro ve daha uzun uçuşlarda 600 Euro karşılığı TL nakit tazminatı kupon yerine doğrudan banka hesabına isteme hakkın vardır."
+    },
+    {
+      "i": "s11",
+      "t": "Senin de biletin olduğu halde uçak fazla bilet satıldığı için kapıda bırakıldığın bir yolculuk oldu mu?"
+    },
+    {
+      "i": "s12",
+      "t": "Hangi havayolunda yaşadığını aşağıya yaz."
+    },
+    {
+      "i": "s13",
+      "t": "Kritik kontrol, aynı anda ücretsiz bilet ve konaklama hakkın saklıdır."
+    },
+    {
+      "i": "s14",
+      "t": "Tazminata ek olarak havayolu seni ya en erken başka bir uçuşla hatta gerekirse rakip havayoluyla ücretsiz göndermek ya da bilet paranı tam iade etmek, bekleme süresinde yemek, transfer ve otel masrafını eksiksiz karşılamak zorundadır."
+    },
+    {
+      "i": "s15",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s16",
+      "t": "Overbooking 100-600 Euro tablosunu unutmamak için ekrandaki yolcu hakları kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s17",
+      "t": "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol."
+    },
+    {
+      "i": "s18",
+      "t": "Havayolu 30 gün içinde nakit ödemeni yapmazsa hangi ücretsiz e-Devlet ekranından paranı alacaksın?"
+    },
+    {
+      "i": "s19",
+      "t": "Ve son olarak, ödeme yapılmazsa SHGM’ye başvur."
+    },
+    {
+      "i": "s20",
+      "t": "Aldığın belge ve biniş kartınla önce havayolu web sitesinden talep aç, 30 gün içinde ödenmezse e-Devlet Sivil Havacılık Genel Müdürlüğü Yolcu Hakları ekranından ücretsiz şikayetle paranı al."
+    },
+    {
+      "i": "s21",
+      "t": "Süreç takvimi nettir: Overbooking anında otel ve yeni bilet anında sağlanır; 600 Euro’ya kadar nakit tazminatı havayolu 30 günde yatırmazsa SHGM ve TÜBİS üzerinden kesin olarak tahsil edilir."
+    },
+    {
+      "i": "s22",
+      "t": "Uçak dolu yani overbooking durumunda 600 Euro’ya kadar nakit tazminat ve otel hakkını öğrendin; bindiğin uçuşun sonunda ise valizin kırık çıkarsa veya kaybolursa bagaj salonundan dışarı adım atmadan yapman gereken tek bir kritik hamle vardır."
+    },
+    {
+      "i": "s23",
+      "t": "Ekrandaki videoda kayıp ve hasarlı bagaj tazminatını anlattım, hemen izle."
+    }
+  ],
+  "hook": "Biletin ve check-in kaydın olduğu halde uçak fazla bilet satıldığı yani overbooking olduğu için kapıda bırakıldın. Dikkat: Kapıda sana uzatılan küçük uçuş kuponunu imzaladığın saniye gönüllü feragat tuzağına düşer ve 600 Euro’ya kadar nakit tazminat hakkını yakarsın.",
+  "titleShort": "Biletin ve check-in kaydın olduğu halde uçak"
+}

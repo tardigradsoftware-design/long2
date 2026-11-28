@@ -1,0 +1,109 @@
+{
+  "id": "VID_137",
+  "endScreenId": "VID_048",
+  "text": "Belediye çukurunda, çökmüş rögar kapağında veya işaretsiz kazı alanında lastiğin yarıldıysa ya da jantın kırıldıysa masrafı cebinden ödeme. Ama çukura düşüp doğrudan lastikçiye giden sürücüler polis tutanağını almadığı için tüm tazminat hakkını yol kenarında bırakıyor. İlk nokta, olay yerinden ayrılmadan 112’yi arayıp tutanak tutturmak. En kritik adım budur: Aracı hemen tamirciye çekme. Çukurun derinliğini, yolun uyarı levhasız halini, aracının plakasını ve patlayan lastiği ya da hasarlı jantı aynı karede tarihli fotoğraf ve videoya al. Ardından 112’yi arayıp trafik polisinin olay yerine gelerek Maddi Hasarlı Trafik Kazası ve Yol Kusuru Tespit Tutanağı düzenlemesini sağla. İkinci nokta, yolun kime ait olduğunu tespit etmek. Ara sokaklar ilçe belediyesine, ana caddeler ve bulvarlar büyükşehir belediyesine, şehirlerarası devlet yolları ise Karayolları Genel Müdürlüğü’ne aittir; rögar veya su kazısıysa il su idaresi sorumludur. Belediye hattı sana yoldaki çukura hızla girmişsin, şoför hatası, bizim sorumluluğumuz yok derse vereceğin net cevap şu: Yolda uyarı levhası yoktu, olay yeri polis tutanağım ve yetkili servis hasar faturam hazır, hizmet kusuru gereği yazılı tazminat başvurumu yapıyorum. Şimdi yetkili servis faturası adımına geçiyoruz. Üçüncü nokta, yetkili servisten fatura ve çekici makbuzu al. Aracını çekiciyle servise götürdüğünde çekici faturasını ve lastik-jant-alt takım tamir faturasını mutlaka kendi adına kestir. Senin de belediye çukurunda veya açık rögar kapağında lastiğin, jantın ya da ön takımın kırıldığı oldu mu? Masrafı belediyeden alabildin mi, aşağıya yaz. Dördüncü nokta, 1 yıl içinde idareye yazılı tazminat başvurusu yap. İdari Yargılama Usulü Kanunu gereği olaydan itibaren en geç 1 yıl içinde sorumlu belediyenin veya kurumun yazı işlerine tutanak, fotoğraflar, ruhsat, faturalar ve IBAN bilgini ekleyerek tazminat dilekçesi verip evrak kayıt numarası al. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. 1 yıl başvuru ve polis tutanağı şartını unutmamak için ekrandaki yol kusuru kartının ekran görüntüsünü alabilirsin. Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol. İdare 30 gün içinde ödeme yapmaz veya talebini reddederse kaç gün içinde hangi mahkemeye başvuracaksın? Son nokta, 30 gün içinde reddedilirse İdare Mahkemesi. İdare 30 gün içinde ödeme yapmazsa veya reddederse 60 gün içinde İdare Mahkemesi’nde Tam Yargı Davası açarak tüm masrafını ve değer kaybını yasal faiziyle alırsın. Süreç takvimi kesindir: Hasar tarihinden itibaren 1 yıl içinde idareye yazılı başvurulur; 30 gün içinde ödeme yapılmaz veya ret gelirse 60 gün içinde İdare Mahkemesi’nde tam yargı davası açılır. Belediye çukuru veya açık rögar kapağında kırılan jant ve lastik hasarını hizmet kusuruyla belediyeden almayı öğrendin; aracına hasar yolda değil de ücretli otoparkta, valede veya oto yıkamada verildiyse yine masraf sende kalmaz. Ekrandaki videoda otopark ve vale tazminatı alma yolunu anlattım, hemen izle.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Belediye çukurunda, çökmüş rögar kapağında veya işaretsiz kazı alanında lastiğin yarıldıysa ya da jantın kırıldıysa masrafı cebinden ödeme."
+    },
+    {
+      "i": "s2",
+      "t": "Ama çukura düşüp doğrudan lastikçiye giden sürücüler polis tutanağını almadığı için tüm tazminat hakkını yol kenarında bırakıyor."
+    },
+    {
+      "i": "s3",
+      "t": "İlk nokta, olay yerinden ayrılmadan 112’yi arayıp tutanak tutturmak."
+    },
+    {
+      "i": "s4",
+      "t": "En kritik adım budur: Aracı hemen tamirciye çekme."
+    },
+    {
+      "i": "s5",
+      "t": "Çukurun derinliğini, yolun uyarı levhasız halini, aracının plakasını ve patlayan lastiği ya da hasarlı jantı aynı karede tarihli fotoğraf ve videoya al."
+    },
+    {
+      "i": "s6",
+      "t": "Ardından 112’yi arayıp trafik polisinin olay yerine gelerek Maddi Hasarlı Trafik Kazası ve Yol Kusuru Tespit Tutanağı düzenlemesini sağla."
+    },
+    {
+      "i": "s7",
+      "t": "İkinci nokta, yolun kime ait olduğunu tespit etmek."
+    },
+    {
+      "i": "s8",
+      "t": "Ara sokaklar ilçe belediyesine, ana caddeler ve bulvarlar büyükşehir belediyesine, şehirlerarası devlet yolları ise Karayolları Genel Müdürlüğü’ne aittir; rögar veya su kazısıysa il su idaresi sorumludur."
+    },
+    {
+      "i": "s9",
+      "t": "Belediye hattı sana yoldaki çukura hızla girmişsin, şoför hatası, bizim sorumluluğumuz yok derse vereceğin net cevap şu: Yolda uyarı levhası yoktu, olay yeri polis tutanağım ve yetkili servis hasar faturam hazır, hizmet kusuru gereği yazılı tazminat başvurumu yapıyorum."
+    },
+    {
+      "i": "s10",
+      "t": "Şimdi yetkili servis faturası adımına geçiyoruz."
+    },
+    {
+      "i": "s11",
+      "t": "Üçüncü nokta, yetkili servisten fatura ve çekici makbuzu al."
+    },
+    {
+      "i": "s12",
+      "t": "Aracını çekiciyle servise götürdüğünde çekici faturasını ve lastik-jant-alt takım tamir faturasını mutlaka kendi adına kestir."
+    },
+    {
+      "i": "s13",
+      "t": "Senin de belediye çukurunda veya açık rögar kapağında lastiğin, jantın ya da ön takımın kırıldığı oldu mu?"
+    },
+    {
+      "i": "s14",
+      "t": "Masrafı belediyeden alabildin mi, aşağıya yaz."
+    },
+    {
+      "i": "s15",
+      "t": "Dördüncü nokta, 1 yıl içinde idareye yazılı tazminat başvurusu yap."
+    },
+    {
+      "i": "s16",
+      "t": "İdari Yargılama Usulü Kanunu gereği olaydan itibaren en geç 1 yıl içinde sorumlu belediyenin veya kurumun yazı işlerine tutanak, fotoğraflar, ruhsat, faturalar ve IBAN bilgini ekleyerek tazminat dilekçesi verip evrak kayıt numarası al."
+    },
+    {
+      "i": "s17",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s18",
+      "t": "1 yıl başvuru ve polis tutanağı şartını unutmamak için ekrandaki yol kusuru kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s19",
+      "t": "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol."
+    },
+    {
+      "i": "s20",
+      "t": "İdare 30 gün içinde ödeme yapmaz veya talebini reddederse kaç gün içinde hangi mahkemeye başvuracaksın?"
+    },
+    {
+      "i": "s21",
+      "t": "Son nokta, 30 gün içinde reddedilirse İdare Mahkemesi."
+    },
+    {
+      "i": "s22",
+      "t": "İdare 30 gün içinde ödeme yapmazsa veya reddederse 60 gün içinde İdare Mahkemesi’nde Tam Yargı Davası açarak tüm masrafını ve değer kaybını yasal faiziyle alırsın."
+    },
+    {
+      "i": "s23",
+      "t": "Süreç takvimi kesindir: Hasar tarihinden itibaren 1 yıl içinde idareye yazılı başvurulur; 30 gün içinde ödeme yapılmaz veya ret gelirse 60 gün içinde İdare Mahkemesi’nde tam yargı davası açılır."
+    },
+    {
+      "i": "s24",
+      "t": "Belediye çukuru veya açık rögar kapağında kırılan jant ve lastik hasarını hizmet kusuruyla belediyeden almayı öğrendin; aracına hasar yolda değil de ücretli otoparkta, valede veya oto yıkamada verildiyse yine masraf sende kalmaz."
+    },
+    {
+      "i": "s25",
+      "t": "Ekrandaki videoda otopark ve vale tazminatı alma yolunu anlattım, hemen izle."
+    }
+  ],
+  "hook": "Belediye çukurunda, çökmüş rögar kapağında veya işaretsiz kazı alanında lastiğin yarıldıysa ya da jantın kırıldıysa masrafı cebinden ödeme. Ama çukura düşüp doğrudan lastikçiye giden sürücüler polis tutanağını almadığı için tüm tazminat hakkını yol kenarında bırakıyor.",
+  "titleShort": "Belediye çukurunda, çökmüş rögar kapağında veya işaretsiz"
+}

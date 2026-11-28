@@ -1,0 +1,113 @@
+{
+  "id": "VID_013",
+  "endScreenId": "VID_008",
+  "text": "İnternetten aldığın ürüne 'kutusu açıldı, jelatini söküldü, iade alamayız' diyen satıcı açıkça kanunu çiğniyor. Mesafeli Satışlar Yönetmeliği’ndeki 14 günlük koşulsuz cayma hakkını kullanırken satıcıların en sık sığındığı hijyen istisnası tuzağını baştan bozalım. İlk hamle, cayma hakkının istisnalarını kontrol etmek. Ürünü teslim aldığın günden itibaren 14 gün içinde hiçbir sebep göstermeden iade edebilirsin. İç giyim, küpe, kulak içi kulaklık, tek kullanımlık kozmetik ve kişiye özel üretilen ürünler hariç; elektronik, giyim veya ev eşyasını kontrol etmek için kutusunu açmak iade hakkını asla bitirmez. Hemen ardından, 14 gün dolmadan platform üzerinden resmi talep açmak. Süreyi kaçırmamak için alışveriş yaptığın e-ticaret sitesindeki Siparişlerim ekranından İade Talebi Oluştur butonuna bas ve kargo iade kodunu al. Ürünü kargoya vermeden önce hasarsız olduğunu gösteren fotoğraf çek ve kargo teslim fişini sakla. Satıcı sana ürünün kutusunu ve jelatinini açmışsınız, hijyen veya yeniden satılamaz gerekçesiyle iade alamayız derse vereceğin net cevap şu: Yasal inceleme hakkımı kullandım, 14 gün içinde koşulsuz cayma hakkım vardır, ret kararınızı yazılı iletin. Şimdi kanıt dosyasını hazırlamaya geçiyoruz. Sıradaki hamle, satıcı reddederse kanıtları toplamak. Satıcı ambalaj açıldı bahanesiyle ürünü sana geri gönderirse, platformdaki ret mesajının, sipariş detayının ve e-faturanın ekran görüntülerini PDF yap. Senin de kutusunu açtığın için iadesi reddedilen bir internet alışverişin oldu mu? Hangi sitede veya üründe yaşadığını aşağıya yaz, herkes satıcı bahanelerini görsün. Atlamaman gereken detay, e-Devlet Tüketici Hakem Heyeti başvurusu yapmak. e-Devlet arama çubuğuna Tüketici Hakem Heyetlerine Başvuru yaz, Uygulamaya Git ve Yeni Başvuru’ya tıkla. Faturandaki satıcı vergi numarasını gir, uyuşmazlık tutarını yaz, talep türüne Bedel İadesi seç. Açıklamaya teslim tarihinden itibaren 14 gün içinde 6502 sayılı kanun gereği cayma hakkını kullandığını ve kutu açılımının inceleme amaçlı olduğunu yazıp tüm belgeleri yükle. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. 14 gün cayma adımlarını ve istisnaları unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin. Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol. Peki hakem heyeti lehine karar verdikten sonra satıcı hala paranı yatırmazsa ne yapacaksın? Son aşamada, karar sonrası süreç. Başvuru tamamen ücretsizdir; karar lehine çıktığında satıcı 15 gün içinde paranı iade etmezse kararla doğrudan icra takibi başlatıp faiziyle tahsil edersin. Süreç takvimi nettir: Satıcı cayma bildiriminden itibaren 14 gün içinde paranı iade etmek zorundadır; direnirse e-Devlet hakem heyeti ortalama 2 ila 4 ayda paranı kesin olarak geri aldırır. İnternet alışverişinde kutusu açılan ürünü 14 günde nasıl iade edeceğini öğrendin; eğer ürün 14 günü geçtikten sonra bozulur ve yetkili servis kullanıcı hatası diyerek seni geri çevirirse 6 ay kuralı devreye girer. Ekrandaki videoda sıfır ürün değişimi ve para iadesi alma yolunu gösteriyorum, oradan devam et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "İnternetten aldığın ürüne 'kutusu açıldı, jelatini söküldü, iade alamayız' diyen satıcı açıkça kanunu çiğniyor."
+    },
+    {
+      "i": "s2",
+      "t": "Mesafeli Satışlar Yönetmeliği’ndeki 14 günlük koşulsuz cayma hakkını kullanırken satıcıların en sık sığındığı hijyen istisnası tuzağını baştan bozalım."
+    },
+    {
+      "i": "s3",
+      "t": "İlk hamle, cayma hakkının istisnalarını kontrol etmek."
+    },
+    {
+      "i": "s4",
+      "t": "Ürünü teslim aldığın günden itibaren 14 gün içinde hiçbir sebep göstermeden iade edebilirsin."
+    },
+    {
+      "i": "s5",
+      "t": "İç giyim, küpe, kulak içi kulaklık, tek kullanımlık kozmetik ve kişiye özel üretilen ürünler hariç; elektronik, giyim veya ev eşyasını kontrol etmek için kutusunu açmak iade hakkını asla bitirmez."
+    },
+    {
+      "i": "s6",
+      "t": "Hemen ardından, 14 gün dolmadan platform üzerinden resmi talep açmak."
+    },
+    {
+      "i": "s7",
+      "t": "Süreyi kaçırmamak için alışveriş yaptığın e-ticaret sitesindeki Siparişlerim ekranından İade Talebi Oluştur butonuna bas ve kargo iade kodunu al."
+    },
+    {
+      "i": "s8",
+      "t": "Ürünü kargoya vermeden önce hasarsız olduğunu gösteren fotoğraf çek ve kargo teslim fişini sakla."
+    },
+    {
+      "i": "s9",
+      "t": "Satıcı sana ürünün kutusunu ve jelatinini açmışsınız, hijyen veya yeniden satılamaz gerekçesiyle iade alamayız derse vereceğin net cevap şu: Yasal inceleme hakkımı kullandım, 14 gün içinde koşulsuz cayma hakkım vardır, ret kararınızı yazılı iletin."
+    },
+    {
+      "i": "s10",
+      "t": "Şimdi kanıt dosyasını hazırlamaya geçiyoruz."
+    },
+    {
+      "i": "s11",
+      "t": "Sıradaki hamle, satıcı reddederse kanıtları toplamak."
+    },
+    {
+      "i": "s12",
+      "t": "Satıcı ambalaj açıldı bahanesiyle ürünü sana geri gönderirse, platformdaki ret mesajının, sipariş detayının ve e-faturanın ekran görüntülerini PDF yap."
+    },
+    {
+      "i": "s13",
+      "t": "Senin de kutusunu açtığın için iadesi reddedilen bir internet alışverişin oldu mu?"
+    },
+    {
+      "i": "s14",
+      "t": "Hangi sitede veya üründe yaşadığını aşağıya yaz, herkes satıcı bahanelerini görsün."
+    },
+    {
+      "i": "s15",
+      "t": "Atlamaman gereken detay, e-Devlet Tüketici Hakem Heyeti başvurusu yapmak. e-Devlet arama çubuğuna Tüketici Hakem Heyetlerine Başvuru yaz, Uygulamaya Git ve Yeni Başvuru’ya tıkla."
+    },
+    {
+      "i": "s16",
+      "t": "Faturandaki satıcı vergi numarasını gir, uyuşmazlık tutarını yaz, talep türüne Bedel İadesi seç."
+    },
+    {
+      "i": "s17",
+      "t": "Açıklamaya teslim tarihinden itibaren 14 gün içinde 6502 sayılı kanun gereği cayma hakkını kullandığını ve kutu açılımının inceleme amaçlı olduğunu yazıp tüm belgeleri yükle."
+    },
+    {
+      "i": "s18",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s19",
+      "t": "14 gün cayma adımlarını ve istisnaları unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s20",
+      "t": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol."
+    },
+    {
+      "i": "s21",
+      "t": "Peki hakem heyeti lehine karar verdikten sonra satıcı hala paranı yatırmazsa ne yapacaksın?"
+    },
+    {
+      "i": "s22",
+      "t": "Son aşamada, karar sonrası süreç."
+    },
+    {
+      "i": "s23",
+      "t": "Başvuru tamamen ücretsizdir; karar lehine çıktığında satıcı 15 gün içinde paranı iade etmezse kararla doğrudan icra takibi başlatıp faiziyle tahsil edersin."
+    },
+    {
+      "i": "s24",
+      "t": "Süreç takvimi nettir: Satıcı cayma bildiriminden itibaren 14 gün içinde paranı iade etmek zorundadır; direnirse e-Devlet hakem heyeti ortalama 2 ila 4 ayda paranı kesin olarak geri aldırır."
+    },
+    {
+      "i": "s25",
+      "t": "İnternet alışverişinde kutusu açılan ürünü 14 günde nasıl iade edeceğini öğrendin; eğer ürün 14 günü geçtikten sonra bozulur ve yetkili servis kullanıcı hatası diyerek seni geri çevirirse 6 ay kuralı devreye girer."
+    },
+    {
+      "i": "s26",
+      "t": "Ekrandaki videoda sıfır ürün değişimi ve para iadesi alma yolunu gösteriyorum, oradan devam et."
+    }
+  ],
+  "hook": "İnternetten aldığın ürüne 'kutusu açıldı, jelatini söküldü, iade alamayız' diyen satıcı açıkça kanunu çiğniyor. Mesafeli Satışlar Yönetmeliği’ndeki 14 günlük koşulsuz cayma hakkını kullanırken satıcıların en sık sığındığı hijyen istisnası tuzağını baştan bozalım.",
+  "titleShort": "İnternetten aldığın ürüne 'kutusu açıldı, jelatini söküldü,"
+}

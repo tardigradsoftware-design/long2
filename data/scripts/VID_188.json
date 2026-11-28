@@ -1,0 +1,105 @@
+{
+  "id": "VID_188",
+  "endScreenId": "VID_095",
+  "text": "MHRS’de boş randevu göremeyince sayfayı kapatıp haftalarca beklemek yerine Talep Oluştur sistemini ve saat 10.00 penceresini kullananlar iptal edilen kontenjanlara ilk sıradan yerleşiyor. 15 gün ceza yemeden randevu yakalamanın taktiklerine hemen geçelim. Öncelikle, randevu bulamadığında mutlaka 'Talep Oluştur' butonunu kullan. İstediğin poliklinikte boş gün görünmüyorsa sayfadan çıkma; ekrandaki Talep Oluştur seçeneğine basıp hastane ve branş tercihini kaydet. Sistem başka bir hasta randevusunu iptal ettiği saniye veya yeni hekim cetveli açıldığında önceliği talep sırasına verir ve telefonuna SMS gönderir. Bunun yanında, her gün saat 10.00 ve 16.00 kuralını bil. Yeni poliklinik cetvelleri ve bir gün önceden onaylanmadığı için otomatik iptal edilen randevular genellikle sabah 10.00 ile akşam 20.00 sonrası sisteme düşer; bu saatlerde kontrol etmek başarı oranını katlar. Çoğu hasta MHRS’de boş randevu göremeyince sayfayı kapatıp haftalarca denemeyi bırakıyor; oysa Talep Oluştur özelliğini açıp saat 10.00 penceresini takip edenler iptal edilen randevuları ilk saniyede yakalıyor. Şimdi 15 gün ceza yememen için hayati Onaylı Randevu kuralına geçiyoruz. Gelelim asıl kısma, Onaylı Randevu kuralıyla 15 gün ceza yeme. Randevu tarihinden bir önceki gün saat 20.00’ye kadar MHRS uygulamasından, web sitesinden veya Alo 182’den Randevumu Onaylıyorum butonuna basman şarttır; onaylamazsan randevun düşer, onaylayıp gitmezsen aynı branştan tam 15 gün boyunca yeni randevu alamazsın. Sen MHRS’de en çok hangi branşta randevu bulmakta zorlanıyorsun? Aile hekimi öncelikli kontenjanını daha önce denedin mi, aşağıya yaz. Bir diğer önemli nokta, 65 yaş üstü ve kanser hastalarına onay muafiyeti. 65 yaş üstü vatandaşlar ile kanser hastaları onay zorunluluğundan tamamen muaftır; onay vermeseler de randevuları iptal edilmez. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. Saat 10.00-20.00 kuralını ve Talep Oluştur adımını unutmamak için ekrandaki MHRS kartının ekran görüntüsünü alabilirsin. Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol. MHRS’de hiç boş gün görünmeyen bir branş için kendi aile hekiminden hangi özel kontenjanı isteyebilirsin? Son olarak, aile hekiminden MHRS öncelikli kontenjan iste. Kendi aile hekimine muayene olduğunda doktorun gerekli görürse aile hekimlerine özel ayrılan MHRS kontenjanından sana doğrudan hastane randevusu açabilir. Sistem kuralı nettir: Randevudan bir gün önce saat 20.00’ye kadar onay veya iptal yaptığında asla 15 gün ceza yemezsin; boş gün yoksa aile hekimin kendi özel MHRS kontenjanından seni doğrudan yönlendirebilir. MHRS’de Talep Oluştur özelliği, saat 10.00 kuralı, aile hekimi kontenjanı ve 15 gün ceza yememe yollarını öğrendin; randevunu alıp hastaneye gittiğinde sağlık verilerinin gizliliğini kilitlemek, hekim seçmek ve tıbbi dosyanı almak için de e-Nabız haklarını bilmelisin. Ekrandaki videoda hasta hakları ve e-Nabız kilidini anlattım, hemen izle.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "MHRS’de boş randevu göremeyince sayfayı kapatıp haftalarca beklemek yerine Talep Oluştur sistemini ve saat 10.00 penceresini kullananlar iptal edilen kontenjanlara ilk sıradan yerleşiyor."
+    },
+    {
+      "i": "s2",
+      "t": "15 gün ceza yemeden randevu yakalamanın taktiklerine hemen geçelim."
+    },
+    {
+      "i": "s3",
+      "t": "Öncelikle, randevu bulamadığında mutlaka 'Talep Oluştur' butonunu kullan."
+    },
+    {
+      "i": "s4",
+      "t": "İstediğin poliklinikte boş gün görünmüyorsa sayfadan çıkma; ekrandaki Talep Oluştur seçeneğine basıp hastane ve branş tercihini kaydet."
+    },
+    {
+      "i": "s5",
+      "t": "Sistem başka bir hasta randevusunu iptal ettiği saniye veya yeni hekim cetveli açıldığında önceliği talep sırasına verir ve telefonuna SMS gönderir."
+    },
+    {
+      "i": "s6",
+      "t": "Bunun yanında, her gün saat 10.00 ve 16.00 kuralını bil."
+    },
+    {
+      "i": "s7",
+      "t": "Yeni poliklinik cetvelleri ve bir gün önceden onaylanmadığı için otomatik iptal edilen randevular genellikle sabah 10.00 ile akşam 20.00 sonrası sisteme düşer; bu saatlerde kontrol etmek başarı oranını katlar."
+    },
+    {
+      "i": "s8",
+      "t": "Çoğu hasta MHRS’de boş randevu göremeyince sayfayı kapatıp haftalarca denemeyi bırakıyor; oysa Talep Oluştur özelliğini açıp saat 10.00 penceresini takip edenler iptal edilen randevuları ilk saniyede yakalıyor."
+    },
+    {
+      "i": "s9",
+      "t": "Şimdi 15 gün ceza yememen için hayati Onaylı Randevu kuralına geçiyoruz."
+    },
+    {
+      "i": "s10",
+      "t": "Gelelim asıl kısma, Onaylı Randevu kuralıyla 15 gün ceza yeme."
+    },
+    {
+      "i": "s11",
+      "t": "Randevu tarihinden bir önceki gün saat 20.00’ye kadar MHRS uygulamasından, web sitesinden veya Alo 182’den Randevumu Onaylıyorum butonuna basman şarttır; onaylamazsan randevun düşer, onaylayıp gitmezsen aynı branştan tam 15 gün boyunca yeni randevu alamazsın."
+    },
+    {
+      "i": "s12",
+      "t": "Sen MHRS’de en çok hangi branşta randevu bulmakta zorlanıyorsun?"
+    },
+    {
+      "i": "s13",
+      "t": "Aile hekimi öncelikli kontenjanını daha önce denedin mi, aşağıya yaz."
+    },
+    {
+      "i": "s14",
+      "t": "Bir diğer önemli nokta, 65 yaş üstü ve kanser hastalarına onay muafiyeti."
+    },
+    {
+      "i": "s15",
+      "t": "65 yaş üstü vatandaşlar ile kanser hastaları onay zorunluluğundan tamamen muaftır; onay vermeseler de randevuları iptal edilmez."
+    },
+    {
+      "i": "s16",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s17",
+      "t": "Saat 10.00-20.00 kuralını ve Talep Oluştur adımını unutmamak için ekrandaki MHRS kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s18",
+      "t": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol."
+    },
+    {
+      "i": "s19",
+      "t": "MHRS’de hiç boş gün görünmeyen bir branş için kendi aile hekiminden hangi özel kontenjanı isteyebilirsin?"
+    },
+    {
+      "i": "s20",
+      "t": "Son olarak, aile hekiminden MHRS öncelikli kontenjan iste."
+    },
+    {
+      "i": "s21",
+      "t": "Kendi aile hekimine muayene olduğunda doktorun gerekli görürse aile hekimlerine özel ayrılan MHRS kontenjanından sana doğrudan hastane randevusu açabilir."
+    },
+    {
+      "i": "s22",
+      "t": "Sistem kuralı nettir: Randevudan bir gün önce saat 20.00’ye kadar onay veya iptal yaptığında asla 15 gün ceza yemezsin; boş gün yoksa aile hekimin kendi özel MHRS kontenjanından seni doğrudan yönlendirebilir."
+    },
+    {
+      "i": "s23",
+      "t": "MHRS’de Talep Oluştur özelliği, saat 10.00 kuralı, aile hekimi kontenjanı ve 15 gün ceza yememe yollarını öğrendin; randevunu alıp hastaneye gittiğinde sağlık verilerinin gizliliğini kilitlemek, hekim seçmek ve tıbbi dosyanı almak için de e-Nabız haklarını bilmelisin."
+    },
+    {
+      "i": "s24",
+      "t": "Ekrandaki videoda hasta hakları ve e-Nabız kilidini anlattım, hemen izle."
+    }
+  ],
+  "hook": "MHRS’de boş randevu göremeyince sayfayı kapatıp haftalarca beklemek yerine Talep Oluştur sistemini ve saat 10.00 penceresini kullananlar iptal edilen kontenjanlara ilk sıradan yerleşiyor. 15 gün ceza yemeden randevu yakalamanın taktiklerine hemen geçelim.",
+  "titleShort": "MHRS’de boş randevu göremeyince sayfayı kapatıp haftalarca"
+}

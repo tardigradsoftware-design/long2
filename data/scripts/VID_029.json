@@ -1,0 +1,113 @@
+{
+  "id": "VID_029",
+  "endScreenId": "VID_015",
+  "text": "Sahte bir alışveriş sitesine, yatırım uygulamasına ya da kendini polis-savcı tanıtan dolandırıcılara para gönderdiysen ilk 24 saat her şeydir. Çoğu mağdur karakolda sıraya girip saat kaybettiği için para başka hesaplara uçuyor; oysa dilekçeye ekleyeceğin tek bir bloke talebi her şeyi değiştirebilir. İlk nokta, ilk beş dakikada banka dolandırıcılık masasını aramak. Ödemeyi yaptığın bankanın çağrı merkezini hemen ara, sesli yanıtta kayıp-çalıntı veya dolandırıcılık menüsüne bağlan. EFT veya FAST yaptıysan karşı bankaya acil şüpheli işlem ve bloke uyarısı geçilmesini iste. Kredi kartıyla ödeme yaptıysan aynı telefonda kartını iptal ettirip harcama itirazı yani chargeback kaydı açtır. İkinci nokta, dolandırıcı silmeden tüm dijital delilleri dondurmak. Dolandırıcılar parayı aldıktan kısa süre sonra mesajları ve sahte sayfayı siler. WhatsApp ve Telegram sohbetlerini baştan sona ekran videosuna al, sahte sitenin tam web adresini, arayan numaraları, parayı attığın IBAN ile hesap sahibinin adını ve banka dekontu PDF’lerini tek klasöre kaydet. Dolandırıcı seni tekrar arayıp işleminiz askıda kaldı, parayı kurtarmak için şu kodu söyleyin derse telefonu anında kapat; ikinci kez para kurtarma vaadi her zaman ikinci soygundur. Şimdi karakolda zaman kaybetmeden doğrudan doğru resmi mercie başvurma adımına geçiyoruz. Üçüncü nokta, karakol yerine doğrudan Savcılığa veya Siber Suçlara gitmek. Aynı gün tüm çıktılar ve USB ya da CD’deki kayıtlarla en yakın Cumhuriyet Başsavcılığı’na veya emniyetin Siber Suçlarla Mücadele Şubesi’ne git. Senin veya çevrendeki birinin karşısına en çok hangi dolandırıcılık yöntemi çıktı? Aşağıya yaz, diğer izleyiciler de bu yeni tuzakları önceden tanısın. Dördüncü nokta, dilekçende acil bloke talebini mutlaka yazmak. Suç duyurusu dilekçende paranın aktarıldığı IBAN numaralarını tek tek yazıp Paranın başka hesaplara aktarılmasını önlemek için ilgili banka hesaplarına ivedi şekilde tedbiren bloke konulmasını talep ediyorum cümlesini mutlaka ekle. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. İlk 24 saat acil eylem sırasını unutmamak için ekrandaki kontrol kartının ekran görüntüsünü alabilirsin. Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol. Olaydan sonra mağdurları ikinci kez tuzağa düşüren en tehlikeli reklam oyunu nedir? Son nokta, ikinci dolandırıcılık tuzağına sakın düşmemek. İnternette dolandırılan paranızı 24 saatte kurtarırız diyen sahte hacker veya sahte hukuk reklamlarına asla güvenip yeniden para gönderme; süreci yalnızca savcılık dosya numaranla UYAP’tan takip et. Süreç takvimi saatlerle ölçülür: İlk 24 saat içinde bankaya uyarı ve savcılığa tedbirli bloke talebi verildiğinde, karşı hesaptaki para çekilmeden dondurulma ihtimali en yüksek seviyeye çıkar. Dolandırıcılık sonrası ilk 24 saatte paranı kurtarma planını artık biliyorsun; yeni nesil dolandırıcılar ise artık sadece sahte site kurmuyor, yapay zeka ile yakınlarının sesini 3 saniyede klonlayıp acil para istiyor. Ekrandaki videoda aileni koruyacak tek güvenlik protokolünü anlattım, mutlaka izle.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Sahte bir alışveriş sitesine, yatırım uygulamasına ya da kendini polis-savcı tanıtan dolandırıcılara para gönderdiysen ilk 24 saat her şeydir."
+    },
+    {
+      "i": "s2",
+      "t": "Çoğu mağdur karakolda sıraya girip saat kaybettiği için para başka hesaplara uçuyor; oysa dilekçeye ekleyeceğin tek bir bloke talebi her şeyi değiştirebilir."
+    },
+    {
+      "i": "s3",
+      "t": "İlk nokta, ilk beş dakikada banka dolandırıcılık masasını aramak."
+    },
+    {
+      "i": "s4",
+      "t": "Ödemeyi yaptığın bankanın çağrı merkezini hemen ara, sesli yanıtta kayıp-çalıntı veya dolandırıcılık menüsüne bağlan."
+    },
+    {
+      "i": "s5",
+      "t": "EFT veya FAST yaptıysan karşı bankaya acil şüpheli işlem ve bloke uyarısı geçilmesini iste."
+    },
+    {
+      "i": "s6",
+      "t": "Kredi kartıyla ödeme yaptıysan aynı telefonda kartını iptal ettirip harcama itirazı yani chargeback kaydı açtır."
+    },
+    {
+      "i": "s7",
+      "t": "İkinci nokta, dolandırıcı silmeden tüm dijital delilleri dondurmak."
+    },
+    {
+      "i": "s8",
+      "t": "Dolandırıcılar parayı aldıktan kısa süre sonra mesajları ve sahte sayfayı siler."
+    },
+    {
+      "i": "s9",
+      "t": "WhatsApp ve Telegram sohbetlerini baştan sona ekran videosuna al, sahte sitenin tam web adresini, arayan numaraları, parayı attığın IBAN ile hesap sahibinin adını ve banka dekontu PDF’lerini tek klasöre kaydet."
+    },
+    {
+      "i": "s10",
+      "t": "Dolandırıcı seni tekrar arayıp işleminiz askıda kaldı, parayı kurtarmak için şu kodu söyleyin derse telefonu anında kapat; ikinci kez para kurtarma vaadi her zaman ikinci soygundur."
+    },
+    {
+      "i": "s11",
+      "t": "Şimdi karakolda zaman kaybetmeden doğrudan doğru resmi mercie başvurma adımına geçiyoruz."
+    },
+    {
+      "i": "s12",
+      "t": "Üçüncü nokta, karakol yerine doğrudan Savcılığa veya Siber Suçlara gitmek."
+    },
+    {
+      "i": "s13",
+      "t": "Aynı gün tüm çıktılar ve USB ya da CD’deki kayıtlarla en yakın Cumhuriyet Başsavcılığı’na veya emniyetin Siber Suçlarla Mücadele Şubesi’ne git."
+    },
+    {
+      "i": "s14",
+      "t": "Senin veya çevrendeki birinin karşısına en çok hangi dolandırıcılık yöntemi çıktı?"
+    },
+    {
+      "i": "s15",
+      "t": "Aşağıya yaz, diğer izleyiciler de bu yeni tuzakları önceden tanısın."
+    },
+    {
+      "i": "s16",
+      "t": "Dördüncü nokta, dilekçende acil bloke talebini mutlaka yazmak."
+    },
+    {
+      "i": "s17",
+      "t": "Suç duyurusu dilekçende paranın aktarıldığı IBAN numaralarını tek tek yazıp Paranın başka hesaplara aktarılmasını önlemek için ilgili banka hesaplarına ivedi şekilde tedbiren bloke konulmasını talep ediyorum cümlesini mutlaka ekle."
+    },
+    {
+      "i": "s18",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s19",
+      "t": "İlk 24 saat acil eylem sırasını unutmamak için ekrandaki kontrol kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s20",
+      "t": "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol."
+    },
+    {
+      "i": "s21",
+      "t": "Olaydan sonra mağdurları ikinci kez tuzağa düşüren en tehlikeli reklam oyunu nedir?"
+    },
+    {
+      "i": "s22",
+      "t": "Son nokta, ikinci dolandırıcılık tuzağına sakın düşmemek."
+    },
+    {
+      "i": "s23",
+      "t": "İnternette dolandırılan paranızı 24 saatte kurtarırız diyen sahte hacker veya sahte hukuk reklamlarına asla güvenip yeniden para gönderme; süreci yalnızca savcılık dosya numaranla UYAP’tan takip et."
+    },
+    {
+      "i": "s24",
+      "t": "Süreç takvimi saatlerle ölçülür: İlk 24 saat içinde bankaya uyarı ve savcılığa tedbirli bloke talebi verildiğinde, karşı hesaptaki para çekilmeden dondurulma ihtimali en yüksek seviyeye çıkar."
+    },
+    {
+      "i": "s25",
+      "t": "Dolandırıcılık sonrası ilk 24 saatte paranı kurtarma planını artık biliyorsun; yeni nesil dolandırıcılar ise artık sadece sahte site kurmuyor, yapay zeka ile yakınlarının sesini 3 saniyede klonlayıp acil para istiyor."
+    },
+    {
+      "i": "s26",
+      "t": "Ekrandaki videoda aileni koruyacak tek güvenlik protokolünü anlattım, mutlaka izle."
+    }
+  ],
+  "hook": "Sahte bir alışveriş sitesine, yatırım uygulamasına ya da kendini polis-savcı tanıtan dolandırıcılara para gönderdiysen ilk 24 saat her şeydir. Çoğu mağdur karakolda sıraya girip saat kaybettiği için para başka hesaplara uçuyor; oysa dilekçeye ekleyeceğin tek bir bloke talebi her şeyi değiştirebilir.",
+  "titleShort": "Sahte bir alışveriş sitesine, yatırım uygulamasına ya"
+}

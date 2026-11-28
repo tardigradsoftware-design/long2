@@ -1,0 +1,93 @@
+{
+  "id": "VID_145",
+  "endScreenId": "VID_001",
+  "text": "Eski işyerlerinin maaş için açtırdığı ve içinde para yok diye unuttuğun açık banka hesapları, hem unutulan bakiyeler hem de habersiz tanımlanan KMH limitleri açısından sessiz bir risktir. Tek tek bankaları aramadan e-Devlet’ten hepsini iki dakikada tarayalım. İlk hamle, e-Devlet’te tüm bankaları tek seferde tara. e-Devlet’e giriş yap, arama çubuğuna Mevduat Katılım Fonu Hesabı Bulunan Banka Sorgulama yaz ve Türkiye Bankalar Birliği hizmetine tıkla. Hemen ardından, adına hesap bulunan tüm bankaları incele. Açılan ekranda T.C. kimlik numarana kayıtlı vadesiz, vadeli, altın veya döviz hesabı bulunan Türkiye’deki tüm özel, kamu ve katılım bankaları liste halinde çıkar. Çoğu kişi eski işyerinden kalan maaş hesabını içinde para yok diye kapatmadan bırakıyor; oysa yıllar sonra o açık hesapta haberin olmadan tanımlanan KMH veya unutulan küçük bakiye riski doğabilir. Şimdi tanımadığın bir banka çıkarsa yapacağın acil hamleye geçiyoruz. Sıradaki hamle, tanımadığın bir banka çıkarsa hemen harekete geç. Hiç çalışmadığın bir banka listede görünüyorsa hemen o bankanın çağrı merkezini ara veya kimliğinle şubesine gidip hesabın ne zaman ve hangi imzayla açıldığını sorgulat; bilgin dışında açıldıysa derhal kapattırıp savcılığa ve BDDK’ya bildir. Sen e-Devlet’ten tüm bankalardaki açık hesaplarını sorguladığında unuttuğun kaç eski banka hesabı çıktı? Kontrol edip sayısını aşağıya yaz. Atlamaman gereken detay, kullanmadığın eski maaş hesaplarını kapat. Eski hesaplarda unutulmuş küçük bakiyeler, otomatik kart yenilemeleri veya habersiz KMH limitleri bulunabilir; ilgili bankanın mobil uygulamasından veya şubesinden bakiyeni çekip hesabı tamamen kapattır. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. TBB hesap sorgulama ve temizlik sırasını unutmamak için ekrandaki güvenlik kartının ekran görüntüsünü alabilirsin. Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol. Hesapların yanında adına açık tüm kredi kartlarını ve kredi limitlerini aynı gün hangi ücretsiz e-Devlet ekranından göreceksin? Son aşamada, Risk Merkezi raporuyla kredi ve kartları da eşleştir. Aynı gün e-Devlet Risk Merkezi Raporu ekranından da adına açık tüm kredi kartlarını ve kredi limitlerini kontrol ederek finansal temizliğini tamamla. Sorgulama 1 dakikada biter: Adına habersiz açılmış bir hesap varsa aynı gün şubeden yazılı kapattırıp savcılığa bildirebilir, eski maaş hesaplarını temizleyerek finansal güvenliğini kapatırsın. e-Devlet’ten Türkiye’deki tüm bankalarda adına açık hesapları tek ekranda taramayı öğrendin; açık hesaplarını temizlerken eski işyerlerinden kalan otomatik BES birikimleri, SGK şahıs ödemeleri ve 10 yıldır bekleyen zamanaşımı hesaplarını da kontrol etmeyi unutma. Ekrandaki videoda unutulan tüm paralarını hesabına çekmeyi gösteriyorum, hemen bak.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Eski işyerlerinin maaş için açtırdığı ve içinde para yok diye unuttuğun açık banka hesapları, hem unutulan bakiyeler hem de habersiz tanımlanan KMH limitleri açısından sessiz bir risktir."
+    },
+    {
+      "i": "s2",
+      "t": "Tek tek bankaları aramadan e-Devlet’ten hepsini iki dakikada tarayalım."
+    },
+    {
+      "i": "s3",
+      "t": "İlk hamle, e-Devlet’te tüm bankaları tek seferde tara. e-Devlet’e giriş yap, arama çubuğuna Mevduat Katılım Fonu Hesabı Bulunan Banka Sorgulama yaz ve Türkiye Bankalar Birliği hizmetine tıkla."
+    },
+    {
+      "i": "s4",
+      "t": "Hemen ardından, adına hesap bulunan tüm bankaları incele."
+    },
+    {
+      "i": "s5",
+      "t": "Açılan ekranda T.C. kimlik numarana kayıtlı vadesiz, vadeli, altın veya döviz hesabı bulunan Türkiye’deki tüm özel, kamu ve katılım bankaları liste halinde çıkar."
+    },
+    {
+      "i": "s6",
+      "t": "Çoğu kişi eski işyerinden kalan maaş hesabını içinde para yok diye kapatmadan bırakıyor; oysa yıllar sonra o açık hesapta haberin olmadan tanımlanan KMH veya unutulan küçük bakiye riski doğabilir."
+    },
+    {
+      "i": "s7",
+      "t": "Şimdi tanımadığın bir banka çıkarsa yapacağın acil hamleye geçiyoruz."
+    },
+    {
+      "i": "s8",
+      "t": "Sıradaki hamle, tanımadığın bir banka çıkarsa hemen harekete geç."
+    },
+    {
+      "i": "s9",
+      "t": "Hiç çalışmadığın bir banka listede görünüyorsa hemen o bankanın çağrı merkezini ara veya kimliğinle şubesine gidip hesabın ne zaman ve hangi imzayla açıldığını sorgulat; bilgin dışında açıldıysa derhal kapattırıp savcılığa ve BDDK’ya bildir."
+    },
+    {
+      "i": "s10",
+      "t": "Sen e-Devlet’ten tüm bankalardaki açık hesaplarını sorguladığında unuttuğun kaç eski banka hesabı çıktı?"
+    },
+    {
+      "i": "s11",
+      "t": "Kontrol edip sayısını aşağıya yaz."
+    },
+    {
+      "i": "s12",
+      "t": "Atlamaman gereken detay, kullanmadığın eski maaş hesaplarını kapat."
+    },
+    {
+      "i": "s13",
+      "t": "Eski hesaplarda unutulmuş küçük bakiyeler, otomatik kart yenilemeleri veya habersiz KMH limitleri bulunabilir; ilgili bankanın mobil uygulamasından veya şubesinden bakiyeni çekip hesabı tamamen kapattır."
+    },
+    {
+      "i": "s14",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s15",
+      "t": "TBB hesap sorgulama ve temizlik sırasını unutmamak için ekrandaki güvenlik kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s16",
+      "t": "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol."
+    },
+    {
+      "i": "s17",
+      "t": "Hesapların yanında adına açık tüm kredi kartlarını ve kredi limitlerini aynı gün hangi ücretsiz e-Devlet ekranından göreceksin?"
+    },
+    {
+      "i": "s18",
+      "t": "Son aşamada, Risk Merkezi raporuyla kredi ve kartları da eşleştir."
+    },
+    {
+      "i": "s19",
+      "t": "Aynı gün e-Devlet Risk Merkezi Raporu ekranından da adına açık tüm kredi kartlarını ve kredi limitlerini kontrol ederek finansal temizliğini tamamla."
+    },
+    {
+      "i": "s20",
+      "t": "Sorgulama 1 dakikada biter: Adına habersiz açılmış bir hesap varsa aynı gün şubeden yazılı kapattırıp savcılığa bildirebilir, eski maaş hesaplarını temizleyerek finansal güvenliğini kapatırsın. e-Devlet’ten Türkiye’deki tüm bankalarda adına açık hesapları tek ekranda taramayı öğrendin; açık hesaplarını temizlerken eski işyerlerinden kalan otomatik BES birikimleri, SGK şahıs ödemeleri ve 10 yıldır bekleyen zamanaşımı hesaplarını da kontrol etmeyi unutma."
+    },
+    {
+      "i": "s21",
+      "t": "Ekrandaki videoda unutulan tüm paralarını hesabına çekmeyi gösteriyorum, hemen bak."
+    }
+  ],
+  "hook": "Eski işyerlerinin maaş için açtırdığı ve içinde para yok diye unuttuğun açık banka hesapları, hem unutulan bakiyeler hem de habersiz tanımlanan KMH limitleri açısından sessiz bir risktir. Tek tek bankaları aramadan e-Devlet’ten hepsini iki dakikada tarayalım.",
+  "titleShort": "Eski işyerlerinin maaş için açtırdığı ve içinde"
+}

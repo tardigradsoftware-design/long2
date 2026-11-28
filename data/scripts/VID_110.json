@@ -1,0 +1,105 @@
+{
+  "id": "VID_110",
+  "endScreenId": "VID_054",
+  "text": "Bankalar kredi kullandırırken dosya masrafı, tahsis ücreti, ekspertiz ve kredi bitiminde ipotek kaldırma adı altında yasal sınırı aşan kalemler kesebiliyor. Üstelik sadece yeni kredilerde değil, geriye dönük son 10 yılda çektiğin tüm kredilerdeki fazla masrafları geri isteyebilirsin. Öncelikle, kredi tahsis ücretindeki binde 5 tavanını kontrol etmek. BDDK Finansal Tüketicilerden Alınacak Ücretler Yönetmeliği’ne göre banka kredi tahsis ücreti olarak çektiğin anaparanın en fazla binde 5’i yani yüzde 0,5’i kadar kesinti yapabilir; bunun üstündeki tek kuruş yasaktır. Bunun yanında, konut kredisinde ekspertiz ve ipotek kaldırma kurallarını bilmek. Ekspertiz ücretinde banka yalnızca dışarıdaki ekspertiz firmasına ödediği gerçek fatura tutarını isteyebilir, üstüne kar koyamaz; fatura örneğini isteme hakkın vardır. Kredin tamamen bittiğinde ise tapudaki ipoteğin kaldırılması yani fek işlemi için fahiş işlem ücreti istenemez. Banka şubesi sana kredi dosya masrafı ve ipotek kaldırma ücreti standart sözleşme bedelidir, iade edemeyiz derse vereceğin net cevap şu: Binde 5 yasal tavanını aşan tahsis ücreti ve fahiş ipotek fek masrafı için yazılı dekont dökümümü ve ret cevabınızı verin. Şimdi banka dekontlarını ve masraf dökümünü isteme adımına geçiyoruz. Gelelim asıl kısma, banka dekontlarını ve masraf dökümünü istemek. Mobil bankacılıktan veya şubeden kredi kullanım dekontunu ve son 10 yıla kadar olan masraf dökümlerini yazılı talep edip PDF al. Sen kredi çekerken veya konut kredini bitirip ipotek kaldırırken bankanın binde 5 sınırının üstünde masraf kestiğini fark ettin mi? Aşağıya yaz. Bir diğer önemli nokta, bankaya yazılı iade talebi açmak. Banka iletişim formundan yasal binde 5 tavanını aşan tahsis ücretinin, faturasız ekspertiz farkının veya haksız ipotek kaldırma bedelinin iadesini talep et. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. Binde 5 tavanı ve 10 yıl geriye dönük iade sırasını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin. Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol. Banka iadeyi reddederse dekontlarınla hangi iki ücretsiz hakem heyetinden paranı geri çekeceksin? Son olarak, e-Devlet TÜBİS veya TBB Hakem Heyeti başvurusu. Banka reddederse dekontlarınla e-Devlet Tüketici Hakem Heyeti’ne ya da TBB Bireysel Müşteri Hakem Heyeti’ne ücretsiz başvurarak fazla alınan tüm masrafları geri alırsın. Süreç takvimi nettir: Yazılı başvuruya banka 15 iş günü içinde yanıt verir; olumsuz dönerse e-Devlet TÜBİS veya TBB Hakem Heyeti ortalama 2 ila 4 ayda son 10 yılın fazla masraflarını hesabına geri yatırır. Kredi dosya masrafında binde 5 tavanını aşan kesintileri ve haksız ipotek kaldırma ücretlerini geri almayı öğrendin; mevcut kredini vadesinden önce kapatmayı düşünüyorsan işlememiş faizleri sildirme ve sigorta iadesi kurallarını da bilmen şart. Ekrandaki videoda erken kapama haklarını anlattım, oradan devam et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Bankalar kredi kullandırırken dosya masrafı, tahsis ücreti, ekspertiz ve kredi bitiminde ipotek kaldırma adı altında yasal sınırı aşan kalemler kesebiliyor."
+    },
+    {
+      "i": "s2",
+      "t": "Üstelik sadece yeni kredilerde değil, geriye dönük son 10 yılda çektiğin tüm kredilerdeki fazla masrafları geri isteyebilirsin."
+    },
+    {
+      "i": "s3",
+      "t": "Öncelikle, kredi tahsis ücretindeki binde 5 tavanını kontrol etmek."
+    },
+    {
+      "i": "s4",
+      "t": "BDDK Finansal Tüketicilerden Alınacak Ücretler Yönetmeliği’ne göre banka kredi tahsis ücreti olarak çektiğin anaparanın en fazla binde 5’i yani yüzde 0,5’i kadar kesinti yapabilir; bunun üstündeki tek kuruş yasaktır."
+    },
+    {
+      "i": "s5",
+      "t": "Bunun yanında, konut kredisinde ekspertiz ve ipotek kaldırma kurallarını bilmek."
+    },
+    {
+      "i": "s6",
+      "t": "Ekspertiz ücretinde banka yalnızca dışarıdaki ekspertiz firmasına ödediği gerçek fatura tutarını isteyebilir, üstüne kar koyamaz; fatura örneğini isteme hakkın vardır."
+    },
+    {
+      "i": "s7",
+      "t": "Kredin tamamen bittiğinde ise tapudaki ipoteğin kaldırılması yani fek işlemi için fahiş işlem ücreti istenemez."
+    },
+    {
+      "i": "s8",
+      "t": "Banka şubesi sana kredi dosya masrafı ve ipotek kaldırma ücreti standart sözleşme bedelidir, iade edemeyiz derse vereceğin net cevap şu: Binde 5 yasal tavanını aşan tahsis ücreti ve fahiş ipotek fek masrafı için yazılı dekont dökümümü ve ret cevabınızı verin."
+    },
+    {
+      "i": "s9",
+      "t": "Şimdi banka dekontlarını ve masraf dökümünü isteme adımına geçiyoruz."
+    },
+    {
+      "i": "s10",
+      "t": "Gelelim asıl kısma, banka dekontlarını ve masraf dökümünü istemek."
+    },
+    {
+      "i": "s11",
+      "t": "Mobil bankacılıktan veya şubeden kredi kullanım dekontunu ve son 10 yıla kadar olan masraf dökümlerini yazılı talep edip PDF al."
+    },
+    {
+      "i": "s12",
+      "t": "Sen kredi çekerken veya konut kredini bitirip ipotek kaldırırken bankanın binde 5 sınırının üstünde masraf kestiğini fark ettin mi?"
+    },
+    {
+      "i": "s13",
+      "t": "Aşağıya yaz."
+    },
+    {
+      "i": "s14",
+      "t": "Bir diğer önemli nokta, bankaya yazılı iade talebi açmak."
+    },
+    {
+      "i": "s15",
+      "t": "Banka iletişim formundan yasal binde 5 tavanını aşan tahsis ücretinin, faturasız ekspertiz farkının veya haksız ipotek kaldırma bedelinin iadesini talep et."
+    },
+    {
+      "i": "s16",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s17",
+      "t": "Binde 5 tavanı ve 10 yıl geriye dönük iade sırasını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s18",
+      "t": "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol."
+    },
+    {
+      "i": "s19",
+      "t": "Banka iadeyi reddederse dekontlarınla hangi iki ücretsiz hakem heyetinden paranı geri çekeceksin?"
+    },
+    {
+      "i": "s20",
+      "t": "Son olarak, e-Devlet TÜBİS veya TBB Hakem Heyeti başvurusu."
+    },
+    {
+      "i": "s21",
+      "t": "Banka reddederse dekontlarınla e-Devlet Tüketici Hakem Heyeti’ne ya da TBB Bireysel Müşteri Hakem Heyeti’ne ücretsiz başvurarak fazla alınan tüm masrafları geri alırsın."
+    },
+    {
+      "i": "s22",
+      "t": "Süreç takvimi nettir: Yazılı başvuruya banka 15 iş günü içinde yanıt verir; olumsuz dönerse e-Devlet TÜBİS veya TBB Hakem Heyeti ortalama 2 ila 4 ayda son 10 yılın fazla masraflarını hesabına geri yatırır."
+    },
+    {
+      "i": "s23",
+      "t": "Kredi dosya masrafında binde 5 tavanını aşan kesintileri ve haksız ipotek kaldırma ücretlerini geri almayı öğrendin; mevcut kredini vadesinden önce kapatmayı düşünüyorsan işlememiş faizleri sildirme ve sigorta iadesi kurallarını da bilmen şart."
+    },
+    {
+      "i": "s24",
+      "t": "Ekrandaki videoda erken kapama haklarını anlattım, oradan devam et."
+    }
+  ],
+  "hook": "Bankalar kredi kullandırırken dosya masrafı, tahsis ücreti, ekspertiz ve kredi bitiminde ipotek kaldırma adı altında yasal sınırı aşan kalemler kesebiliyor. Üstelik sadece yeni kredilerde değil, geriye dönük son 10 yılda çektiğin tüm kredilerdeki fazla masrafları geri isteyebilirsin.",
+  "titleShort": "Bankalar kredi kullandırırken dosya masrafı, tahsis ücreti,"
+}

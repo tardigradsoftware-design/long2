@@ -1,0 +1,121 @@
+{
+  "id": "VID_003",
+  "endScreenId": "VID_001",
+  "text": "Kredi çekerken kesilen yüksek hayat sigortası bankanın zorunlu şartı değil; sigortacılık mevzuatına göre şubeye bile uğramadan iptal edip paranı geri isteyebilirsin. Fakat bankaların neredeyse tamamı iptal isteyen müşteriyi faiz artışı blöfüyle geri çeviriyor. O blöfü nasıl bozacağını ve paranı nasıl geri alacağını hemen netleştirelim. Başlangıçta, 30 gün cayma hakkını kontrol etmek. Krediyi çektiğin ve poliçenin kesildiği günden itibaren ilk 30 gün içinde iptal başvurusu yaparsan, tek kuruş kesinti olmadan ödediğin sigorta priminin yüzde yüzü hesabına geri yatar. Otuz günü geçtiysen de vazgeçme; kalan vade günlerine denk gelen tutar gün bazlı hesaplanıp iade edilir. Devamında, poliçe numaranı ve şirketi tespit etmek. e-Devlet’e gir, arama çubuğuna Hayat Sigortası Poliçe Sorgulama yaz ve Sigorta Bilgi ve Gözetim Merkezi hizmetini aç. Aktif poliçenin üzerine tıkla; poliçe numarasını, başlangıç tarihini ve sigorta şirketinin tam adını not et. Banka temsilcisi sana bu sigorta kredi şartıdır, iptal edemeyiz derse vereceğin net cevap şu: 6502 sayılı kanuna göre sigorta zorunlu değildir, yazılı iptal talebimi kayıt altına alın. Şimdi şubeye gitmeden yazılı talebi gönderme adımına geçiyoruz. Bundan sonra, yazılı iptal ve iade talebi göndermek. Bankayı arayıp telefonda ikna edilmeye çalışma. Doğrudan ilgili sigorta şirketinin mobil uygulamasındaki Poliçe İşlemleri bölümünden veya resmi müşteri hizmetleri e-posta adresinden yazılı başvuru yap. Metne T.C. kimlik numaranı, poliçe numaranı, 30 gün cayma hakkın veya erken iptal hakkın kapsamında poliçenin iptalini ve prim bedelinin kendi adına kayıtlı IBAN numarana iadesini talep ettiğini yazıp gönder. Senin bankan da kredi hayat sigortasını iptal etmek istediğinde faiz artar blöfü yaptı mı? Hangi bankada ne yaşadığını aşağıya yaz, diğer izleyiciler de hazırlıklı olsun. Unutmaman gereken nokta, bankanın faiz artışı blöfüne karşı önlem almak. Banka iptal edersen kredi faizin artar derse kredi sözleşmeni kontrol et; sözleşmede sigortalı-sigortasız faiz farkı açıkça yazmıyorsa faizi değiştiremezler. Açıkça yazıyorsa bile bankanın pahalı poliçesini iptal edip dışarıdaki başka bir sigorta acentesinden çok daha ucuza aynı teminatlı poliçe yaptırarak bankaya dain-i mürtehin şerhiyle sunabilirsin. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. Süreleri ve başvuru sırasını kaçırmamak için ekrandaki kredi sigortası iade özet kartının ekran görüntüsünü alabilirsin. Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol. Peki sigorta şirketi veya banka 15 iş günü içinde talebini reddederse paranı zorla nasıl alacaksın? Devreye giren B planı. Sigorta şirketi veya banka 15 iş günü içinde paranı iade etmezse, yazılı iptal talebin ve poliçe çıktınla e-Devlet üzerinden BDDK e-Şikayet ekranına ve sigortatahkim.org adresinden Sigorta Tahkim Komisyonu’na başvurarak paranı kuruşu kuruşuna alırsın. Süreç takvimi nettir: Yazılı başvurudan sonra en geç 15 iş günü içinde prim iadesi hesabına yatar; ret gelirse Sigorta Tahkim süreci ortalama 2 ila 4 ayda bağlayıcı kararla sonuçlanır. Kredi hayat sigortası paranı bankada bırakmadın; ama e-Devlet tarafında eski işyerlerinden kalan otomatik BES kesintilerin ve SGK şahıs ödemelerin de haberin olmadan bekliyor olabilir. Ekrandaki videoda unutulmuş tüm paralarını dakikalar içinde nasıl hesabına aktaracağını anlattım, hemen kontrol et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Kredi çekerken kesilen yüksek hayat sigortası bankanın zorunlu şartı değil; sigortacılık mevzuatına göre şubeye bile uğramadan iptal edip paranı geri isteyebilirsin."
+    },
+    {
+      "i": "s2",
+      "t": "Fakat bankaların neredeyse tamamı iptal isteyen müşteriyi faiz artışı blöfüyle geri çeviriyor."
+    },
+    {
+      "i": "s3",
+      "t": "O blöfü nasıl bozacağını ve paranı nasıl geri alacağını hemen netleştirelim."
+    },
+    {
+      "i": "s4",
+      "t": "Başlangıçta, 30 gün cayma hakkını kontrol etmek."
+    },
+    {
+      "i": "s5",
+      "t": "Krediyi çektiğin ve poliçenin kesildiği günden itibaren ilk 30 gün içinde iptal başvurusu yaparsan, tek kuruş kesinti olmadan ödediğin sigorta priminin yüzde yüzü hesabına geri yatar."
+    },
+    {
+      "i": "s6",
+      "t": "Otuz günü geçtiysen de vazgeçme; kalan vade günlerine denk gelen tutar gün bazlı hesaplanıp iade edilir."
+    },
+    {
+      "i": "s7",
+      "t": "Devamında, poliçe numaranı ve şirketi tespit etmek. e-Devlet’e gir, arama çubuğuna Hayat Sigortası Poliçe Sorgulama yaz ve Sigorta Bilgi ve Gözetim Merkezi hizmetini aç."
+    },
+    {
+      "i": "s8",
+      "t": "Aktif poliçenin üzerine tıkla; poliçe numarasını, başlangıç tarihini ve sigorta şirketinin tam adını not et."
+    },
+    {
+      "i": "s9",
+      "t": "Banka temsilcisi sana bu sigorta kredi şartıdır, iptal edemeyiz derse vereceğin net cevap şu: 6502 sayılı kanuna göre sigorta zorunlu değildir, yazılı iptal talebimi kayıt altına alın."
+    },
+    {
+      "i": "s10",
+      "t": "Şimdi şubeye gitmeden yazılı talebi gönderme adımına geçiyoruz."
+    },
+    {
+      "i": "s11",
+      "t": "Bundan sonra, yazılı iptal ve iade talebi göndermek."
+    },
+    {
+      "i": "s12",
+      "t": "Bankayı arayıp telefonda ikna edilmeye çalışma."
+    },
+    {
+      "i": "s13",
+      "t": "Doğrudan ilgili sigorta şirketinin mobil uygulamasındaki Poliçe İşlemleri bölümünden veya resmi müşteri hizmetleri e-posta adresinden yazılı başvuru yap."
+    },
+    {
+      "i": "s14",
+      "t": "Metne T.C. kimlik numaranı, poliçe numaranı, 30 gün cayma hakkın veya erken iptal hakkın kapsamında poliçenin iptalini ve prim bedelinin kendi adına kayıtlı IBAN numarana iadesini talep ettiğini yazıp gönder."
+    },
+    {
+      "i": "s15",
+      "t": "Senin bankan da kredi hayat sigortasını iptal etmek istediğinde faiz artar blöfü yaptı mı?"
+    },
+    {
+      "i": "s16",
+      "t": "Hangi bankada ne yaşadığını aşağıya yaz, diğer izleyiciler de hazırlıklı olsun."
+    },
+    {
+      "i": "s17",
+      "t": "Unutmaman gereken nokta, bankanın faiz artışı blöfüne karşı önlem almak."
+    },
+    {
+      "i": "s18",
+      "t": "Banka iptal edersen kredi faizin artar derse kredi sözleşmeni kontrol et; sözleşmede sigortalı-sigortasız faiz farkı açıkça yazmıyorsa faizi değiştiremezler."
+    },
+    {
+      "i": "s19",
+      "t": "Açıkça yazıyorsa bile bankanın pahalı poliçesini iptal edip dışarıdaki başka bir sigorta acentesinden çok daha ucuza aynı teminatlı poliçe yaptırarak bankaya dain-i mürtehin şerhiyle sunabilirsin."
+    },
+    {
+      "i": "s20",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s21",
+      "t": "Süreleri ve başvuru sırasını kaçırmamak için ekrandaki kredi sigortası iade özet kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s22",
+      "t": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol."
+    },
+    {
+      "i": "s23",
+      "t": "Peki sigorta şirketi veya banka 15 iş günü içinde talebini reddederse paranı zorla nasıl alacaksın?"
+    },
+    {
+      "i": "s24",
+      "t": "Devreye giren B planı."
+    },
+    {
+      "i": "s25",
+      "t": "Sigorta şirketi veya banka 15 iş günü içinde paranı iade etmezse, yazılı iptal talebin ve poliçe çıktınla e-Devlet üzerinden BDDK e-Şikayet ekranına ve sigortatahkim.org adresinden Sigorta Tahkim Komisyonu’na başvurarak paranı kuruşu kuruşuna alırsın."
+    },
+    {
+      "i": "s26",
+      "t": "Süreç takvimi nettir: Yazılı başvurudan sonra en geç 15 iş günü içinde prim iadesi hesabına yatar; ret gelirse Sigorta Tahkim süreci ortalama 2 ila 4 ayda bağlayıcı kararla sonuçlanır."
+    },
+    {
+      "i": "s27",
+      "t": "Kredi hayat sigortası paranı bankada bırakmadın; ama e-Devlet tarafında eski işyerlerinden kalan otomatik BES kesintilerin ve SGK şahıs ödemelerin de haberin olmadan bekliyor olabilir."
+    },
+    {
+      "i": "s28",
+      "t": "Ekrandaki videoda unutulmuş tüm paralarını dakikalar içinde nasıl hesabına aktaracağını anlattım, hemen kontrol et."
+    }
+  ],
+  "hook": "Kredi çekerken kesilen yüksek hayat sigortası bankanın zorunlu şartı değil; sigortacılık mevzuatına göre şubeye bile uğramadan iptal edip paranı geri isteyebilirsin. Fakat bankaların neredeyse tamamı iptal isteyen müşteriyi faiz artışı blöfüyle geri çeviriyor.",
+  "titleShort": "Kredi çekerken kesilen yüksek hayat sigortası bankanın"
+}

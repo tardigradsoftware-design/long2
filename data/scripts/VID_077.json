@@ -1,0 +1,105 @@
+{
+  "id": "VID_077",
+  "endScreenId": "VID_048",
+  "text": "Aracın hatalı park gerekçesiyle çekiciye yüklenirken tam o an başına yetiştiysen görevliler aracını götüremez. Haksız çekim yapıldıysa ya da çekilirken tamponuna zarar verildiyse dikkat: Otoparktan aceleyle çıkıp hasarı sonradan fark eden sürücüler tüm ispat hakkını kaybeder. İlk nokta, sürücü gelirse araç indirilir kuralını bilmek. Karayolları Trafik Yönetmeliği’ne göre aracın çekiciye bağlanırken veya henüz hareket etmeden başına gelirsen trafik polisi ve çekici görevlisi aracı derhal indirmek zorundadır; yalnızca idari park cezası kesilir, çekme ve otopark ücreti alınamaz. İkinci nokta, hangi durumlarda araç çekilebileceğini kontrol etmek. Sadece park yasağı levhası bulunması aracı çekmek için tek başına yeterli değildir; aracın otobüs durağını, yangın musluğunu, engelli rampasını, yaya geçidini, okul veya bina garaj girişini fiilen engellemesi gerekir. Çekici görevlisi sana aracı yüklemeye başladık, artık indiremeyiz, otoparka gidip paranı ödeyip alacaksın derse vereceğin net cevap şu: Aracım henüz çekiciye yüklenmedi ve başındayım, yönetmelik gereği yalnızca trafik cezası yazılabilir, aracımı çekemezsiniz. Şimdi otoparka çekildiyse çıkış yapmadan yapacağın hasar kontrolüne geçiyoruz. Üçüncü nokta, otoparka gittiğinde çıkış yapmadan hasar kontrolü yapmak. Yediemin otoparkında ücret makbuzunu alıp araca geçtiğinde hemen dışarı çıkma. Aracın dört tarafını, tampon altlarını, çamurlukları ve jantları kontrol et; çekici aparatının verdiği yeni bir çizik veya göçük varsa hemen videoya al. Senin de aracın başındayken veya hatalı park sayılmayacak bir noktadan haksız yere çekildiği oldu mu? Otoparkta hasar kontrolü yaptın mı, aşağıya yaz. Dördüncü nokta, hasar varsa polis çağırıp çekim öncesi fotoğrafları istemek. Otoparktan çıkmadan 112’yi arayıp tutanak tuttur ve çekim anında trafik polisinin sisteme yüklemek zorunda olduğu çekim öncesi araç fotoğraflarının dosyaya eklenmesini talep et. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. Çekici kurallarını ve 15 gün itiraz süresini unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin. Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol. Haksız çekme ücretini ve araç hasarını geri almak için hangi iki mercie başvuracaksın? Son nokta, haksız çekme ücreti ve hasar tazminatı başvurusu. Haksız park ve çekme ücretinin iptali için 15 gün içinde UYAP’tan Sulh Ceza Hakimliği’ne, araç hasarı için ise servis faturan ve tutanağınla ilgili vakıf veya çekici işletmesine karşı Tüketici Hakem Heyeti’ne başvurup zararını tahsil et. Süreç takvimi nettir: Haksız çekme cezasına 15 gün içinde Sulh Ceza Hakimliği’nden itiraz edilir; çekici hasarı varsa polis tutanağı ve servis faturasıyla hasar bedeli tahsil edilir. Aracın haksız çekildiğinde veya çekici hasar verdiğinde haklarını nasıl alacağını öğrendin; aynı koruma ücretli otoparklarda, valelerde ve oto yıkamalarda aracına zarar verildiğinde de geçerlidir. Ekrandaki videoda 'sorumlu değiliz' tabelasını nasıl bozup hasarını alacağını gösteriyorum, oradan devam et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Aracın hatalı park gerekçesiyle çekiciye yüklenirken tam o an başına yetiştiysen görevliler aracını götüremez."
+    },
+    {
+      "i": "s2",
+      "t": "Haksız çekim yapıldıysa ya da çekilirken tamponuna zarar verildiyse dikkat: Otoparktan aceleyle çıkıp hasarı sonradan fark eden sürücüler tüm ispat hakkını kaybeder."
+    },
+    {
+      "i": "s3",
+      "t": "İlk nokta, sürücü gelirse araç indirilir kuralını bilmek."
+    },
+    {
+      "i": "s4",
+      "t": "Karayolları Trafik Yönetmeliği’ne göre aracın çekiciye bağlanırken veya henüz hareket etmeden başına gelirsen trafik polisi ve çekici görevlisi aracı derhal indirmek zorundadır; yalnızca idari park cezası kesilir, çekme ve otopark ücreti alınamaz."
+    },
+    {
+      "i": "s5",
+      "t": "İkinci nokta, hangi durumlarda araç çekilebileceğini kontrol etmek."
+    },
+    {
+      "i": "s6",
+      "t": "Sadece park yasağı levhası bulunması aracı çekmek için tek başına yeterli değildir; aracın otobüs durağını, yangın musluğunu, engelli rampasını, yaya geçidini, okul veya bina garaj girişini fiilen engellemesi gerekir."
+    },
+    {
+      "i": "s7",
+      "t": "Çekici görevlisi sana aracı yüklemeye başladık, artık indiremeyiz, otoparka gidip paranı ödeyip alacaksın derse vereceğin net cevap şu: Aracım henüz çekiciye yüklenmedi ve başındayım, yönetmelik gereği yalnızca trafik cezası yazılabilir, aracımı çekemezsiniz."
+    },
+    {
+      "i": "s8",
+      "t": "Şimdi otoparka çekildiyse çıkış yapmadan yapacağın hasar kontrolüne geçiyoruz."
+    },
+    {
+      "i": "s9",
+      "t": "Üçüncü nokta, otoparka gittiğinde çıkış yapmadan hasar kontrolü yapmak."
+    },
+    {
+      "i": "s10",
+      "t": "Yediemin otoparkında ücret makbuzunu alıp araca geçtiğinde hemen dışarı çıkma."
+    },
+    {
+      "i": "s11",
+      "t": "Aracın dört tarafını, tampon altlarını, çamurlukları ve jantları kontrol et; çekici aparatının verdiği yeni bir çizik veya göçük varsa hemen videoya al."
+    },
+    {
+      "i": "s12",
+      "t": "Senin de aracın başındayken veya hatalı park sayılmayacak bir noktadan haksız yere çekildiği oldu mu?"
+    },
+    {
+      "i": "s13",
+      "t": "Otoparkta hasar kontrolü yaptın mı, aşağıya yaz."
+    },
+    {
+      "i": "s14",
+      "t": "Dördüncü nokta, hasar varsa polis çağırıp çekim öncesi fotoğrafları istemek."
+    },
+    {
+      "i": "s15",
+      "t": "Otoparktan çıkmadan 112’yi arayıp tutanak tuttur ve çekim anında trafik polisinin sisteme yüklemek zorunda olduğu çekim öncesi araç fotoğraflarının dosyaya eklenmesini talep et."
+    },
+    {
+      "i": "s16",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s17",
+      "t": "Çekici kurallarını ve 15 gün itiraz süresini unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s18",
+      "t": "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol."
+    },
+    {
+      "i": "s19",
+      "t": "Haksız çekme ücretini ve araç hasarını geri almak için hangi iki mercie başvuracaksın?"
+    },
+    {
+      "i": "s20",
+      "t": "Son nokta, haksız çekme ücreti ve hasar tazminatı başvurusu."
+    },
+    {
+      "i": "s21",
+      "t": "Haksız park ve çekme ücretinin iptali için 15 gün içinde UYAP’tan Sulh Ceza Hakimliği’ne, araç hasarı için ise servis faturan ve tutanağınla ilgili vakıf veya çekici işletmesine karşı Tüketici Hakem Heyeti’ne başvurup zararını tahsil et."
+    },
+    {
+      "i": "s22",
+      "t": "Süreç takvimi nettir: Haksız çekme cezasına 15 gün içinde Sulh Ceza Hakimliği’nden itiraz edilir; çekici hasarı varsa polis tutanağı ve servis faturasıyla hasar bedeli tahsil edilir."
+    },
+    {
+      "i": "s23",
+      "t": "Aracın haksız çekildiğinde veya çekici hasar verdiğinde haklarını nasıl alacağını öğrendin; aynı koruma ücretli otoparklarda, valelerde ve oto yıkamalarda aracına zarar verildiğinde de geçerlidir."
+    },
+    {
+      "i": "s24",
+      "t": "Ekrandaki videoda 'sorumlu değiliz' tabelasını nasıl bozup hasarını alacağını gösteriyorum, oradan devam et."
+    }
+  ],
+  "hook": "Aracın hatalı park gerekçesiyle çekiciye yüklenirken tam o an başına yetiştiysen görevliler aracını götüremez. Haksız çekim yapıldıysa ya da çekilirken tamponuna zarar verildiyse dikkat: Otoparktan aceleyle çıkıp hasarı sonradan fark eden sürücüler tüm ispat hakkını kaybeder.",
+  "titleShort": "Aracın hatalı park gerekçesiyle çekiciye yüklenirken tam"
+}

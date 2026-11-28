@@ -1,0 +1,113 @@
+{
+  "id": "VID_054",
+  "endScreenId": "VID_003",
+  "text": "Kredini vadesi dolmadan topluca kapatırken bankanın ekranda çıkardığı rakamı sorgulamadan ödeme. İşlememiş tüm faizler düşülmek zorundadır; ayrıca bankaların neredeyse hiç bahsetmediği erken kapama hayat sigortası iadesini istemezsen binlerce liran içeride kalır. İlk aşamada, erken kapamada neyin silineceğini kontrol etmek. Ödeme planını mobil bankacılıktan indir ve kalan anapara sütununa bak. Krediyi erken kapattığın gün, gelecek taksitlere ait henüz işlememiş tüm faiz, KKDF ve BSMV vergileri tamamen silinir; yalnızca kalan anapara ile son taksit tarihinden kapama gününe kadar işleyen günlük faizi ödersin. Ardından, ihtiyaç ve taşıt kredisinde erken kapama cezası sıfırdır. Banka ihtiyaç veya taşıt kredini erken kapatırken senden erken ödeme tazminatı ya da komisyon adı altında tek kuruş kesemez; keserse açıkça kanuna aykırıdır. Banka şubesi sana kredini erken kapatsan da toplam borç bu, ayrıca ekstra kapama komisyonu kesilecek derse vereceğin net cevap şu: İşlememiş tüm faiz ve vergileri düşerek resmi erken kapama dökümü verin, ihtiyaç kredisinde erken kapama cezası alamazsınız. Şimdi konut kredisindeki yasal tavana geçiyoruz. Hemen peşinden, konut kredisindeki yasal tavanı bilmek. Sabit faizli konut kredilerinde erken kapama tazminatı kalan vade 36 ayı aşmıyorsa kalan anaparanın en fazla yüzde 1’i, 36 ayı aşıyorsa en fazla yüzde 2’si olabilir. Değişken faizli konut kredisinde ise hiç tazminat alınamaz. Sen daha önce kredini erken kapattığında banka senden yasal tavanın üstünde ceza kesti mi ya da sigorta iadeni kendiliğinden yatırdı mı? Tecrübeni aşağıya yaz. Kritik kontrol, kredi kapandığı gün hayat sigortası iadesini almak. Krediyi erken kapattığın için artık teminat altında kalan vade bitmiştir. Aynı gün sigorta şirketine kredi kapama dekontunu gönderip kalan aylara denk gelen hayat sigortası priminin IBAN’ına iadesini yazılı olarak iste. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. Konut ve ihtiyaç kredisi erken kapama kurallarını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin. Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol. Peki banka yasal tavanın üstünde ceza keserse veya faiz hesabında hata yaparsa paranı nasıl geri alacaksın? Ve son olarak, banka fazla tahsilat yaparsa B planı. Fazla faiz veya ceza kesildiyse kapama dekontun ve ödeme planınla e-Devlet Tüketici Hakem Heyeti’ne ya da TBB Müşteri Hakem Heyeti’ne ücretsiz başvurarak farkı geri al. Süreç takvimi nettir: Erken kapama işlemi şubede aynı gün tamamlanır; kullanılmayan günlere ait hayat sigortası prim iadesi ise yazılı talepten sonra en geç 15 iş günü içinde hesabına yatar. Krediyi erken kapatırken işlememiş faizleri sildirip fazla ceza ödememeyi öğrendin; kredini ister erken kapat ister devam ettir, çekerken kesilen yüksek hayat sigortası primini de bankadan geri alma hakkın var. Ekrandaki videoda şubeye gitmeden sigorta iadesini nasıl alacağını gösteriyorum, oradan devam et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Kredini vadesi dolmadan topluca kapatırken bankanın ekranda çıkardığı rakamı sorgulamadan ödeme."
+    },
+    {
+      "i": "s2",
+      "t": "İşlememiş tüm faizler düşülmek zorundadır; ayrıca bankaların neredeyse hiç bahsetmediği erken kapama hayat sigortası iadesini istemezsen binlerce liran içeride kalır."
+    },
+    {
+      "i": "s3",
+      "t": "İlk aşamada, erken kapamada neyin silineceğini kontrol etmek."
+    },
+    {
+      "i": "s4",
+      "t": "Ödeme planını mobil bankacılıktan indir ve kalan anapara sütununa bak."
+    },
+    {
+      "i": "s5",
+      "t": "Krediyi erken kapattığın gün, gelecek taksitlere ait henüz işlememiş tüm faiz, KKDF ve BSMV vergileri tamamen silinir; yalnızca kalan anapara ile son taksit tarihinden kapama gününe kadar işleyen günlük faizi ödersin."
+    },
+    {
+      "i": "s6",
+      "t": "Ardından, ihtiyaç ve taşıt kredisinde erken kapama cezası sıfırdır."
+    },
+    {
+      "i": "s7",
+      "t": "Banka ihtiyaç veya taşıt kredini erken kapatırken senden erken ödeme tazminatı ya da komisyon adı altında tek kuruş kesemez; keserse açıkça kanuna aykırıdır."
+    },
+    {
+      "i": "s8",
+      "t": "Banka şubesi sana kredini erken kapatsan da toplam borç bu, ayrıca ekstra kapama komisyonu kesilecek derse vereceğin net cevap şu: İşlememiş tüm faiz ve vergileri düşerek resmi erken kapama dökümü verin, ihtiyaç kredisinde erken kapama cezası alamazsınız."
+    },
+    {
+      "i": "s9",
+      "t": "Şimdi konut kredisindeki yasal tavana geçiyoruz."
+    },
+    {
+      "i": "s10",
+      "t": "Hemen peşinden, konut kredisindeki yasal tavanı bilmek."
+    },
+    {
+      "i": "s11",
+      "t": "Sabit faizli konut kredilerinde erken kapama tazminatı kalan vade 36 ayı aşmıyorsa kalan anaparanın en fazla yüzde 1’i, 36 ayı aşıyorsa en fazla yüzde 2’si olabilir."
+    },
+    {
+      "i": "s12",
+      "t": "Değişken faizli konut kredisinde ise hiç tazminat alınamaz."
+    },
+    {
+      "i": "s13",
+      "t": "Sen daha önce kredini erken kapattığında banka senden yasal tavanın üstünde ceza kesti mi ya da sigorta iadeni kendiliğinden yatırdı mı?"
+    },
+    {
+      "i": "s14",
+      "t": "Tecrübeni aşağıya yaz."
+    },
+    {
+      "i": "s15",
+      "t": "Kritik kontrol, kredi kapandığı gün hayat sigortası iadesini almak."
+    },
+    {
+      "i": "s16",
+      "t": "Krediyi erken kapattığın için artık teminat altında kalan vade bitmiştir."
+    },
+    {
+      "i": "s17",
+      "t": "Aynı gün sigorta şirketine kredi kapama dekontunu gönderip kalan aylara denk gelen hayat sigortası priminin IBAN’ına iadesini yazılı olarak iste."
+    },
+    {
+      "i": "s18",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s19",
+      "t": "Konut ve ihtiyaç kredisi erken kapama kurallarını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s20",
+      "t": "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol."
+    },
+    {
+      "i": "s21",
+      "t": "Peki banka yasal tavanın üstünde ceza keserse veya faiz hesabında hata yaparsa paranı nasıl geri alacaksın?"
+    },
+    {
+      "i": "s22",
+      "t": "Ve son olarak, banka fazla tahsilat yaparsa B planı."
+    },
+    {
+      "i": "s23",
+      "t": "Fazla faiz veya ceza kesildiyse kapama dekontun ve ödeme planınla e-Devlet Tüketici Hakem Heyeti’ne ya da TBB Müşteri Hakem Heyeti’ne ücretsiz başvurarak farkı geri al."
+    },
+    {
+      "i": "s24",
+      "t": "Süreç takvimi nettir: Erken kapama işlemi şubede aynı gün tamamlanır; kullanılmayan günlere ait hayat sigortası prim iadesi ise yazılı talepten sonra en geç 15 iş günü içinde hesabına yatar."
+    },
+    {
+      "i": "s25",
+      "t": "Krediyi erken kapatırken işlememiş faizleri sildirip fazla ceza ödememeyi öğrendin; kredini ister erken kapat ister devam ettir, çekerken kesilen yüksek hayat sigortası primini de bankadan geri alma hakkın var."
+    },
+    {
+      "i": "s26",
+      "t": "Ekrandaki videoda şubeye gitmeden sigorta iadesini nasıl alacağını gösteriyorum, oradan devam et."
+    }
+  ],
+  "hook": "Kredini vadesi dolmadan topluca kapatırken bankanın ekranda çıkardığı rakamı sorgulamadan ödeme. İşlememiş tüm faizler düşülmek zorundadır; ayrıca bankaların neredeyse hiç bahsetmediği erken kapama hayat sigortası iadesini istemezsen binlerce liran içeride kalır.",
+  "titleShort": "Kredini vadesi dolmadan topluca kapatırken bankanın ekranda"
+}

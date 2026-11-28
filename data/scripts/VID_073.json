@@ -1,0 +1,97 @@
+{
+  "id": "VID_073",
+  "endScreenId": "VID_018",
+  "text": "Kimliğini veya cüzdanını kaybettiğinde gazeteye kayıp ilanı vermenin hukuken sıfır koruması vardır; sadece yeni kimlik çıkarmak da eski kartın kötüye kullanılmasını durdurmaz. Aynı gün kapatman gereken güvenlik kilitlerini ve seni koruyacak tek resmi belgeyi hemen sıralayalım. İlk hamle, ilk beş dakikada kimliği resmen iptal ettirmek. Alo 199 Nüfus ve Vatandaşlık İşleri çağrı merkezini ara veya e-Devlet’te Kayıp Kimlik Bildirimi ekranına girip eski kimlik kartının çipini ve seri numarasını anında iptal ettir; bu işlem eski kartın resmi sistemlerde doğrulanmasını keser. Hemen ardından, cüzdanla giden tüm banka kartlarını kalıcı kapatmak. Tüm bankalarının mobil uygulamasına girip temassız alışveriş ve internet harcaması yapılmaması için tüm banka ve kredi kartlarını Kayıp veya Çalıntı seçeneğiyle kalıcı olarak kapatıp yenile. Çoğu kişi kimliğini kaybedince eski alışkanlıkla hemen yerel bir gazeteye kayıp ilanı verip işin bittiğini sanıyor; oysa gazete ilanının hiçbir hukuki koruyuculuğu yoktur, asıl kalkan e-Devlet kilitleridir. Şimdi MERSİS şirket kilidini açma adımına geçiyoruz. Sıradaki hamle, e-Devlet MERSİS şirket kilidini açmak. e-Devlet arama çubuğuna Ortak Yetkili Kısıtlama yaz, Yeni Başvuru’dan hem Ortak hem Yetkili kutularını işaretleyip onayla ki kayıp kimliğinle adına şirket açılamasın. Senin veya bir yakınının cüzdanı ya da kimliği kaybolduğunda ilk aklına ne gelmişti? Gazete ilanının hiçbir geçerliliği olmadığını biliyor muydun, aşağıya yaz. Atlamaman gereken detay, tapu ve GSM kontrollerini kilitlemek. Adına tapu varsa webtapu.tkgm.gov.tr adresinden Beyan İşlemleri ve İşlem Yapılmaz Beyan Tesisi’ni aktif et; ayrıca sonraki haftalarda e-Devlet Mobil Hat Sorgulama ekranından adına yeni hat açılıp açılmadığını kontrol et. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. Kayıp kimlik acil müdahale sırasını unutmamak için ekrandaki 5 kilit kartının ekran görüntüsünü alabilirsin. Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol. Gazete ilanı yerine kendini gelecekteki tüm suçlamalardan aklayacak asıl belgeyi nereden alacaksın? Son aşamada, karakoldan tarihli kayıp-çalıntı tutanağı almak. Özellikle çalınma şüphesi varsa aynı gün en yakın polis merkezine gidip tarih ve saatli kayıp-çalıntı tutanağı al ve sakla; o kimlikle yapılan herhangi bir sahtecilikte seni anında aklar. Süreç takvimi anlıktır: Alo 199 iptali, kart blokajı, MERSİS ve Web Tapu kilitleri toplam 10 dakikada devreye girer; aynı gün alınan polis tutanağı ise gelecekteki tüm risklere karşı resmi kalkanın olur. Kayıp veya çalıntı kimlik sonrası açman gereken dört acil kilidi öğrendin; sonraki haftalarda adına gizlice GSM hattı açılıp açılmadığını düzenli denetlemek de korumanın kritik parçasıdır. Ekrandaki videoda e-Devlet BTK mobil hat sorgulamayı ve izinsiz hattı kapatma yolunu gösteriyorum, hemen oradan devam et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Kimliğini veya cüzdanını kaybettiğinde gazeteye kayıp ilanı vermenin hukuken sıfır koruması vardır; sadece yeni kimlik çıkarmak da eski kartın kötüye kullanılmasını durdurmaz."
+    },
+    {
+      "i": "s2",
+      "t": "Aynı gün kapatman gereken güvenlik kilitlerini ve seni koruyacak tek resmi belgeyi hemen sıralayalım."
+    },
+    {
+      "i": "s3",
+      "t": "İlk hamle, ilk beş dakikada kimliği resmen iptal ettirmek."
+    },
+    {
+      "i": "s4",
+      "t": "Alo 199 Nüfus ve Vatandaşlık İşleri çağrı merkezini ara veya e-Devlet’te Kayıp Kimlik Bildirimi ekranına girip eski kimlik kartının çipini ve seri numarasını anında iptal ettir; bu işlem eski kartın resmi sistemlerde doğrulanmasını keser."
+    },
+    {
+      "i": "s5",
+      "t": "Hemen ardından, cüzdanla giden tüm banka kartlarını kalıcı kapatmak."
+    },
+    {
+      "i": "s6",
+      "t": "Tüm bankalarının mobil uygulamasına girip temassız alışveriş ve internet harcaması yapılmaması için tüm banka ve kredi kartlarını Kayıp veya Çalıntı seçeneğiyle kalıcı olarak kapatıp yenile."
+    },
+    {
+      "i": "s7",
+      "t": "Çoğu kişi kimliğini kaybedince eski alışkanlıkla hemen yerel bir gazeteye kayıp ilanı verip işin bittiğini sanıyor; oysa gazete ilanının hiçbir hukuki koruyuculuğu yoktur, asıl kalkan e-Devlet kilitleridir."
+    },
+    {
+      "i": "s8",
+      "t": "Şimdi MERSİS şirket kilidini açma adımına geçiyoruz."
+    },
+    {
+      "i": "s9",
+      "t": "Sıradaki hamle, e-Devlet MERSİS şirket kilidini açmak. e-Devlet arama çubuğuna Ortak Yetkili Kısıtlama yaz, Yeni Başvuru’dan hem Ortak hem Yetkili kutularını işaretleyip onayla ki kayıp kimliğinle adına şirket açılamasın."
+    },
+    {
+      "i": "s10",
+      "t": "Senin veya bir yakınının cüzdanı ya da kimliği kaybolduğunda ilk aklına ne gelmişti?"
+    },
+    {
+      "i": "s11",
+      "t": "Gazete ilanının hiçbir geçerliliği olmadığını biliyor muydun, aşağıya yaz."
+    },
+    {
+      "i": "s12",
+      "t": "Atlamaman gereken detay, tapu ve GSM kontrollerini kilitlemek."
+    },
+    {
+      "i": "s13",
+      "t": "Adına tapu varsa webtapu.tkgm.gov.tr adresinden Beyan İşlemleri ve İşlem Yapılmaz Beyan Tesisi’ni aktif et; ayrıca sonraki haftalarda e-Devlet Mobil Hat Sorgulama ekranından adına yeni hat açılıp açılmadığını kontrol et."
+    },
+    {
+      "i": "s14",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s15",
+      "t": "Kayıp kimlik acil müdahale sırasını unutmamak için ekrandaki 5 kilit kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s16",
+      "t": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol."
+    },
+    {
+      "i": "s17",
+      "t": "Gazete ilanı yerine kendini gelecekteki tüm suçlamalardan aklayacak asıl belgeyi nereden alacaksın?"
+    },
+    {
+      "i": "s18",
+      "t": "Son aşamada, karakoldan tarihli kayıp-çalıntı tutanağı almak."
+    },
+    {
+      "i": "s19",
+      "t": "Özellikle çalınma şüphesi varsa aynı gün en yakın polis merkezine gidip tarih ve saatli kayıp-çalıntı tutanağı al ve sakla; o kimlikle yapılan herhangi bir sahtecilikte seni anında aklar."
+    },
+    {
+      "i": "s20",
+      "t": "Süreç takvimi anlıktır: Alo 199 iptali, kart blokajı, MERSİS ve Web Tapu kilitleri toplam 10 dakikada devreye girer; aynı gün alınan polis tutanağı ise gelecekteki tüm risklere karşı resmi kalkanın olur."
+    },
+    {
+      "i": "s21",
+      "t": "Kayıp veya çalıntı kimlik sonrası açman gereken dört acil kilidi öğrendin; sonraki haftalarda adına gizlice GSM hattı açılıp açılmadığını düzenli denetlemek de korumanın kritik parçasıdır."
+    },
+    {
+      "i": "s22",
+      "t": "Ekrandaki videoda e-Devlet BTK mobil hat sorgulamayı ve izinsiz hattı kapatma yolunu gösteriyorum, hemen oradan devam et."
+    }
+  ],
+  "hook": "Kimliğini veya cüzdanını kaybettiğinde gazeteye kayıp ilanı vermenin hukuken sıfır koruması vardır; sadece yeni kimlik çıkarmak da eski kartın kötüye kullanılmasını durdurmaz. Aynı gün kapatman gereken güvenlik kilitlerini ve seni koruyacak tek resmi belgeyi hemen sıralayalım.",
+  "titleShort": "Kimliğini veya cüzdanını kaybettiğinde gazeteye kayıp ilanı"
+}

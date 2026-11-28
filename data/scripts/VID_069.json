@@ -1,0 +1,97 @@
+{
+  "id": "VID_069",
+  "endScreenId": "VID_016",
+  "text": "Şu an oturduğun evde senden habersiz eski kiracı veya yabancı biri kayıtlı kaldıysa, bir sabah o kişinin borcu yüzünden icra memurları senin kapını çalabilir. Ayrıca taşınıp adresini bildirmediysen hem ceza hem tebligat kaçırma riski doğar; nüfusa gitmeden e-Devlet’ten hepsini çözelim. Başlangıçta, evinde gizli kayıtlı biri var mı kontrol et. e-Devlet’e gir, arama çubuğuna Aynı Hanede İkamet Eden Kişi Belgesi Sorgulama yaz ve Nüfus ve Vatandaşlık İşleri hizmetini aç. Barkodlu belgeyi oluştur; listede senin ve ailenden başka eski kiracı veya tanımadığın bir isim görüyorsan hemen ekran görüntüsü al. Devamında, 20 iş günü içinde e-Devlet’ten adresini taşı. Yeni eve taşındıktan sonraki 20 iş günü içinde e-Devlet arama çubuğuna Adres Değişikliği Bildirimi yaz. SMS Doğrulama seçeneğiyle giriş yap, Sadece Kendim İçin veya Aile Fertleri İçin seçeneğini işaretle, yeni adres bilgilerini il, ilçe, mahalle ve kapı numarası olarak seçip onayla. Çoğu kiracı yeni eve taşınınca faturaları açtırıp adres bildirimini aylarca erteliyor; oysa 20 iş günü geçince hem idari para cezası doğar hem eski evdeki hayalet kayıtlar yüzünden resmi tebligatların başkasının eline geçer. Şimdi dolu eve taşınırken muvafakat alma adımına geçiyoruz. Bundan sonra, dolu bir eve taşınıyorsan muvafakat al. Taşındığın adreste başka biri ikamet ediyorsa, o kişi kendi e-Devlet’inden Adres Beyanı İçin Muvafakat Verme ekranına girip onay verdiğinde işlemin yine nüfusa gitmeden saniyeler içinde tamamlanır. Sen e-Devlet’ten aynı hanede ikamet edenlere baktığında evinde eski kiracı veya tanımadığın biri kayıtlı çıktı mı? Kontrol edip sonucunu aşağıya yaz. Unutmaman gereken nokta, evindeki hayalet kiracıyı sildir. Evinde tanımadığın biri kayıtlı çıktıysa, tapu veya kira sözleşmen ve üzerine kayıtlı bir fatura ile ilçe nüfus müdürlüğüne başvurup o kişinin adres kaydının derhal düşürülmesini sağla; yoksa o kişinin icra memurları senin kapına gelebilir. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. 20 iş günü kuralını ve hayalet kiracı silme adımını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin. Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol. Adresini güncelledikten sonra hiçbir devlet evrakını kaçırmamak için hangi ücretsiz bildirim sistemini açık tutmalısın? Kapanışta, yeni adresini UETS ve bankalara da güncelle. e-Devlet adresin güncellendiğinde PTT UETS bildirimlerini de aktif tutarak hiçbir resmi tebligatı kaçırma. İşlem takvimi hızlıdır: e-Devlet adres güncellemesi aynı gün işlenir; evinde kayıtlı hayalet kiracının silinmesi ise nüfus incelemesiyle genellikle birkaç gün içinde tamamlanır. e-Devlet’ten adresini taşıyıp evinde gizli kayıtlı hayalet kiracı olup olmadığını kontrol etmeyi öğrendin; eski adresine gitmiş ve kaçırmış olabileceğin bir icra, dava ya da vergi borcu kalıp kalmadığını da hemen kontrol etmelisin. Ekrandaki videoda aylık 3 gizli borç sorgusunu gösteriyorum, oradan devam et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Şu an oturduğun evde senden habersiz eski kiracı veya yabancı biri kayıtlı kaldıysa, bir sabah o kişinin borcu yüzünden icra memurları senin kapını çalabilir."
+    },
+    {
+      "i": "s2",
+      "t": "Ayrıca taşınıp adresini bildirmediysen hem ceza hem tebligat kaçırma riski doğar; nüfusa gitmeden e-Devlet’ten hepsini çözelim."
+    },
+    {
+      "i": "s3",
+      "t": "Başlangıçta, evinde gizli kayıtlı biri var mı kontrol et. e-Devlet’e gir, arama çubuğuna Aynı Hanede İkamet Eden Kişi Belgesi Sorgulama yaz ve Nüfus ve Vatandaşlık İşleri hizmetini aç."
+    },
+    {
+      "i": "s4",
+      "t": "Barkodlu belgeyi oluştur; listede senin ve ailenden başka eski kiracı veya tanımadığın bir isim görüyorsan hemen ekran görüntüsü al."
+    },
+    {
+      "i": "s5",
+      "t": "Devamında, 20 iş günü içinde e-Devlet’ten adresini taşı."
+    },
+    {
+      "i": "s6",
+      "t": "Yeni eve taşındıktan sonraki 20 iş günü içinde e-Devlet arama çubuğuna Adres Değişikliği Bildirimi yaz."
+    },
+    {
+      "i": "s7",
+      "t": "SMS Doğrulama seçeneğiyle giriş yap, Sadece Kendim İçin veya Aile Fertleri İçin seçeneğini işaretle, yeni adres bilgilerini il, ilçe, mahalle ve kapı numarası olarak seçip onayla."
+    },
+    {
+      "i": "s8",
+      "t": "Çoğu kiracı yeni eve taşınınca faturaları açtırıp adres bildirimini aylarca erteliyor; oysa 20 iş günü geçince hem idari para cezası doğar hem eski evdeki hayalet kayıtlar yüzünden resmi tebligatların başkasının eline geçer."
+    },
+    {
+      "i": "s9",
+      "t": "Şimdi dolu eve taşınırken muvafakat alma adımına geçiyoruz."
+    },
+    {
+      "i": "s10",
+      "t": "Bundan sonra, dolu bir eve taşınıyorsan muvafakat al."
+    },
+    {
+      "i": "s11",
+      "t": "Taşındığın adreste başka biri ikamet ediyorsa, o kişi kendi e-Devlet’inden Adres Beyanı İçin Muvafakat Verme ekranına girip onay verdiğinde işlemin yine nüfusa gitmeden saniyeler içinde tamamlanır."
+    },
+    {
+      "i": "s12",
+      "t": "Sen e-Devlet’ten aynı hanede ikamet edenlere baktığında evinde eski kiracı veya tanımadığın biri kayıtlı çıktı mı?"
+    },
+    {
+      "i": "s13",
+      "t": "Kontrol edip sonucunu aşağıya yaz."
+    },
+    {
+      "i": "s14",
+      "t": "Unutmaman gereken nokta, evindeki hayalet kiracıyı sildir."
+    },
+    {
+      "i": "s15",
+      "t": "Evinde tanımadığın biri kayıtlı çıktıysa, tapu veya kira sözleşmen ve üzerine kayıtlı bir fatura ile ilçe nüfus müdürlüğüne başvurup o kişinin adres kaydının derhal düşürülmesini sağla; yoksa o kişinin icra memurları senin kapına gelebilir."
+    },
+    {
+      "i": "s16",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s17",
+      "t": "20 iş günü kuralını ve hayalet kiracı silme adımını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s18",
+      "t": "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol."
+    },
+    {
+      "i": "s19",
+      "t": "Adresini güncelledikten sonra hiçbir devlet evrakını kaçırmamak için hangi ücretsiz bildirim sistemini açık tutmalısın?"
+    },
+    {
+      "i": "s20",
+      "t": "Kapanışta, yeni adresini UETS ve bankalara da güncelle. e-Devlet adresin güncellendiğinde PTT UETS bildirimlerini de aktif tutarak hiçbir resmi tebligatı kaçırma."
+    },
+    {
+      "i": "s21",
+      "t": "İşlem takvimi hızlıdır: e-Devlet adres güncellemesi aynı gün işlenir; evinde kayıtlı hayalet kiracının silinmesi ise nüfus incelemesiyle genellikle birkaç gün içinde tamamlanır. e-Devlet’ten adresini taşıyıp evinde gizli kayıtlı hayalet kiracı olup olmadığını kontrol etmeyi öğrendin; eski adresine gitmiş ve kaçırmış olabileceğin bir icra, dava ya da vergi borcu kalıp kalmadığını da hemen kontrol etmelisin."
+    },
+    {
+      "i": "s22",
+      "t": "Ekrandaki videoda aylık 3 gizli borç sorgusunu gösteriyorum, oradan devam et."
+    }
+  ],
+  "hook": "Şu an oturduğun evde senden habersiz eski kiracı veya yabancı biri kayıtlı kaldıysa, bir sabah o kişinin borcu yüzünden icra memurları senin kapını çalabilir. Ayrıca taşınıp adresini bildirmediysen hem ceza hem tebligat kaçırma riski doğar; nüfusa gitmeden e-Devlet’ten hepsini çözelim.",
+  "titleShort": "Şu an oturduğun evde senden habersiz eski"
+}

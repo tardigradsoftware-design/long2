@@ -1,0 +1,109 @@
+{
+  "id": "VID_089",
+  "endScreenId": "VID_036",
+  "text": "Pasaport harcı, IMEI kaydı, MTV, tapu harcı veya trafik cezasını yanlışlıkla iki kez ödediysen ya da işlemden vazgeçtiysen o para devlette kalmıyor. Vergi dairesi kuyruğuna hiç girmeden Dijital Vergi Dairesi’nden paranı doğrudan IBAN’ına geri çekebilirsin. İlk nokta, ödeme makbuzunu hazırla. Bankadan veya vergi dairesinden ödediğin işleme ait tahsilat makbuzunun tarihini, alındı numarasını ve ödediğin net tutarı PDF olarak yanına al. İkinci nokta, Dijital Vergi Dairesi’ne e-Devlet’le giriş yap. Tarayıcıdan dijital.gib.gov.tr adresine gir ve e-Devlet Şifresi ile Giriş butonuna basarak kişisel vergi panelini aç. Çoğu vatandaş yanlışlıkla iki kez ödediği harç veya vergi için vergi dairesinde gün boyu sıra beklemekten çekinip parasını devlette bırakıyor; oysa Dijital Vergi Dairesi üzerinden evden 3 dakikada iade istenebilir. Şimdi doğru iade dilekçesi şablonunu seçme adımına geçiyoruz. Üçüncü nokta, doğru iade dilekçesi şablonunu seç. Sol menüde bulunan Dilekçelerim başlığına tıkla, ardından Yeni Dilekçe Oluştur sekmesine gir. Açılan listeden Fazla ve Yersiz Ödenen Vergi ve Harçların İadesi Talebi şablonunu seç; eğer kullanılmayan IMEI veya pasaport harcıysa ilgili harç iade türünü işaretle. Senin de daha önce pasaport harcı, IMEI kaydı, MTV veya trafik cezasını yanlışlıkla iki kez ödediğin oldu mu? Online iadeni kaç günde alabildin, aşağıya yaz. Dördüncü nokta, form alanlarını ve IBAN’ını eksiksiz doldur. Ödemenin yapıldığı vergi dairesini seç, makbuz numarasını, tarihini ve tutarını gir. Açıklama kutusuna ödemenin mükerrer yapıldığını veya ilgili harcın hiç kullanılmadığını net şekilde yaz, sadece kendi adına kayıtlı TL IBAN numaranı gir, makbuz PDF’ini ekle ve SMS koduyla onayla. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. Dijital Vergi Dairesi iade menü yolunu unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin. Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol. Başvurunu gönderdikten sonra iadenin hangi aşamada olduğunu aynı ekrandan nasıl takip edeceksin? Son nokta, iade sürecini sistemden takip et. Dilekçelerim sekmesinden başvurunun aşamasını izle; vergi dairesi teyidi tamamladığında tutar kesintisiz şekilde doğrudan banka hesabına yatırılır. Süreç takvimi nettir: Dijital Vergi Dairesi üzerinden gönderilen iade dilekçeleri vergi dairesinin yoğunluğuna göre genellikle 15 ila 45 gün içinde onaylanıp doğrudan IBAN hesabına aktarılır. Fazla veya mükerrer ödediğin vergi, pasaport ve IMEI harçlarını Dijital Vergi Dairesi’nden IBAN’ına geri çekmeyi öğrendin; eğer şartları taşıyan tek bir konutun varsa belediyeye son 5 yılda ödediğin emlak vergilerini de geri alabilirsin. Ekrandaki videoda emlak vergisi iadesini anlattım, oradan devam et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Pasaport harcı, IMEI kaydı, MTV, tapu harcı veya trafik cezasını yanlışlıkla iki kez ödediysen ya da işlemden vazgeçtiysen o para devlette kalmıyor."
+    },
+    {
+      "i": "s2",
+      "t": "Vergi dairesi kuyruğuna hiç girmeden Dijital Vergi Dairesi’nden paranı doğrudan IBAN’ına geri çekebilirsin."
+    },
+    {
+      "i": "s3",
+      "t": "İlk nokta, ödeme makbuzunu hazırla."
+    },
+    {
+      "i": "s4",
+      "t": "Bankadan veya vergi dairesinden ödediğin işleme ait tahsilat makbuzunun tarihini, alındı numarasını ve ödediğin net tutarı PDF olarak yanına al."
+    },
+    {
+      "i": "s5",
+      "t": "İkinci nokta, Dijital Vergi Dairesi’ne e-Devlet’le giriş yap."
+    },
+    {
+      "i": "s6",
+      "t": "Tarayıcıdan dijital.gib.gov.tr adresine gir ve e-Devlet Şifresi ile Giriş butonuna basarak kişisel vergi panelini aç."
+    },
+    {
+      "i": "s7",
+      "t": "Çoğu vatandaş yanlışlıkla iki kez ödediği harç veya vergi için vergi dairesinde gün boyu sıra beklemekten çekinip parasını devlette bırakıyor; oysa Dijital Vergi Dairesi üzerinden evden 3 dakikada iade istenebilir."
+    },
+    {
+      "i": "s8",
+      "t": "Şimdi doğru iade dilekçesi şablonunu seçme adımına geçiyoruz."
+    },
+    {
+      "i": "s9",
+      "t": "Üçüncü nokta, doğru iade dilekçesi şablonunu seç."
+    },
+    {
+      "i": "s10",
+      "t": "Sol menüde bulunan Dilekçelerim başlığına tıkla, ardından Yeni Dilekçe Oluştur sekmesine gir."
+    },
+    {
+      "i": "s11",
+      "t": "Açılan listeden Fazla ve Yersiz Ödenen Vergi ve Harçların İadesi Talebi şablonunu seç; eğer kullanılmayan IMEI veya pasaport harcıysa ilgili harç iade türünü işaretle."
+    },
+    {
+      "i": "s12",
+      "t": "Senin de daha önce pasaport harcı, IMEI kaydı, MTV veya trafik cezasını yanlışlıkla iki kez ödediğin oldu mu?"
+    },
+    {
+      "i": "s13",
+      "t": "Online iadeni kaç günde alabildin, aşağıya yaz."
+    },
+    {
+      "i": "s14",
+      "t": "Dördüncü nokta, form alanlarını ve IBAN’ını eksiksiz doldur."
+    },
+    {
+      "i": "s15",
+      "t": "Ödemenin yapıldığı vergi dairesini seç, makbuz numarasını, tarihini ve tutarını gir."
+    },
+    {
+      "i": "s16",
+      "t": "Açıklama kutusuna ödemenin mükerrer yapıldığını veya ilgili harcın hiç kullanılmadığını net şekilde yaz, sadece kendi adına kayıtlı TL IBAN numaranı gir, makbuz PDF’ini ekle ve SMS koduyla onayla."
+    },
+    {
+      "i": "s17",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s18",
+      "t": "Dijital Vergi Dairesi iade menü yolunu unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s19",
+      "t": "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol."
+    },
+    {
+      "i": "s20",
+      "t": "Başvurunu gönderdikten sonra iadenin hangi aşamada olduğunu aynı ekrandan nasıl takip edeceksin?"
+    },
+    {
+      "i": "s21",
+      "t": "Son nokta, iade sürecini sistemden takip et."
+    },
+    {
+      "i": "s22",
+      "t": "Dilekçelerim sekmesinden başvurunun aşamasını izle; vergi dairesi teyidi tamamladığında tutar kesintisiz şekilde doğrudan banka hesabına yatırılır."
+    },
+    {
+      "i": "s23",
+      "t": "Süreç takvimi nettir: Dijital Vergi Dairesi üzerinden gönderilen iade dilekçeleri vergi dairesinin yoğunluğuna göre genellikle 15 ila 45 gün içinde onaylanıp doğrudan IBAN hesabına aktarılır."
+    },
+    {
+      "i": "s24",
+      "t": "Fazla veya mükerrer ödediğin vergi, pasaport ve IMEI harçlarını Dijital Vergi Dairesi’nden IBAN’ına geri çekmeyi öğrendin; eğer şartları taşıyan tek bir konutun varsa belediyeye son 5 yılda ödediğin emlak vergilerini de geri alabilirsin."
+    },
+    {
+      "i": "s25",
+      "t": "Ekrandaki videoda emlak vergisi iadesini anlattım, oradan devam et."
+    }
+  ],
+  "hook": "Pasaport harcı, IMEI kaydı, MTV, tapu harcı veya trafik cezasını yanlışlıkla iki kez ödediysen ya da işlemden vazgeçtiysen o para devlette kalmıyor. Vergi dairesi kuyruğuna hiç girmeden Dijital Vergi Dairesi’nden paranı doğrudan IBAN’ına geri çekebilirsin.",
+  "titleShort": "Pasaport harcı, IMEI kaydı, MTV, tapu harcı"
+}

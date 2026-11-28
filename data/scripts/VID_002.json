@@ -1,0 +1,125 @@
+{
+  "id": "VID_002",
+  "endScreenId": "VID_001",
+  "text": "Sızdırılan tek bir kimlik görüntüsüyle, sen evinde otururken adına şirket kurulabilir ya da borçlu bir firmaya müdür atanabilirsin. e-Devlet’ten bu riski bir dakikada tamamen kilitlemek mümkün; ama tek bir kutucuğu eksik işaretleyenler şirket müdürü yapılma kapısını farkında olmadan açık bırakıyor. Öncelikle, e-Devlet’e güvenli giriş yapmak. T.C. kimlik numaran ve şifrenle turkiye.gov.tr veya e-Devlet mobil uygulamasına giriş yap. Bunun yanında, MERSİS kısıtlama hizmetini açmak. Ana sayfadaki arama çubuğuna Ortak Yetkili Kısıtlama yaz. Çıkan sonuçlardan Ticaret Bakanlığı’na ait Ortak veya Yetkili Olunmasına Yönelik Kısıtlama İşlemleri yani MERSİS seçeneğine tıkla. Ekranda daha önce koyduğun bir kısıtlama yoksa boş liste görünür. Birçok kişi kimliğim bende duruyor, haberim olmadan kimse şirket açamaz diye kendini avutuyor; oysa sızdırılan tek bir kimlik görüntüsüyle adına milyonluk vergi borcu çıkarılabilir. Şimdi asıl kritik olan iki kutucuğu doğru işaretleme adımına geçiyoruz. Gelelim asıl kısma, iki kutucuğu birden işaretlemek. Sağ üst köşedeki Yeni Başvuru butonuna bas. Karşına Kısıtlama Türü altında Ortak ve Yetkili şeklinde iki ayrı kutucuk çıkacak. Burada en sık yapılan hata sadece birini seçmektir; yalnızca Ortak seçersen seni şirket müdürü yapabilirler. Tam kalkan için mutlaka hem Ortak hem de Yetkili kutularının ikisini birden işaretle ve Devam Et butonuna bas. Sen de daha önce otel, spor salonu veya kargo gibi yerlere üzerine not düşmeden kimlik fotokopisi verdin mi? Aşağıya yaz, bu kilidi kimlerin hemen açması gerektiğini birlikte görelim. Bir diğer önemli nokta, bilgilendirmeyi onaylayıp kilidi aktif etmek. Açılan son ekranda bilgilendirme metnini okudum onaylıyorum kutusunu işaretle ve Başvuruyu Tamamla butonuna tıkla. Ekranda yeşil renkli Kısıtlama Aktif ve işlem numaranı gördüğün an koruma saniyesinde devreye girer; artık Türkiye’deki hiçbir ticaret sicil müdürlüğünde adına işlem yapılamaz. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. İşlem adımlarını unutmamak için şu an ekranda duran MERSİS güvenlik kontrol kartının ekran görüntüsünü alabilirsin. Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol. Peki ileride kendi şirketini kurmak istediğinde veya şu an adına zaten habersiz bir şirket açılmışsa hangi hamleyi yapacaksın? Son olarak, ileride kendi şirketini kurarsan veya zaten bir şirkette adın çıktıysa ne yapacaksın? Kendi işini açacağın gün aynı MERSİS ekranına girip Kısıtlamayı Kaldır butonuna basarak kilidi anında açabilirsin. Eğer şu an adına habersiz açılmış bir şirket görürsen e-Devlet’ten MERSİS Şirket Bilgileri ekranını indirip aynı gün Cumhuriyet Başsavcılığı’na sahtecilik suç duyurusu yap. İşlem takvimi anlıktır: Onay verdiğin saniye MERSİS kilidi devreye girer ve sen kendi şifrenle kaldırana kadar adına hiçbir şirket veya yetki kaydı açılamaz. Kimlik bilgilerini şirket açılışına karşı tamamen kilitledin; şimdi aynı e-Devlet ekranından çıkmadan adına birikmiş ama zamanaşımına uğramak üzere olan unutulmuş devlet ve BES paralarını kontrol etmen gerekiyor. Ekrandaki videoda üç kritik ekrandan paranı nasıl hesabına çekeceğini adım adım gösteriyorum, oradan devam et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Sızdırılan tek bir kimlik görüntüsüyle, sen evinde otururken adına şirket kurulabilir ya da borçlu bir firmaya müdür atanabilirsin. e-Devlet’ten bu riski bir dakikada tamamen kilitlemek mümkün; ama tek bir kutucuğu eksik işaretleyenler şirket müdürü yapılma kapısını farkında olmadan açık bırakıyor."
+    },
+    {
+      "i": "s2",
+      "t": "Öncelikle, e-Devlet’e güvenli giriş yapmak."
+    },
+    {
+      "i": "s3",
+      "t": "T.C. kimlik numaran ve şifrenle turkiye.gov.tr veya e-Devlet mobil uygulamasına giriş yap."
+    },
+    {
+      "i": "s4",
+      "t": "Bunun yanında, MERSİS kısıtlama hizmetini açmak."
+    },
+    {
+      "i": "s5",
+      "t": "Ana sayfadaki arama çubuğuna Ortak Yetkili Kısıtlama yaz."
+    },
+    {
+      "i": "s6",
+      "t": "Çıkan sonuçlardan Ticaret Bakanlığı’na ait Ortak veya Yetkili Olunmasına Yönelik Kısıtlama İşlemleri yani MERSİS seçeneğine tıkla."
+    },
+    {
+      "i": "s7",
+      "t": "Ekranda daha önce koyduğun bir kısıtlama yoksa boş liste görünür."
+    },
+    {
+      "i": "s8",
+      "t": "Birçok kişi kimliğim bende duruyor, haberim olmadan kimse şirket açamaz diye kendini avutuyor; oysa sızdırılan tek bir kimlik görüntüsüyle adına milyonluk vergi borcu çıkarılabilir."
+    },
+    {
+      "i": "s9",
+      "t": "Şimdi asıl kritik olan iki kutucuğu doğru işaretleme adımına geçiyoruz."
+    },
+    {
+      "i": "s10",
+      "t": "Gelelim asıl kısma, iki kutucuğu birden işaretlemek."
+    },
+    {
+      "i": "s11",
+      "t": "Sağ üst köşedeki Yeni Başvuru butonuna bas."
+    },
+    {
+      "i": "s12",
+      "t": "Karşına Kısıtlama Türü altında Ortak ve Yetkili şeklinde iki ayrı kutucuk çıkacak."
+    },
+    {
+      "i": "s13",
+      "t": "Burada en sık yapılan hata sadece birini seçmektir; yalnızca Ortak seçersen seni şirket müdürü yapabilirler."
+    },
+    {
+      "i": "s14",
+      "t": "Tam kalkan için mutlaka hem Ortak hem de Yetkili kutularının ikisini birden işaretle ve Devam Et butonuna bas."
+    },
+    {
+      "i": "s15",
+      "t": "Sen de daha önce otel, spor salonu veya kargo gibi yerlere üzerine not düşmeden kimlik fotokopisi verdin mi?"
+    },
+    {
+      "i": "s16",
+      "t": "Aşağıya yaz, bu kilidi kimlerin hemen açması gerektiğini birlikte görelim."
+    },
+    {
+      "i": "s17",
+      "t": "Bir diğer önemli nokta, bilgilendirmeyi onaylayıp kilidi aktif etmek."
+    },
+    {
+      "i": "s18",
+      "t": "Açılan son ekranda bilgilendirme metnini okudum onaylıyorum kutusunu işaretle ve Başvuruyu Tamamla butonuna tıkla."
+    },
+    {
+      "i": "s19",
+      "t": "Ekranda yeşil renkli Kısıtlama Aktif ve işlem numaranı gördüğün an koruma saniyesinde devreye girer; artık Türkiye’deki hiçbir ticaret sicil müdürlüğünde adına işlem yapılamaz."
+    },
+    {
+      "i": "s20",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s21",
+      "t": "İşlem adımlarını unutmamak için şu an ekranda duran MERSİS güvenlik kontrol kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s22",
+      "t": "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol."
+    },
+    {
+      "i": "s23",
+      "t": "Peki ileride kendi şirketini kurmak istediğinde veya şu an adına zaten habersiz bir şirket açılmışsa hangi hamleyi yapacaksın?"
+    },
+    {
+      "i": "s24",
+      "t": "Son olarak, ileride kendi şirketini kurarsan veya zaten bir şirkette adın çıktıysa ne yapacaksın?"
+    },
+    {
+      "i": "s25",
+      "t": "Kendi işini açacağın gün aynı MERSİS ekranına girip Kısıtlamayı Kaldır butonuna basarak kilidi anında açabilirsin."
+    },
+    {
+      "i": "s26",
+      "t": "Eğer şu an adına habersiz açılmış bir şirket görürsen e-Devlet’ten MERSİS Şirket Bilgileri ekranını indirip aynı gün Cumhuriyet Başsavcılığı’na sahtecilik suç duyurusu yap."
+    },
+    {
+      "i": "s27",
+      "t": "İşlem takvimi anlıktır: Onay verdiğin saniye MERSİS kilidi devreye girer ve sen kendi şifrenle kaldırana kadar adına hiçbir şirket veya yetki kaydı açılamaz."
+    },
+    {
+      "i": "s28",
+      "t": "Kimlik bilgilerini şirket açılışına karşı tamamen kilitledin; şimdi aynı e-Devlet ekranından çıkmadan adına birikmiş ama zamanaşımına uğramak üzere olan unutulmuş devlet ve BES paralarını kontrol etmen gerekiyor."
+    },
+    {
+      "i": "s29",
+      "t": "Ekrandaki videoda üç kritik ekrandan paranı nasıl hesabına çekeceğini adım adım gösteriyorum, oradan devam et."
+    }
+  ],
+  "hook": "Sızdırılan tek bir kimlik görüntüsüyle, sen evinde otururken adına şirket kurulabilir ya da borçlu bir firmaya müdür atanabilirsin. e-Devlet’ten bu riski bir dakikada tamamen kilitlemek mümkün; ama tek bir kutucuğu eksik işaretleyenler şirket müdürü yapılma kapısını farkında olmadan açık bırakıyor. Öncelikle, e-Devlet’e güvenli giriş yapmak.",
+  "titleShort": "Sızdırılan tek bir kimlik görüntüsüyle, sen evinde"
+}

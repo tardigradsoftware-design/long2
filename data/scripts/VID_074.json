@@ -1,0 +1,109 @@
+{
+  "id": "VID_074",
+  "endScreenId": "VID_012",
+  "text": "CİMER’e yazdığın şikayetler hep 'ilgili birime iletildi' denilerek çözümsüz kapanıyorsa başvuru ekranında tek bir kritik kutucuğu yanlış seçiyor olabilirsin. Kurumu 15 iş günü içinde somut işlem yapmaya zorlayan profesyonel başvuru kurallarına geçelim. Öncelikle, İstek yerine doğru başvuru türünü seçmek. e-Devlet üzerinden CİMER’e girdiğinde asla İstek veya Görüş kutusunu seçme. Bir hak ihlali veya usulsüzlük varsa mutlaka Şikayet seçeneğini işaretle. Kurumdan resmi bir belge, gerekçe veya dosya bilgisi istiyorsan 4982 sayılı kanun kapsamında 15 iş günü yasal cevap verme mecburiyeti olan Bilgi Edinme Hakkı türünü seç. Bunun yanında, beş cümlelik somut hukuk formatıyla yazmak. Uzun, öfkeli ve dağınık paragraflar memurlar tarafından hızla geçilir. Metni şu net sırayla yaz: Olayın tam tarihi ve adresi, ilgili kurum veya görevli, fatura veya işlem numarası, ihlal edilen somut kural ve son cümlede tek bir net talep. Birçok vatandaş CİMER’e iki sayfa uzunluğunda duygusal şikayet yazıp cevap alamayınca sistem işe yaramıyor diyor; oysa kurumun 15 iş gününde mecburi işlem yapması için 5 cümlelik somut hukuk formatı ve kanıt eki şarttır. Şimdi tek PDF kanıt dosyası hazırlama adımına geçiyoruz. Gelelim asıl kısma, mutlaka kanıt dosyasını tek PDF olarak eklemek. Fotoğraf, fatura, ekran görüntüsü veya dekontu tek bir PDF yapıp Dosya Ekle bölümünden yükle; somut belgesi olan başvurular kalıp yanıtla kapatılamaz. Sen daha önce CİMER’e başvurduğunda kalıp cevapla mı kapandı, yoksa somut sonuç alabildin mi? Hangi konuda başvurduğunu aşağıya yaz. Bir diğer önemli nokta, doğru bakanlık ve genel müdürlüğü seçmek. Özel hastane şikayetinde SGK ve Sağlık Bakanlığı’nı, market etiketinde Ticaret Bakanlığı’nı, işçi haklarında Çalışma Bakanlığı’nı doğrudan hedefle. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. 5 cümlelik CİMER formülünü ve Ombudsmanlık yolunu unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin. Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol. Peki tüm bunlara rağmen kurum seni hukuka aykırı biçimde reddederse hangi bağımsız üst denetim kurumuna gideceksin? Son olarak, kurum haksız ret verirse B planı Kamu Denetçiliği. Gelen yanıt hukuka aykırıysa e-Devlet’te Kamu Denetçiliği Kurumu yani Ombudsmanlık ekranına ücretsiz başvur; kurumun işlemini bağımsız denetleyip resmi düzeltme tavsiye kararı çıkarırlar. Süreç takvimi nettir: Şikayet türüyle açılan başvurulara kurumlar genellikle 15 ila 30 gün içinde yanıt verir; haksız ret gelirse Kamu Denetçiliği Kurumu ücretsiz inceleme başlatır. Kalıp cevaplarla kapanmayan, gerçekten sonuç aldıran CİMER ve Ombudsmanlık başvurusunun formülünü öğrendin; bu profesyonel şikayet disiplinini günlük hayatta en sık kullanacağın yerlerden biri market etiket farklarıdır. Ekrandaki videoda raf-kasa farkında ceza kestirme ve para iadesi alma yolunu anlattım, hemen izle.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "CİMER’e yazdığın şikayetler hep 'ilgili birime iletildi' denilerek çözümsüz kapanıyorsa başvuru ekranında tek bir kritik kutucuğu yanlış seçiyor olabilirsin."
+    },
+    {
+      "i": "s2",
+      "t": "Kurumu 15 iş günü içinde somut işlem yapmaya zorlayan profesyonel başvuru kurallarına geçelim."
+    },
+    {
+      "i": "s3",
+      "t": "Öncelikle, İstek yerine doğru başvuru türünü seçmek. e-Devlet üzerinden CİMER’e girdiğinde asla İstek veya Görüş kutusunu seçme."
+    },
+    {
+      "i": "s4",
+      "t": "Bir hak ihlali veya usulsüzlük varsa mutlaka Şikayet seçeneğini işaretle."
+    },
+    {
+      "i": "s5",
+      "t": "Kurumdan resmi bir belge, gerekçe veya dosya bilgisi istiyorsan 4982 sayılı kanun kapsamında 15 iş günü yasal cevap verme mecburiyeti olan Bilgi Edinme Hakkı türünü seç."
+    },
+    {
+      "i": "s6",
+      "t": "Bunun yanında, beş cümlelik somut hukuk formatıyla yazmak."
+    },
+    {
+      "i": "s7",
+      "t": "Uzun, öfkeli ve dağınık paragraflar memurlar tarafından hızla geçilir."
+    },
+    {
+      "i": "s8",
+      "t": "Metni şu net sırayla yaz: Olayın tam tarihi ve adresi, ilgili kurum veya görevli, fatura veya işlem numarası, ihlal edilen somut kural ve son cümlede tek bir net talep."
+    },
+    {
+      "i": "s9",
+      "t": "Birçok vatandaş CİMER’e iki sayfa uzunluğunda duygusal şikayet yazıp cevap alamayınca sistem işe yaramıyor diyor; oysa kurumun 15 iş gününde mecburi işlem yapması için 5 cümlelik somut hukuk formatı ve kanıt eki şarttır."
+    },
+    {
+      "i": "s10",
+      "t": "Şimdi tek PDF kanıt dosyası hazırlama adımına geçiyoruz."
+    },
+    {
+      "i": "s11",
+      "t": "Gelelim asıl kısma, mutlaka kanıt dosyasını tek PDF olarak eklemek."
+    },
+    {
+      "i": "s12",
+      "t": "Fotoğraf, fatura, ekran görüntüsü veya dekontu tek bir PDF yapıp Dosya Ekle bölümünden yükle; somut belgesi olan başvurular kalıp yanıtla kapatılamaz."
+    },
+    {
+      "i": "s13",
+      "t": "Sen daha önce CİMER’e başvurduğunda kalıp cevapla mı kapandı, yoksa somut sonuç alabildin mi?"
+    },
+    {
+      "i": "s14",
+      "t": "Hangi konuda başvurduğunu aşağıya yaz."
+    },
+    {
+      "i": "s15",
+      "t": "Bir diğer önemli nokta, doğru bakanlık ve genel müdürlüğü seçmek."
+    },
+    {
+      "i": "s16",
+      "t": "Özel hastane şikayetinde SGK ve Sağlık Bakanlığı’nı, market etiketinde Ticaret Bakanlığı’nı, işçi haklarında Çalışma Bakanlığı’nı doğrudan hedefle."
+    },
+    {
+      "i": "s17",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s18",
+      "t": "5 cümlelik CİMER formülünü ve Ombudsmanlık yolunu unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s19",
+      "t": "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol."
+    },
+    {
+      "i": "s20",
+      "t": "Peki tüm bunlara rağmen kurum seni hukuka aykırı biçimde reddederse hangi bağımsız üst denetim kurumuna gideceksin?"
+    },
+    {
+      "i": "s21",
+      "t": "Son olarak, kurum haksız ret verirse B planı Kamu Denetçiliği."
+    },
+    {
+      "i": "s22",
+      "t": "Gelen yanıt hukuka aykırıysa e-Devlet’te Kamu Denetçiliği Kurumu yani Ombudsmanlık ekranına ücretsiz başvur; kurumun işlemini bağımsız denetleyip resmi düzeltme tavsiye kararı çıkarırlar."
+    },
+    {
+      "i": "s23",
+      "t": "Süreç takvimi nettir: Şikayet türüyle açılan başvurulara kurumlar genellikle 15 ila 30 gün içinde yanıt verir; haksız ret gelirse Kamu Denetçiliği Kurumu ücretsiz inceleme başlatır."
+    },
+    {
+      "i": "s24",
+      "t": "Kalıp cevaplarla kapanmayan, gerçekten sonuç aldıran CİMER ve Ombudsmanlık başvurusunun formülünü öğrendin; bu profesyonel şikayet disiplinini günlük hayatta en sık kullanacağın yerlerden biri market etiket farklarıdır."
+    },
+    {
+      "i": "s25",
+      "t": "Ekrandaki videoda raf-kasa farkında ceza kestirme ve para iadesi alma yolunu anlattım, hemen izle."
+    }
+  ],
+  "hook": "CİMER’e yazdığın şikayetler hep 'ilgili birime iletildi' denilerek çözümsüz kapanıyorsa başvuru ekranında tek bir kritik kutucuğu yanlış seçiyor olabilirsin. Kurumu 15 iş günü içinde somut işlem yapmaya zorlayan profesyonel başvuru kurallarına geçelim.",
+  "titleShort": "CİMER’e yazdığın şikayetler hep 'ilgili birime iletildi'"
+}

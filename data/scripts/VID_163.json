@@ -1,0 +1,101 @@
+{
+  "id": "VID_163",
+  "endScreenId": "VID_064",
+  "text": "Çocuğunun okul ve temel ihtiyaçlarını karşılamakta zorlanan ailelere Aile Bakanlığı her ay düzenli nakit SED desteği ödüyor ve tutar her Ocak-Temmuz’da memur maaşıyla otomatik artıyor. Evden e-Devlet başvurusu yapıp sosyal incelemeden hızla onay almanın yoluna geçelim. İlk hamle, kimlerin başvurabileceğini bil. Okul öncesi, ilkokul, ortaokul, lise ve üniversite çağında çocuğu bulunan, ekonomik yetersizlik yaşayan aileler, eşi vefat etmiş veya boşanmış tek ebeveynli haneler ve koruyucu bakım ihtiyacı riski taşıyan aileler başvurabilir. Hemen ardından, destek tutarı çocuğun okul kademesine göre artar. Ödeme her yıl Ocak ve Temmuz aylarında memur maaş katsayısına göre otomatik zamlanır; okul öncesi, ilköğretim, ortaöğretim ve yükseköğretim öğrencileri için kademeli olarak her ay düzenli nakit yatırılır. Birçok aile bu destek sadece çok özel durumlara veriliyor, bize çıkmaz diyerek e-Devlet’te 2 dakika süren ön başvuruyu hiç yapmıyor; oysa çocuğun eğitim masraflarını karşılamakta zorlanan her hane başvurabilir. Şimdi e-Devlet’ten 2 dakikada başvuru adımına geçiyoruz. Sıradaki hamle, e-Devlet’ten 2 dakikada başvuru yap. e-Devlet arama çubuğuna Sosyal ve Ekonomik Destek Hizmeti Ön Başvurusu yaz ve Aile ve Sosyal Hizmetler Bakanlığı hizmetini aç. Yeni Başvuru butonuna tıkla, çocuklarının öğrenci bilgilerini, hane gelirini ve iletişim bilgilerini eksiksiz doldurup gönder. Senin çevrende çocuğu okuyan ailelere her ay ödenen SED nakit desteğinden yararlanan var mı? Sosyal inceleme sonrası kaç günde bağlandı, aşağıya yaz. Atlamaman gereken detay, sosyal inceleme sürecine hazırlan. Başvuru sonrası ilçe Sosyal Hizmet Merkezi’nden görevli uzmanlar aileyi arayıp ev ziyareti ve sosyal inceleme yapar; çocuğun öğrenci belgesi, kira kontratı ve varsa sağlık raporlarını hazır tut. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. SED başvuru ekranını ve gerekli belgeleri unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin. Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol. Başvurun onaylandığında her ay yatan nakit tutarı e-Devlet’te hangi ekrandan kontrol edeceksin? Son aşamada, onay sonrası ödeme takibi. Onay çıktığında ödemeler her ay Ziraat Bankası veya PTT hesabına yatar; durumunu e-Devlet Sosyal Yardım Bilgileri Sorgulama ekranından anlık takip edebilirsin. Süreç takvimi düzenlidir: e-Devlet ön başvurusu sonrası sosyal inceleme genellikle 15 ila 45 gün içinde tamamlanır ve onaylanan destek her ay düzenli olarak PTT veya banka hesabına yatar. Çocuğu okuyan aileler için her ay düzenli ödenen nakit SED yardımının e-Devlet ön başvurusunu öğrendin; aynı e-Devlet Sosyal Yardım ekranından hanedeki elektrik ve doğalgaz faturaları için düzenli enerji desteğine de 2 dakikada başvurabilirsin. Ekrandaki videoda fatura desteği başvuru adımlarını gösteriyorum, hemen kontrol et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Çocuğunun okul ve temel ihtiyaçlarını karşılamakta zorlanan ailelere Aile Bakanlığı her ay düzenli nakit SED desteği ödüyor ve tutar her Ocak-Temmuz’da memur maaşıyla otomatik artıyor."
+    },
+    {
+      "i": "s2",
+      "t": "Evden e-Devlet başvurusu yapıp sosyal incelemeden hızla onay almanın yoluna geçelim."
+    },
+    {
+      "i": "s3",
+      "t": "İlk hamle, kimlerin başvurabileceğini bil."
+    },
+    {
+      "i": "s4",
+      "t": "Okul öncesi, ilkokul, ortaokul, lise ve üniversite çağında çocuğu bulunan, ekonomik yetersizlik yaşayan aileler, eşi vefat etmiş veya boşanmış tek ebeveynli haneler ve koruyucu bakım ihtiyacı riski taşıyan aileler başvurabilir."
+    },
+    {
+      "i": "s5",
+      "t": "Hemen ardından, destek tutarı çocuğun okul kademesine göre artar."
+    },
+    {
+      "i": "s6",
+      "t": "Ödeme her yıl Ocak ve Temmuz aylarında memur maaş katsayısına göre otomatik zamlanır; okul öncesi, ilköğretim, ortaöğretim ve yükseköğretim öğrencileri için kademeli olarak her ay düzenli nakit yatırılır."
+    },
+    {
+      "i": "s7",
+      "t": "Birçok aile bu destek sadece çok özel durumlara veriliyor, bize çıkmaz diyerek e-Devlet’te 2 dakika süren ön başvuruyu hiç yapmıyor; oysa çocuğun eğitim masraflarını karşılamakta zorlanan her hane başvurabilir."
+    },
+    {
+      "i": "s8",
+      "t": "Şimdi e-Devlet’ten 2 dakikada başvuru adımına geçiyoruz."
+    },
+    {
+      "i": "s9",
+      "t": "Sıradaki hamle, e-Devlet’ten 2 dakikada başvuru yap. e-Devlet arama çubuğuna Sosyal ve Ekonomik Destek Hizmeti Ön Başvurusu yaz ve Aile ve Sosyal Hizmetler Bakanlığı hizmetini aç."
+    },
+    {
+      "i": "s10",
+      "t": "Yeni Başvuru butonuna tıkla, çocuklarının öğrenci bilgilerini, hane gelirini ve iletişim bilgilerini eksiksiz doldurup gönder."
+    },
+    {
+      "i": "s11",
+      "t": "Senin çevrende çocuğu okuyan ailelere her ay ödenen SED nakit desteğinden yararlanan var mı?"
+    },
+    {
+      "i": "s12",
+      "t": "Sosyal inceleme sonrası kaç günde bağlandı, aşağıya yaz."
+    },
+    {
+      "i": "s13",
+      "t": "Atlamaman gereken detay, sosyal inceleme sürecine hazırlan."
+    },
+    {
+      "i": "s14",
+      "t": "Başvuru sonrası ilçe Sosyal Hizmet Merkezi’nden görevli uzmanlar aileyi arayıp ev ziyareti ve sosyal inceleme yapar; çocuğun öğrenci belgesi, kira kontratı ve varsa sağlık raporlarını hazır tut."
+    },
+    {
+      "i": "s15",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s16",
+      "t": "SED başvuru ekranını ve gerekli belgeleri unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s17",
+      "t": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol."
+    },
+    {
+      "i": "s18",
+      "t": "Başvurun onaylandığında her ay yatan nakit tutarı e-Devlet’te hangi ekrandan kontrol edeceksin?"
+    },
+    {
+      "i": "s19",
+      "t": "Son aşamada, onay sonrası ödeme takibi."
+    },
+    {
+      "i": "s20",
+      "t": "Onay çıktığında ödemeler her ay Ziraat Bankası veya PTT hesabına yatar; durumunu e-Devlet Sosyal Yardım Bilgileri Sorgulama ekranından anlık takip edebilirsin."
+    },
+    {
+      "i": "s21",
+      "t": "Süreç takvimi düzenlidir: e-Devlet ön başvurusu sonrası sosyal inceleme genellikle 15 ila 45 gün içinde tamamlanır ve onaylanan destek her ay düzenli olarak PTT veya banka hesabına yatar."
+    },
+    {
+      "i": "s22",
+      "t": "Çocuğu okuyan aileler için her ay düzenli ödenen nakit SED yardımının e-Devlet ön başvurusunu öğrendin; aynı e-Devlet Sosyal Yardım ekranından hanedeki elektrik ve doğalgaz faturaları için düzenli enerji desteğine de 2 dakikada başvurabilirsin."
+    },
+    {
+      "i": "s23",
+      "t": "Ekrandaki videoda fatura desteği başvuru adımlarını gösteriyorum, hemen kontrol et."
+    }
+  ],
+  "hook": "Çocuğunun okul ve temel ihtiyaçlarını karşılamakta zorlanan ailelere Aile Bakanlığı her ay düzenli nakit SED desteği ödüyor ve tutar her Ocak-Temmuz’da memur maaşıyla otomatik artıyor. Evden e-Devlet başvurusu yapıp sosyal incelemeden hızla onay almanın yoluna geçelim.",
+  "titleShort": "Çocuğunun okul ve temel ihtiyaçlarını karşılamakta zorlanan"
+}

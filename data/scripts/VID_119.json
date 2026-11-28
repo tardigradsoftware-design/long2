@@ -1,0 +1,105 @@
+{
+  "id": "VID_119",
+  "endScreenId": "VID_072",
+  "text": "İşyerinde veya işveren servisinde kaza geçirdiğinde patronun 'masrafını ben öderim, hastanede evde düştüm de' diyorsa sakın kabul etme. O tek cümle, kalıcı bir hasar halinde ömür boyu bağlanacak sürekli iş göremezlik gelirini kendi elinle yakmak demektir. İlk nokta, acil serviste ilk saniyede 'İş Kazası' kodunu işlettir. Hastaneye girdiğinde doktora ve kayıt bankosuna kesinlikle işyerinde kaza geçirdiğini söyle; hastane girişinin normal adli vaka değil, SGK İş Kazası koduyla açılması en kritik belgedir ve tedavinin tamamı ücretsiz yapılır. İkinci nokta, 3 iş günü SGK bildirim kuralını kontrol et. İşveren kazayı en geç 3 iş günü içinde SGK’ya bildirmek zorundadır; bildirmezse ağır ceza yer. e-Devlet’ten İş Kazası ve Meslek Hastalığı e-Bildirim kaydının açılıp açılmadığını kontrol et. Patronun veya şefin kaza anında sana sakın iş kazası deme, evde düştüm de, tüm hastane masrafını ben cebimden ödeyeceğim derse vereceğin net cevap şu: Gerçeği gizlemek ömür boyu sürekli iş göremezlik gelirimi yakar, acil serviste iş kazası kaydımı açtırıyorum. Şimdi olay yeri delillerini ve şahitleri koruma adımına geçiyoruz. Üçüncü nokta, olay yeri delillerini ve şahitleri koru. Kaza anındaki güvenlik kamerası kayıtlarının silinmemesi için karakol veya savcılığa bildir, olay yerinin fotoğrafını ve kaza anını gören iş arkadaşlarının isimlerini not et. Senin veya bir yakınının işyerinde kaza geçirip işveren tarafından iş kazası kaydı açtırılmamaya çalışıldığı oldu mu? Aşağıya yaz, bu hayati hakkı herkes bilsin. Dördüncü nokta, ilk günden rapor parası ve sürekli iş göremezlik geliri. İş kazasında 2 gün bekleme şartı yoktur; raporun ilk gününden itibaren SGK tam ödeme yapar. Eğer kazadan dolayı vücudunda yüzde 10 ve üzeri kalıcı iş gücü kaybı kalırsa SGK sana ömür boyu her ay Sürekli İş Göremezlik Geliri yani maaş bağlar. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. İş kazası 3 iş günü ve sürekli gelir kurallarını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin. Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol. İşveren kazayı gizlemeye çalışıp tutanak tutmadıysa kaç yıl içinde hangi davaları açma hakkın var? Son nokta, işveren gizlemeye çalıştıysa ALO 170 ve tazminat davası. İşveren tutanak tutmadıysa ALO 170’e ve savcılığa ihbar et; iş mahkemesinde 10 yıl içinde maddi ve manevi tazminat davası açma hakkın saklıdır. Süreç takvimi nettir: Hastanede iş kazası kodu açılıp 3 iş günü içinde SGK’ya bildirildiğinde ilk günden rapor paran yatar; kalıcı hasar varsa ömür boyu gelir bağlanır ve 10 yıl içinde tazminat davası açılabilir. İş kazası anında acil serviste iş kazası kodu açtırmayı, 3 iş günü SGK bildirimini ve sürekli gelir hakkını öğrendin; tedavi süresince doktorun yazdığı istirahat raporlarının parasını PTT’de bekletmeden hesabına çekmek için e-Devlet’ten IBAN tanımlaman şart. Ekrandaki videoda rapor parası adımlarını gösteriyorum, hemen bak.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "İşyerinde veya işveren servisinde kaza geçirdiğinde patronun 'masrafını ben öderim, hastanede evde düştüm de' diyorsa sakın kabul etme."
+    },
+    {
+      "i": "s2",
+      "t": "O tek cümle, kalıcı bir hasar halinde ömür boyu bağlanacak sürekli iş göremezlik gelirini kendi elinle yakmak demektir."
+    },
+    {
+      "i": "s3",
+      "t": "İlk nokta, acil serviste ilk saniyede 'İş Kazası' kodunu işlettir."
+    },
+    {
+      "i": "s4",
+      "t": "Hastaneye girdiğinde doktora ve kayıt bankosuna kesinlikle işyerinde kaza geçirdiğini söyle; hastane girişinin normal adli vaka değil, SGK İş Kazası koduyla açılması en kritik belgedir ve tedavinin tamamı ücretsiz yapılır."
+    },
+    {
+      "i": "s5",
+      "t": "İkinci nokta, 3 iş günü SGK bildirim kuralını kontrol et."
+    },
+    {
+      "i": "s6",
+      "t": "İşveren kazayı en geç 3 iş günü içinde SGK’ya bildirmek zorundadır; bildirmezse ağır ceza yer. e-Devlet’ten İş Kazası ve Meslek Hastalığı e-Bildirim kaydının açılıp açılmadığını kontrol et."
+    },
+    {
+      "i": "s7",
+      "t": "Patronun veya şefin kaza anında sana sakın iş kazası deme, evde düştüm de, tüm hastane masrafını ben cebimden ödeyeceğim derse vereceğin net cevap şu: Gerçeği gizlemek ömür boyu sürekli iş göremezlik gelirimi yakar, acil serviste iş kazası kaydımı açtırıyorum."
+    },
+    {
+      "i": "s8",
+      "t": "Şimdi olay yeri delillerini ve şahitleri koruma adımına geçiyoruz."
+    },
+    {
+      "i": "s9",
+      "t": "Üçüncü nokta, olay yeri delillerini ve şahitleri koru."
+    },
+    {
+      "i": "s10",
+      "t": "Kaza anındaki güvenlik kamerası kayıtlarının silinmemesi için karakol veya savcılığa bildir, olay yerinin fotoğrafını ve kaza anını gören iş arkadaşlarının isimlerini not et."
+    },
+    {
+      "i": "s11",
+      "t": "Senin veya bir yakınının işyerinde kaza geçirip işveren tarafından iş kazası kaydı açtırılmamaya çalışıldığı oldu mu?"
+    },
+    {
+      "i": "s12",
+      "t": "Aşağıya yaz, bu hayati hakkı herkes bilsin."
+    },
+    {
+      "i": "s13",
+      "t": "Dördüncü nokta, ilk günden rapor parası ve sürekli iş göremezlik geliri."
+    },
+    {
+      "i": "s14",
+      "t": "İş kazasında 2 gün bekleme şartı yoktur; raporun ilk gününden itibaren SGK tam ödeme yapar."
+    },
+    {
+      "i": "s15",
+      "t": "Eğer kazadan dolayı vücudunda yüzde 10 ve üzeri kalıcı iş gücü kaybı kalırsa SGK sana ömür boyu her ay Sürekli İş Göremezlik Geliri yani maaş bağlar."
+    },
+    {
+      "i": "s16",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s17",
+      "t": "İş kazası 3 iş günü ve sürekli gelir kurallarını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s18",
+      "t": "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol."
+    },
+    {
+      "i": "s19",
+      "t": "İşveren kazayı gizlemeye çalışıp tutanak tutmadıysa kaç yıl içinde hangi davaları açma hakkın var?"
+    },
+    {
+      "i": "s20",
+      "t": "Son nokta, işveren gizlemeye çalıştıysa ALO 170 ve tazminat davası."
+    },
+    {
+      "i": "s21",
+      "t": "İşveren tutanak tutmadıysa ALO 170’e ve savcılığa ihbar et; iş mahkemesinde 10 yıl içinde maddi ve manevi tazminat davası açma hakkın saklıdır."
+    },
+    {
+      "i": "s22",
+      "t": "Süreç takvimi nettir: Hastanede iş kazası kodu açılıp 3 iş günü içinde SGK’ya bildirildiğinde ilk günden rapor paran yatar; kalıcı hasar varsa ömür boyu gelir bağlanır ve 10 yıl içinde tazminat davası açılabilir."
+    },
+    {
+      "i": "s23",
+      "t": "İş kazası anında acil serviste iş kazası kodu açtırmayı, 3 iş günü SGK bildirimini ve sürekli gelir hakkını öğrendin; tedavi süresince doktorun yazdığı istirahat raporlarının parasını PTT’de bekletmeden hesabına çekmek için e-Devlet’ten IBAN tanımlaman şart."
+    },
+    {
+      "i": "s24",
+      "t": "Ekrandaki videoda rapor parası adımlarını gösteriyorum, hemen bak."
+    }
+  ],
+  "hook": "İşyerinde veya işveren servisinde kaza geçirdiğinde patronun 'masrafını ben öderim, hastanede evde düştüm de' diyorsa sakın kabul etme. O tek cümle, kalıcı bir hasar halinde ömür boyu bağlanacak sürekli iş göremezlik gelirini kendi elinle yakmak demektir.",
+  "titleShort": "İşyerinde veya işveren servisinde kaza geçirdiğinde patronun"
+}

@@ -1,0 +1,117 @@
+{
+  "id": "VID_012",
+  "endScreenId": "VID_008",
+  "text": "Market rafında ucuz görünen ürün kasada pahalı çıktı, kasiyer de 'etiket eski kalmış, sistem ne diyorsa o' dedi. 6502 sayılı Tüketici Kanunu madde 54 açık: Tüketici lehine olan düşük fiyat geçerlidir. Kasada direnirlerse hem farkı geri almanın hem mağazaya ceza kestirmenin yoluna hemen bakalım. İlk aşamada, raftan ayrılmadan kanıt fotoğrafı çekmek. Farkı gördüğün an hemen rafa dön; ürünün adı, gramajı, barkod numarası ve düşük fiyatı aynı karede net okunacak şekilde fotoğraf çek. Ardından, mağaza sorumlusuna kanunu hatırlatmak ve fişi almak. Mağaza müdürüne 6502 sayılı kanun gereği etiket ile kasa arasında fark varsa düşük fiyatın uygulanmak zorunda olduğunu sakin şekilde söyle. Düşük fiyattan satmayı reddederlerse ve ürünü aldıysan kasa fişini kesinlikle atma; barkodun fişle eşleşmesi en güçlü kanıttır. Kasiyer veya mağaza sorumlusu sana raf etiketi eski kalmış, sistemde yeni fiyat geçiyor, bu fiyattan geçmek zorundayız derse vereceğin net cevap şu: Fiyat Etiketi Yönetmeliği gereği tüketici lehine olan düşük raf fiyatını uygulamak zorundasınız, faturamı kesin. Şimdi ceza bildirimine geçiyoruz. Hemen peşinden, Ticaret Bakanlığı HFA Mobil veya e-Devlet şikayeti açmak. Telefonuna Haksız Fiyat Artışı Bildirimi yani HFA Mobil uygulamasını indir veya e-Devlet’te Haksız Fiyat Artışı Şikayet Bildirimi ekranını aç. Şikayet türü olarak Etiket ve Kasa Fiyat Farkı seçeneğini işaretle; marketin tam şube adını, açık adresini yazıp raf etiketi fotoğrafı ile kasa fişini yükleyerek gönder. Ticaret müdürlüğü denetiminde mağazaya etiket ihlalinden idari para cezası kesilir. Senin de başına markette rafta ucuz görünüp kasada yüksek fiyat çıkması geldi mi? Hangi zincirde veya üründe yaşadığını aşağıya yaz, tüketiciler dikkatli olsun. Kritik kontrol, fazla ödediğin farkı geri almak. Sadece ceza kestirmekle kalma; aradaki farkı geri almak için aynı fiş ve etiket fotoğrafını e-Devlet’ten Tüketici Hakem Heyetlerine Başvuru ekranına yükleyip ücretsiz bedel iadesi talebi oluştur. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. Kasa başında atman gereken adımları unutmamak için ekrandaki etiket hakları özet kartının ekran görüntüsünü alabilirsin. Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol. Peki fiyat farkı dışında reyonlarda en sık yapılan gizli gramaj oyununu nasıl yakalarsın? Ve son olarak, gramaj ve gizli zam kontrolü. Etikette birim fiyatın yani kilo veya litre fiyatının yazması da zorunludur; birim fiyatı gizleyen reyonları da aynı ekrandan bildirebilirsin. Süreç takvimi nettir: HFA Mobil bildirimiyle ticaret müfettişleri aynı hafta denetime çıkar ve aykırı her ürün etiketi için mağazaya ayrı idari para cezası kesilir; fark iaden ise hakem heyetinden kesin alınır. Market kasasında fazla fiyat ödememenin yolunu artık biliyorsun; peki aldığın bir elektronik ürün ya da beyaz eşya kısa sürede bozulduğunda servis kullanıcı hatası deyip senden yüksek tamir parası isterse ne yapacaksın? Ekrandaki videoda 6 ay kuralıyla ücretsiz sıfır ürün alma yolunu anlattım, hemen izle.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Market rafında ucuz görünen ürün kasada pahalı çıktı, kasiyer de 'etiket eski kalmış, sistem ne diyorsa o' dedi."
+    },
+    {
+      "i": "s2",
+      "t": "6502 sayılı Tüketici Kanunu madde 54 açık: Tüketici lehine olan düşük fiyat geçerlidir."
+    },
+    {
+      "i": "s3",
+      "t": "Kasada direnirlerse hem farkı geri almanın hem mağazaya ceza kestirmenin yoluna hemen bakalım."
+    },
+    {
+      "i": "s4",
+      "t": "İlk aşamada, raftan ayrılmadan kanıt fotoğrafı çekmek."
+    },
+    {
+      "i": "s5",
+      "t": "Farkı gördüğün an hemen rafa dön; ürünün adı, gramajı, barkod numarası ve düşük fiyatı aynı karede net okunacak şekilde fotoğraf çek."
+    },
+    {
+      "i": "s6",
+      "t": "Ardından, mağaza sorumlusuna kanunu hatırlatmak ve fişi almak."
+    },
+    {
+      "i": "s7",
+      "t": "Mağaza müdürüne 6502 sayılı kanun gereği etiket ile kasa arasında fark varsa düşük fiyatın uygulanmak zorunda olduğunu sakin şekilde söyle."
+    },
+    {
+      "i": "s8",
+      "t": "Düşük fiyattan satmayı reddederlerse ve ürünü aldıysan kasa fişini kesinlikle atma; barkodun fişle eşleşmesi en güçlü kanıttır."
+    },
+    {
+      "i": "s9",
+      "t": "Kasiyer veya mağaza sorumlusu sana raf etiketi eski kalmış, sistemde yeni fiyat geçiyor, bu fiyattan geçmek zorundayız derse vereceğin net cevap şu: Fiyat Etiketi Yönetmeliği gereği tüketici lehine olan düşük raf fiyatını uygulamak zorundasınız, faturamı kesin."
+    },
+    {
+      "i": "s10",
+      "t": "Şimdi ceza bildirimine geçiyoruz."
+    },
+    {
+      "i": "s11",
+      "t": "Hemen peşinden, Ticaret Bakanlığı HFA Mobil veya e-Devlet şikayeti açmak."
+    },
+    {
+      "i": "s12",
+      "t": "Telefonuna Haksız Fiyat Artışı Bildirimi yani HFA Mobil uygulamasını indir veya e-Devlet’te Haksız Fiyat Artışı Şikayet Bildirimi ekranını aç."
+    },
+    {
+      "i": "s13",
+      "t": "Şikayet türü olarak Etiket ve Kasa Fiyat Farkı seçeneğini işaretle; marketin tam şube adını, açık adresini yazıp raf etiketi fotoğrafı ile kasa fişini yükleyerek gönder."
+    },
+    {
+      "i": "s14",
+      "t": "Ticaret müdürlüğü denetiminde mağazaya etiket ihlalinden idari para cezası kesilir."
+    },
+    {
+      "i": "s15",
+      "t": "Senin de başına markette rafta ucuz görünüp kasada yüksek fiyat çıkması geldi mi?"
+    },
+    {
+      "i": "s16",
+      "t": "Hangi zincirde veya üründe yaşadığını aşağıya yaz, tüketiciler dikkatli olsun."
+    },
+    {
+      "i": "s17",
+      "t": "Kritik kontrol, fazla ödediğin farkı geri almak."
+    },
+    {
+      "i": "s18",
+      "t": "Sadece ceza kestirmekle kalma; aradaki farkı geri almak için aynı fiş ve etiket fotoğrafını e-Devlet’ten Tüketici Hakem Heyetlerine Başvuru ekranına yükleyip ücretsiz bedel iadesi talebi oluştur."
+    },
+    {
+      "i": "s19",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s20",
+      "t": "Kasa başında atman gereken adımları unutmamak için ekrandaki etiket hakları özet kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s21",
+      "t": "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol."
+    },
+    {
+      "i": "s22",
+      "t": "Peki fiyat farkı dışında reyonlarda en sık yapılan gizli gramaj oyununu nasıl yakalarsın?"
+    },
+    {
+      "i": "s23",
+      "t": "Ve son olarak, gramaj ve gizli zam kontrolü."
+    },
+    {
+      "i": "s24",
+      "t": "Etikette birim fiyatın yani kilo veya litre fiyatının yazması da zorunludur; birim fiyatı gizleyen reyonları da aynı ekrandan bildirebilirsin."
+    },
+    {
+      "i": "s25",
+      "t": "Süreç takvimi nettir: HFA Mobil bildirimiyle ticaret müfettişleri aynı hafta denetime çıkar ve aykırı her ürün etiketi için mağazaya ayrı idari para cezası kesilir; fark iaden ise hakem heyetinden kesin alınır."
+    },
+    {
+      "i": "s26",
+      "t": "Market kasasında fazla fiyat ödememenin yolunu artık biliyorsun; peki aldığın bir elektronik ürün ya da beyaz eşya kısa sürede bozulduğunda servis kullanıcı hatası deyip senden yüksek tamir parası isterse ne yapacaksın?"
+    },
+    {
+      "i": "s27",
+      "t": "Ekrandaki videoda 6 ay kuralıyla ücretsiz sıfır ürün alma yolunu anlattım, hemen izle."
+    }
+  ],
+  "hook": "Market rafında ucuz görünen ürün kasada pahalı çıktı, kasiyer de 'etiket eski kalmış, sistem ne diyorsa o' dedi. 6502 sayılı Tüketici Kanunu madde 54 açık: Tüketici lehine olan düşük fiyat geçerlidir.",
+  "titleShort": "Market rafında ucuz görünen ürün kasada pahalı"
+}

@@ -1,0 +1,97 @@
+{
+  "id": "VID_105",
+  "endScreenId": "VID_041",
+  "text": "Askerlik nedeniyle işten ayrılan ve aynı işyerinde en az 1 yılı dolan her erkek çalışan kıdem tazminatını eksiksiz alabilir. Bedelli askerlikte yapılan en büyük hata ise işverenin uzattığı ücretsiz izin formunu imzalayıp tazminat hakkını dondurmaktır; kritik ayrıma hemen bakalım. Başlangıçta, e-Devlet’ten resmi askerlik sevk belgeni indir. e-Devlet arama çubuğuna Askerlik Sevk Belgesi Başvurusu yaz ve Milli Savunma Bakanlığı ekranından barkodlu sevk belgeni PDF olarak al; bu belge olmadan yapılan ayrılışlarda işveren tazminatı reddedebilir. Devamında, bedelli askerlikte kritik ayrımı bilmek. Güncel mevzuatta bedelli askerlik yapanlar da fiilen askere gitmek üzere işten ayrılırsa ücretsiz izin yerine kesin çıkış yapıp sevk belgesini sunduğunda kıdem tazminatını alma hakkına sahiptir; ücretsiz izin formunu imzalarsan tazminat doğmaz. İnsan kaynakları sana bedelli askerlik 1 ay sürüyor, tazminat veremeyiz, ücretsiz izin kağıdını imzala git gel derse vereceğin net cevap şu: Ücretsiz izin formunu imzalamıyorum, muvazzaf askerlik sevk belgemle kıdem tazminatlı çıkış hakkımı kullanıyorum. Şimdi dilekçe ve noter ihtarnamesi adımına geçiyoruz. Bundan sonra, dilekçe veya noter ihtarnamesi vermek. Sevk tarihinden makul bir süre önce işverene sevk belgeni ekleyerek Muvazzaf askerlik görevi nedeniyle iş akdimi feshediyorum, kıdem tazminatım ve birikmiş izin ücretlerimin IBAN’ıma ödenmesini talep ediyorum yazılı iki nüsha dilekçe ver ve tarihli alındı imzası al; sorun çıkarırlarsa noterden gönder. Bedelli askerlikte ücretsiz izin formunu imzalamadan kıdem tazminatını eksiksiz alan var mı? İşverenin nasıl tepki verdiğini aşağıya yaz. Unutmaman gereken nokta, ihbar tazminatı kesilemez. Askerlik nedeniyle ayrılışta ihbar öneli çalışmak zorunda değilsin ve işveren senden ihbar tazminatı talep edemez. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. Sevk belgesi, bedelli ayrımı ve 2 ay işe dönüş hakkını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin. Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol. Askerlik bittiğinde eski işyerine geri dönmek istersen kaç ay içinde başvurmalısın ve işveren almazsa ne öder? Kapanışta, terhis sonrası 2 ay içinde işe geri dönme hakkı. İş Kanunu madde 31 gereği askerliğin bitiminden itibaren 2 ay içinde eski işyerine yazılı başvurursan işveren boş kadro varsa seni öncelikli işe almak zorundadır; almazsa 3 aylık ücret tutarında ek tazminat öder. Süreç takvimi nettir: Sevk belgesiyle yapılan yazılı bildirim sonrası ihbar kesintisi olmadan kıdem tazminatın doğar; ayrıca terhis sonrası 2 ay içinde eski işyerine geri dönme başvurusu yapma hakkın saklı kalır. Askerlik veya bedelli askerlik nedeniyle işten ayrılırken kıdem tazminatını nasıl alacağını öğrendin; çıkış hesabın yapılırken içeride biriken ve kullanmadığın yıllık izin günlerinin de son brüt maaşından nakit ödenmesi zorunludur. Ekrandaki videoda yıllık izin alacağını nasıl hesaplayacağını anlattım, oradan devam et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Askerlik nedeniyle işten ayrılan ve aynı işyerinde en az 1 yılı dolan her erkek çalışan kıdem tazminatını eksiksiz alabilir."
+    },
+    {
+      "i": "s2",
+      "t": "Bedelli askerlikte yapılan en büyük hata ise işverenin uzattığı ücretsiz izin formunu imzalayıp tazminat hakkını dondurmaktır; kritik ayrıma hemen bakalım."
+    },
+    {
+      "i": "s3",
+      "t": "Başlangıçta, e-Devlet’ten resmi askerlik sevk belgeni indir. e-Devlet arama çubuğuna Askerlik Sevk Belgesi Başvurusu yaz ve Milli Savunma Bakanlığı ekranından barkodlu sevk belgeni PDF olarak al; bu belge olmadan yapılan ayrılışlarda işveren tazminatı reddedebilir."
+    },
+    {
+      "i": "s4",
+      "t": "Devamında, bedelli askerlikte kritik ayrımı bilmek."
+    },
+    {
+      "i": "s5",
+      "t": "Güncel mevzuatta bedelli askerlik yapanlar da fiilen askere gitmek üzere işten ayrılırsa ücretsiz izin yerine kesin çıkış yapıp sevk belgesini sunduğunda kıdem tazminatını alma hakkına sahiptir; ücretsiz izin formunu imzalarsan tazminat doğmaz."
+    },
+    {
+      "i": "s6",
+      "t": "İnsan kaynakları sana bedelli askerlik 1 ay sürüyor, tazminat veremeyiz, ücretsiz izin kağıdını imzala git gel derse vereceğin net cevap şu: Ücretsiz izin formunu imzalamıyorum, muvazzaf askerlik sevk belgemle kıdem tazminatlı çıkış hakkımı kullanıyorum."
+    },
+    {
+      "i": "s7",
+      "t": "Şimdi dilekçe ve noter ihtarnamesi adımına geçiyoruz."
+    },
+    {
+      "i": "s8",
+      "t": "Bundan sonra, dilekçe veya noter ihtarnamesi vermek."
+    },
+    {
+      "i": "s9",
+      "t": "Sevk tarihinden makul bir süre önce işverene sevk belgeni ekleyerek Muvazzaf askerlik görevi nedeniyle iş akdimi feshediyorum, kıdem tazminatım ve birikmiş izin ücretlerimin IBAN’ıma ödenmesini talep ediyorum yazılı iki nüsha dilekçe ver ve tarihli alındı imzası al; sorun çıkarırlarsa noterden gönder."
+    },
+    {
+      "i": "s10",
+      "t": "Bedelli askerlikte ücretsiz izin formunu imzalamadan kıdem tazminatını eksiksiz alan var mı?"
+    },
+    {
+      "i": "s11",
+      "t": "İşverenin nasıl tepki verdiğini aşağıya yaz."
+    },
+    {
+      "i": "s12",
+      "t": "Unutmaman gereken nokta, ihbar tazminatı kesilemez."
+    },
+    {
+      "i": "s13",
+      "t": "Askerlik nedeniyle ayrılışta ihbar öneli çalışmak zorunda değilsin ve işveren senden ihbar tazminatı talep edemez."
+    },
+    {
+      "i": "s14",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s15",
+      "t": "Sevk belgesi, bedelli ayrımı ve 2 ay işe dönüş hakkını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s16",
+      "t": "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol."
+    },
+    {
+      "i": "s17",
+      "t": "Askerlik bittiğinde eski işyerine geri dönmek istersen kaç ay içinde başvurmalısın ve işveren almazsa ne öder?"
+    },
+    {
+      "i": "s18",
+      "t": "Kapanışta, terhis sonrası 2 ay içinde işe geri dönme hakkı."
+    },
+    {
+      "i": "s19",
+      "t": "İş Kanunu madde 31 gereği askerliğin bitiminden itibaren 2 ay içinde eski işyerine yazılı başvurursan işveren boş kadro varsa seni öncelikli işe almak zorundadır; almazsa 3 aylık ücret tutarında ek tazminat öder."
+    },
+    {
+      "i": "s20",
+      "t": "Süreç takvimi nettir: Sevk belgesiyle yapılan yazılı bildirim sonrası ihbar kesintisi olmadan kıdem tazminatın doğar; ayrıca terhis sonrası 2 ay içinde eski işyerine geri dönme başvurusu yapma hakkın saklı kalır."
+    },
+    {
+      "i": "s21",
+      "t": "Askerlik veya bedelli askerlik nedeniyle işten ayrılırken kıdem tazminatını nasıl alacağını öğrendin; çıkış hesabın yapılırken içeride biriken ve kullanmadığın yıllık izin günlerinin de son brüt maaşından nakit ödenmesi zorunludur."
+    },
+    {
+      "i": "s22",
+      "t": "Ekrandaki videoda yıllık izin alacağını nasıl hesaplayacağını anlattım, oradan devam et."
+    }
+  ],
+  "hook": "Askerlik nedeniyle işten ayrılan ve aynı işyerinde en az 1 yılı dolan her erkek çalışan kıdem tazminatını eksiksiz alabilir. Bedelli askerlikte yapılan en büyük hata ise işverenin uzattığı ücretsiz izin formunu imzalayıp tazminat hakkını dondurmaktır; kritik ayrıma hemen bakalım.",
+  "titleShort": "Askerlik nedeniyle işten ayrılan ve aynı işyerinde"
+}

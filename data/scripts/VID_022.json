@@ -1,0 +1,113 @@
+{
+  "id": "VID_022",
+  "endScreenId": "VID_021",
+  "text": "Evi kiralarken önüne konulan boş tarihli tahliye taahhütnamesini imzaladın ve şimdi ev sahibi seni çıkarmakla tehdit ediyor. Hemen evi boşaltma; her tahliye taahhütnamesi geçerli değildir ve doğru itirazlarla icra takibini anında durdurabilirsin. İlk kural, kira sözleşmesiyle aynı tarih tuzağını kontrol etmek. Yargıtay’a göre tahliye taahhütnamesi kira sözleşmesiyle aynı gün veya daha önce imzalandıysa kiracının iradesi baskı altında olduğu için kesinlikle geçersizdir. Eğer boş kağıt imzaladıysan o gün çektiğin fotoğraf, WhatsApp yazışması veya emlakçı şahitliği gibi tüm kayıtları mutlaka arşivle. İkinci kritik nokta, aile konutu kalkanını devreye sokmak. Evliysen ve o evde ailenle oturuyorsan, kira sözleşmesi tek eş üstüne olsa bile diğer eşin açık yazılı rızası alınmadan verilen tahliye taahhütnamesine karşı aile konutu itirazı yapılabilir. Bunun için eşin nüfus kayıt örneği ve ikametgahla ev sahibine evin aile konutu olduğunu yazılı bildirebilir veya icra aşamasında itiraz edebilir. Ev sahibin sana elinde imzan var, boş verdiysen senin sorunun, bu hafta evi boşaltmak zorundasın derse vereceğin net cevap şu: Kira sözleşmesiyle aynı gün veya eş rızası olmadan alınan taahhütname geçersizdir, yasal itiraz hakkımı kullanıyorum. Şimdi ev sahiplerinin sıkça kaçırdığı 1 aylık süreye bakıyoruz. Üçüncü hamle, bir aylık hak düşürücü süreyi kontrol etmek. Ev sahibi taahhütnamede yazan tahliye tarihinden itibaren tam bir ay içinde icra takibi başlatmaz veya tahliye davası açmazsa, o taahhütname artık hukuken geçersiz hale gelir. Senden de evi kiralarken kira kontratının yanında boş tarihli tahliye taahhütnamesi imzalaman istendi mi? Nasıl tepki verdiğini aşağıya yaz, kiracılar bu tuzağı bilsin. Dördüncü detay, icra tahliye emri gelirse 7 gün içinde itiraz etmek. Tebligatı aldığın günden itibaren tam 7 gün içinde ilgili icra dairesine yazılı dilekçe ver. Dilekçede taahhütnamenin kira sözleşmesiyle aynı gün boş alındığını, düzenleme ve tahliye tarihlerinin sonradan doldurulduğunu ve varsa imzaya veya aile konutu rızasına aykırılığı belirterek itiraz et; takip anında durur. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. 7 gün icra itirazı ve geçersizlik şartlarını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin. Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol. Peki itirazınla icra takibi durduğunda süreç nasıl ilerler ve seni ne korur? Son hamle, duran takipte dava süreci. Takip durduğunda ev sahibi tahliye için Sulh Hukuk Mahkemesi’nde dava açmak zorunda kalır ve tüm delillerinle savunma hakkı kazanırsın. Süreç takvimi kritiktir: İcra ödeme emrinden itibaren 7 gün içinde itiraz ettiğin an tahliye takibi derhal durur ve mahkeme kesin karar verene kadar kimse seni evinden çıkaramaz. Boş tahliye taahhütnamesine karşı itiraz kalkanlarını öğrendin; eğer ev sahibin bu kez 'oğlum gelecek, kendim oturacağım' diyerek seni çıkarıp evi başkasına kiralarsa çok daha büyük bir tazminat hakkın doğar. Ekrandaki videoda 1 yıllık kira tazminatını nasıl alacağını anlattım, mutlaka izle.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Evi kiralarken önüne konulan boş tarihli tahliye taahhütnamesini imzaladın ve şimdi ev sahibi seni çıkarmakla tehdit ediyor."
+    },
+    {
+      "i": "s2",
+      "t": "Hemen evi boşaltma; her tahliye taahhütnamesi geçerli değildir ve doğru itirazlarla icra takibini anında durdurabilirsin."
+    },
+    {
+      "i": "s3",
+      "t": "İlk kural, kira sözleşmesiyle aynı tarih tuzağını kontrol etmek."
+    },
+    {
+      "i": "s4",
+      "t": "Yargıtay’a göre tahliye taahhütnamesi kira sözleşmesiyle aynı gün veya daha önce imzalandıysa kiracının iradesi baskı altında olduğu için kesinlikle geçersizdir."
+    },
+    {
+      "i": "s5",
+      "t": "Eğer boş kağıt imzaladıysan o gün çektiğin fotoğraf, WhatsApp yazışması veya emlakçı şahitliği gibi tüm kayıtları mutlaka arşivle."
+    },
+    {
+      "i": "s6",
+      "t": "İkinci kritik nokta, aile konutu kalkanını devreye sokmak."
+    },
+    {
+      "i": "s7",
+      "t": "Evliysen ve o evde ailenle oturuyorsan, kira sözleşmesi tek eş üstüne olsa bile diğer eşin açık yazılı rızası alınmadan verilen tahliye taahhütnamesine karşı aile konutu itirazı yapılabilir."
+    },
+    {
+      "i": "s8",
+      "t": "Bunun için eşin nüfus kayıt örneği ve ikametgahla ev sahibine evin aile konutu olduğunu yazılı bildirebilir veya icra aşamasında itiraz edebilir."
+    },
+    {
+      "i": "s9",
+      "t": "Ev sahibin sana elinde imzan var, boş verdiysen senin sorunun, bu hafta evi boşaltmak zorundasın derse vereceğin net cevap şu: Kira sözleşmesiyle aynı gün veya eş rızası olmadan alınan taahhütname geçersizdir, yasal itiraz hakkımı kullanıyorum."
+    },
+    {
+      "i": "s10",
+      "t": "Şimdi ev sahiplerinin sıkça kaçırdığı 1 aylık süreye bakıyoruz."
+    },
+    {
+      "i": "s11",
+      "t": "Üçüncü hamle, bir aylık hak düşürücü süreyi kontrol etmek."
+    },
+    {
+      "i": "s12",
+      "t": "Ev sahibi taahhütnamede yazan tahliye tarihinden itibaren tam bir ay içinde icra takibi başlatmaz veya tahliye davası açmazsa, o taahhütname artık hukuken geçersiz hale gelir."
+    },
+    {
+      "i": "s13",
+      "t": "Senden de evi kiralarken kira kontratının yanında boş tarihli tahliye taahhütnamesi imzalaman istendi mi?"
+    },
+    {
+      "i": "s14",
+      "t": "Nasıl tepki verdiğini aşağıya yaz, kiracılar bu tuzağı bilsin."
+    },
+    {
+      "i": "s15",
+      "t": "Dördüncü detay, icra tahliye emri gelirse 7 gün içinde itiraz etmek."
+    },
+    {
+      "i": "s16",
+      "t": "Tebligatı aldığın günden itibaren tam 7 gün içinde ilgili icra dairesine yazılı dilekçe ver."
+    },
+    {
+      "i": "s17",
+      "t": "Dilekçede taahhütnamenin kira sözleşmesiyle aynı gün boş alındığını, düzenleme ve tahliye tarihlerinin sonradan doldurulduğunu ve varsa imzaya veya aile konutu rızasına aykırılığı belirterek itiraz et; takip anında durur."
+    },
+    {
+      "i": "s18",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s19",
+      "t": "7 gün icra itirazı ve geçersizlik şartlarını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s20",
+      "t": "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol."
+    },
+    {
+      "i": "s21",
+      "t": "Peki itirazınla icra takibi durduğunda süreç nasıl ilerler ve seni ne korur?"
+    },
+    {
+      "i": "s22",
+      "t": "Son hamle, duran takipte dava süreci."
+    },
+    {
+      "i": "s23",
+      "t": "Takip durduğunda ev sahibi tahliye için Sulh Hukuk Mahkemesi’nde dava açmak zorunda kalır ve tüm delillerinle savunma hakkı kazanırsın."
+    },
+    {
+      "i": "s24",
+      "t": "Süreç takvimi kritiktir: İcra ödeme emrinden itibaren 7 gün içinde itiraz ettiğin an tahliye takibi derhal durur ve mahkeme kesin karar verene kadar kimse seni evinden çıkaramaz."
+    },
+    {
+      "i": "s25",
+      "t": "Boş tahliye taahhütnamesine karşı itiraz kalkanlarını öğrendin; eğer ev sahibin bu kez 'oğlum gelecek, kendim oturacağım' diyerek seni çıkarıp evi başkasına kiralarsa çok daha büyük bir tazminat hakkın doğar."
+    },
+    {
+      "i": "s26",
+      "t": "Ekrandaki videoda 1 yıllık kira tazminatını nasıl alacağını anlattım, mutlaka izle."
+    }
+  ],
+  "hook": "Evi kiralarken önüne konulan boş tarihli tahliye taahhütnamesini imzaladın ve şimdi ev sahibi seni çıkarmakla tehdit ediyor. Hemen evi boşaltma; her tahliye taahhütnamesi geçerli değildir ve doğru itirazlarla icra takibini anında durdurabilirsin.",
+  "titleShort": "Evi kiralarken önüne konulan boş tarihli tahliye"
+}

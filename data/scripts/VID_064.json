@@ -1,0 +1,97 @@
+{
+  "id": "VID_064",
+  "endScreenId": "VID_058",
+  "text": "Elektrik ve doğalgaz faturaların bütçeni zorluyorsa kaymakamlığa bile gitmeden e-Devlet’ten her ay düzenli enerji desteği alabilirsin. Birçok kiracı ev sahibi olmadığı için başvuramayacağını sanıyor; oysa faturanın hanedeki bir bireyin üzerine olması yeterli. İlk kural, başvuru şartlarını kontrol etmek. Evde kiracı veya ev sahibi olman fark etmez; önemli olan ikamet ettiğin mesken tipi elektrik veya doğalgaz faturasının hanede yaşayan bir bireyin adına kayıtlı olması ve hane içi kişi başı aylık gelirin yasal muhtaçlık sınırının altında kalmasıdır. İkinci kritik nokta, e-Devlet Sosyal Yardım formunu açmak. e-Devlet’e giriş yap, arama çubuğuna Sosyal Yardım Başvuru Hizmeti yaz ve Aile ve Sosyal Hizmetler Bakanlığı ekranını aç. Sağ üstteki Yeni Başvuru butonuna tıkla, aydınlatma metnini onayla ve hane gelir ile ikamet bilgilerini eksiksiz doldur. Birçok kiracı ev sahibi değilim veya faturada indirim bana çıkmaz diye düşünerek bu 2 dakikalık ekranı hiç açmıyor; oysa faturanın hanedeki bir bireyin üzerine olması yeterlidir. Şimdi ret yememek için fatura tesisat ve abone numarasını doğru girme adımına geçiyoruz. Üçüncü hamle, fatura tesisat ve abone numarasını doğru girmek. Formun ilgili bölümünde elektrik ve doğalgaz tüketim desteği seçeneklerini işaretle; faturanın üst köşesinde yazan Mesken Abone veya Tesisat Numarasını tek rakam hatası yapmadan girip başvuruyu tamamla. Senin çevrende veya ailende e-Devlet’ten elektrik ve doğalgaz fatura desteğinden yararlanan var mı? Başvurusu kaç günde onaylandı, aşağıya yaz. Dördüncü detay, onay sonucunu e-Devlet’ten takip etmek. Arama çubuğuna Sosyal Yardım Bilgileri Sorgulama yaz; Vakıf Mütevelli Heyeti incelemesi bitip durum Devam Ediyor veya Ödeme Hazır göründüğünde desteğin tanımlanmış olur. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. Başvuru ekranını ve PTT ödeme adımını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin. Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol. Destek onaylandığında indirimi faturandan düşmek için PTT’de veya mobilde nasıl ödeme yapacaksın? Son hamle, PTT’den faturanı indirimli ödemek. Destek nakit verilmez; kimliğin ve faturanla PTT şubesine giderek ya da PTT Mobil uygulamasındaki Fatura Ödeme ekranından destek tutarını doğrudan elektrik ve doğalgaz faturandan düşerek ödersin. Süreç takvimi düzenlidir: Sosyal Yardım başvurusu genellikle 15 ila 30 gün içinde sonuçlanır ve onaylandığı günden itibaren desteğin her ay PTT faturandan otomatik düşer. e-Devlet üzerinden elektrik ve doğalgaz fatura desteğine nasıl başvuracağını öğrendin; buna ek olarak eski taşındığın evlerden kalan elektrik, su ve doğalgaz güvence bedelleri de enflasyon farkıyla adına bekliyor olabilir. Ekrandaki videoda eski abonelik depozitolarını hesabına nasıl çekeceğini gösteriyorum, hemen kontrol et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Elektrik ve doğalgaz faturaların bütçeni zorluyorsa kaymakamlığa bile gitmeden e-Devlet’ten her ay düzenli enerji desteği alabilirsin."
+    },
+    {
+      "i": "s2",
+      "t": "Birçok kiracı ev sahibi olmadığı için başvuramayacağını sanıyor; oysa faturanın hanedeki bir bireyin üzerine olması yeterli."
+    },
+    {
+      "i": "s3",
+      "t": "İlk kural, başvuru şartlarını kontrol etmek."
+    },
+    {
+      "i": "s4",
+      "t": "Evde kiracı veya ev sahibi olman fark etmez; önemli olan ikamet ettiğin mesken tipi elektrik veya doğalgaz faturasının hanede yaşayan bir bireyin adına kayıtlı olması ve hane içi kişi başı aylık gelirin yasal muhtaçlık sınırının altında kalmasıdır."
+    },
+    {
+      "i": "s5",
+      "t": "İkinci kritik nokta, e-Devlet Sosyal Yardım formunu açmak. e-Devlet’e giriş yap, arama çubuğuna Sosyal Yardım Başvuru Hizmeti yaz ve Aile ve Sosyal Hizmetler Bakanlığı ekranını aç."
+    },
+    {
+      "i": "s6",
+      "t": "Sağ üstteki Yeni Başvuru butonuna tıkla, aydınlatma metnini onayla ve hane gelir ile ikamet bilgilerini eksiksiz doldur."
+    },
+    {
+      "i": "s7",
+      "t": "Birçok kiracı ev sahibi değilim veya faturada indirim bana çıkmaz diye düşünerek bu 2 dakikalık ekranı hiç açmıyor; oysa faturanın hanedeki bir bireyin üzerine olması yeterlidir."
+    },
+    {
+      "i": "s8",
+      "t": "Şimdi ret yememek için fatura tesisat ve abone numarasını doğru girme adımına geçiyoruz."
+    },
+    {
+      "i": "s9",
+      "t": "Üçüncü hamle, fatura tesisat ve abone numarasını doğru girmek."
+    },
+    {
+      "i": "s10",
+      "t": "Formun ilgili bölümünde elektrik ve doğalgaz tüketim desteği seçeneklerini işaretle; faturanın üst köşesinde yazan Mesken Abone veya Tesisat Numarasını tek rakam hatası yapmadan girip başvuruyu tamamla."
+    },
+    {
+      "i": "s11",
+      "t": "Senin çevrende veya ailende e-Devlet’ten elektrik ve doğalgaz fatura desteğinden yararlanan var mı?"
+    },
+    {
+      "i": "s12",
+      "t": "Başvurusu kaç günde onaylandı, aşağıya yaz."
+    },
+    {
+      "i": "s13",
+      "t": "Dördüncü detay, onay sonucunu e-Devlet’ten takip etmek."
+    },
+    {
+      "i": "s14",
+      "t": "Arama çubuğuna Sosyal Yardım Bilgileri Sorgulama yaz; Vakıf Mütevelli Heyeti incelemesi bitip durum Devam Ediyor veya Ödeme Hazır göründüğünde desteğin tanımlanmış olur."
+    },
+    {
+      "i": "s15",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s16",
+      "t": "Başvuru ekranını ve PTT ödeme adımını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s17",
+      "t": "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol."
+    },
+    {
+      "i": "s18",
+      "t": "Destek onaylandığında indirimi faturandan düşmek için PTT’de veya mobilde nasıl ödeme yapacaksın?"
+    },
+    {
+      "i": "s19",
+      "t": "Son hamle, PTT’den faturanı indirimli ödemek."
+    },
+    {
+      "i": "s20",
+      "t": "Destek nakit verilmez; kimliğin ve faturanla PTT şubesine giderek ya da PTT Mobil uygulamasındaki Fatura Ödeme ekranından destek tutarını doğrudan elektrik ve doğalgaz faturandan düşerek ödersin."
+    },
+    {
+      "i": "s21",
+      "t": "Süreç takvimi düzenlidir: Sosyal Yardım başvurusu genellikle 15 ila 30 gün içinde sonuçlanır ve onaylandığı günden itibaren desteğin her ay PTT faturandan otomatik düşer. e-Devlet üzerinden elektrik ve doğalgaz fatura desteğine nasıl başvuracağını öğrendin; buna ek olarak eski taşındığın evlerden kalan elektrik, su ve doğalgaz güvence bedelleri de enflasyon farkıyla adına bekliyor olabilir."
+    },
+    {
+      "i": "s22",
+      "t": "Ekrandaki videoda eski abonelik depozitolarını hesabına nasıl çekeceğini gösteriyorum, hemen kontrol et."
+    }
+  ],
+  "hook": "Elektrik ve doğalgaz faturaların bütçeni zorluyorsa kaymakamlığa bile gitmeden e-Devlet’ten her ay düzenli enerji desteği alabilirsin. Birçok kiracı ev sahibi olmadığı için başvuramayacağını sanıyor; oysa faturanın hanedeki bir bireyin üzerine olması yeterli.",
+  "titleShort": "Elektrik ve doğalgaz faturaların bütçeni zorluyorsa kaymakamlığa"
+}

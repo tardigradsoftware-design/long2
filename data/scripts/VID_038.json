@@ -1,0 +1,113 @@
+{
+  "id": "VID_038",
+  "endScreenId": "VID_013",
+  "text": "İnternet siparişin kırık veya eksik geldi, kargo kuryesi de 'tutanak tutamam, işim var' deyip kapıdan gitti. Satıcıların arkasına saklandığı 'kargo tutanağı yoksa iade yok' bahanesi kanuna aykırıdır; çünkü ürün sağlam ulaşana kadar sorumluluk doğrudan satıcıdadır. Öncelikle, kapıda hasar görürsen teslim alma veya tutanak iste. Kargo poşeti yırtık, ıslak veya kutusu belirgin şekilde ezikse kuryeden Hasar Tespit Tutanağı düzenlemesini iste. Kurye tutanak tutmayı reddederse imza atma, teslim kodunu verme ve paketi Hasarlı olduğu için teslim alınmadı gerekçesiyle geri gönder. Bunun yanında, kurye gittikten sonra açıyorsan kesintisiz video çek. Paket dıştan sağlam görünüyorsa kutuyu bıçakla açmadan önce telefon kamerasını aç. Kargo barkodunu, adını, bantların henüz kesilmediğini net göstererek kutuyu açıp içindeki hasarı veya eksik ürünü tek parça, durdurulmamış videoya kaydet. Satıcı sana kargo tutanağı tutturmamışsın, ürün kırık geldiyse kargo şirketiyle kendin uğraş derse vereceğin net cevap şu: 6502 sayılı kanuna göre ürün sağlam teslim edilene kadar tüm sorumluluk satıcıya aittir, açılış videomla resmi iade talebimi açıyorum. Şimdi kanunun satıcıya yüklediği sorumluluğa geçiyoruz. Gelelim asıl kısma, kanundaki satıcı sorumluluğunu bilmek. 6502 sayılı kanuna göre mal sana hasarsız teslim edilene kadar taşıma sırasındaki tüm kayıp ve hasardan satıcı sorumludur. Satıcı kargo tutanağı yoksa iade alamam diyemez; aynı gün e-ticaret platformunun destek panelinden Hasarlı veya Eksik Ürün Bildirimi açıp videonu yükle. Senin de kargon kırık veya eksik geldiğinde kurye beklemeyip gittiği için satıcının iadeyi reddettiği oldu mu? Hangi firmada yaşadığını aşağıya yaz. Bir diğer önemli nokta, satıcı reddederse e-Devlet Tüketici Hakem Heyeti’ne başvur. e-Devlet’te Tüketici Hakem Heyetlerine Başvuru ekranına gir, faturan üzerindeki satıcı vergi numarasını yaz, talep türüne Bedel İadesi veya Ayıpsız Misli ile Değişim seç. Faturanı, açılış videondan alınmış net kareleri, video bulut linkini ve satıcının ret yazışmasını yükleyip onayla. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. Açılış videosu kuralını ve TÜBİS adımlarını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin. Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol. Hakem heyeti kararı çıktığında kargo şirketiyle uğraşmadan paranı kimden tahsil edeceksin? Son olarak, ücretsiz karar ve kesin tahsilat. Heyet karar verdiğinde satıcı kargo firmasını bahane edemeden paranı iade etmek veya yeni ürünü göndermek zorundadır. Süreç takvimi nettir: Açılış videosuyla e-Devlet TÜBİS’e başvurduğunda ortalama 2 ila 4 ay içinde kargo şirketiyle hiç uğraşmadan satıcıdan tam para iadesi veya yenisiyle değişim kararı çıkar. Hasarlı veya eksik gelen kargoda kurye tutanak tutmasa bile paranı satıcıdan almayı öğrendin; ürün sağlam geldi ama beğenmeyip iade etmek istediğinde satıcı 'kutusu açıldı' diyerek reddediyorsa yine kanun senden yana. Ekrandaki videoda 14 gün cayma hakkını nasıl kullanacağını gösteriyorum, oradan devam et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "İnternet siparişin kırık veya eksik geldi, kargo kuryesi de 'tutanak tutamam, işim var' deyip kapıdan gitti."
+    },
+    {
+      "i": "s2",
+      "t": "Satıcıların arkasına saklandığı 'kargo tutanağı yoksa iade yok' bahanesi kanuna aykırıdır; çünkü ürün sağlam ulaşana kadar sorumluluk doğrudan satıcıdadır."
+    },
+    {
+      "i": "s3",
+      "t": "Öncelikle, kapıda hasar görürsen teslim alma veya tutanak iste."
+    },
+    {
+      "i": "s4",
+      "t": "Kargo poşeti yırtık, ıslak veya kutusu belirgin şekilde ezikse kuryeden Hasar Tespit Tutanağı düzenlemesini iste."
+    },
+    {
+      "i": "s5",
+      "t": "Kurye tutanak tutmayı reddederse imza atma, teslim kodunu verme ve paketi Hasarlı olduğu için teslim alınmadı gerekçesiyle geri gönder."
+    },
+    {
+      "i": "s6",
+      "t": "Bunun yanında, kurye gittikten sonra açıyorsan kesintisiz video çek."
+    },
+    {
+      "i": "s7",
+      "t": "Paket dıştan sağlam görünüyorsa kutuyu bıçakla açmadan önce telefon kamerasını aç."
+    },
+    {
+      "i": "s8",
+      "t": "Kargo barkodunu, adını, bantların henüz kesilmediğini net göstererek kutuyu açıp içindeki hasarı veya eksik ürünü tek parça, durdurulmamış videoya kaydet."
+    },
+    {
+      "i": "s9",
+      "t": "Satıcı sana kargo tutanağı tutturmamışsın, ürün kırık geldiyse kargo şirketiyle kendin uğraş derse vereceğin net cevap şu: 6502 sayılı kanuna göre ürün sağlam teslim edilene kadar tüm sorumluluk satıcıya aittir, açılış videomla resmi iade talebimi açıyorum."
+    },
+    {
+      "i": "s10",
+      "t": "Şimdi kanunun satıcıya yüklediği sorumluluğa geçiyoruz."
+    },
+    {
+      "i": "s11",
+      "t": "Gelelim asıl kısma, kanundaki satıcı sorumluluğunu bilmek."
+    },
+    {
+      "i": "s12",
+      "t": "6502 sayılı kanuna göre mal sana hasarsız teslim edilene kadar taşıma sırasındaki tüm kayıp ve hasardan satıcı sorumludur."
+    },
+    {
+      "i": "s13",
+      "t": "Satıcı kargo tutanağı yoksa iade alamam diyemez; aynı gün e-ticaret platformunun destek panelinden Hasarlı veya Eksik Ürün Bildirimi açıp videonu yükle."
+    },
+    {
+      "i": "s14",
+      "t": "Senin de kargon kırık veya eksik geldiğinde kurye beklemeyip gittiği için satıcının iadeyi reddettiği oldu mu?"
+    },
+    {
+      "i": "s15",
+      "t": "Hangi firmada yaşadığını aşağıya yaz."
+    },
+    {
+      "i": "s16",
+      "t": "Bir diğer önemli nokta, satıcı reddederse e-Devlet Tüketici Hakem Heyeti’ne başvur. e-Devlet’te Tüketici Hakem Heyetlerine Başvuru ekranına gir, faturan üzerindeki satıcı vergi numarasını yaz, talep türüne Bedel İadesi veya Ayıpsız Misli ile Değişim seç."
+    },
+    {
+      "i": "s17",
+      "t": "Faturanı, açılış videondan alınmış net kareleri, video bulut linkini ve satıcının ret yazışmasını yükleyip onayla."
+    },
+    {
+      "i": "s18",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s19",
+      "t": "Açılış videosu kuralını ve TÜBİS adımlarını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s20",
+      "t": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol."
+    },
+    {
+      "i": "s21",
+      "t": "Hakem heyeti kararı çıktığında kargo şirketiyle uğraşmadan paranı kimden tahsil edeceksin?"
+    },
+    {
+      "i": "s22",
+      "t": "Son olarak, ücretsiz karar ve kesin tahsilat."
+    },
+    {
+      "i": "s23",
+      "t": "Heyet karar verdiğinde satıcı kargo firmasını bahane edemeden paranı iade etmek veya yeni ürünü göndermek zorundadır."
+    },
+    {
+      "i": "s24",
+      "t": "Süreç takvimi nettir: Açılış videosuyla e-Devlet TÜBİS’e başvurduğunda ortalama 2 ila 4 ay içinde kargo şirketiyle hiç uğraşmadan satıcıdan tam para iadesi veya yenisiyle değişim kararı çıkar."
+    },
+    {
+      "i": "s25",
+      "t": "Hasarlı veya eksik gelen kargoda kurye tutanak tutmasa bile paranı satıcıdan almayı öğrendin; ürün sağlam geldi ama beğenmeyip iade etmek istediğinde satıcı 'kutusu açıldı' diyerek reddediyorsa yine kanun senden yana."
+    },
+    {
+      "i": "s26",
+      "t": "Ekrandaki videoda 14 gün cayma hakkını nasıl kullanacağını gösteriyorum, oradan devam et."
+    }
+  ],
+  "hook": "İnternet siparişin kırık veya eksik geldi, kargo kuryesi de 'tutanak tutamam, işim var' deyip kapıdan gitti. Satıcıların arkasına saklandığı 'kargo tutanağı yoksa iade yok' bahanesi kanuna aykırıdır; çünkü ürün sağlam ulaşana kadar sorumluluk doğrudan satıcıdadır.",
+  "titleShort": "İnternet siparişin kırık veya eksik geldi, kargo"
+}

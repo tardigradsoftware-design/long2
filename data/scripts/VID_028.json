@@ -1,0 +1,113 @@
+{
+  "id": "VID_028",
+  "endScreenId": "VID_014",
+  "text": "Tek bir rakam hatasıyla yanlış IBAN’a para gönderdin ve karşı taraf 'harcadım, vermiyorum' diyorsa paran yanmadı. Banka parayı tek başına geri çekemez ama Türk Ceza Kanunu’ndaki hapis cezalı suç maddesini devreye soktuğunda karşı tarafı hızla masaya oturtursun. İlk kural, ilk saatte bankana resmi hatalı transfer kaydı açtırmak. Kendi bankanın çağrı merkezini ara veya mobil uygulamadaki Destek bölümünden Hatalı Transfer İade Talebi oluştur. Transfer dekontunu PDF olarak indir ve bankanın verdiği kayıt numarasını not et. Bankan, alıcı bankaya resmi iade mesajı iletir; ancak alıcı onay vermezse banka hesaptan zorla para çekemez. İkinci kritik nokta, karşı tarafın işlediği suçu bilmek. Hesabına yanlışlıkla gelen parayı iade etmeyen veya harcayan kişi sadece borçlu olmaz; Türk Ceza Kanunu madde 160 gereği Hata Sonucu Ele Geçmiş Eşya Üzerinde Tasarruf suçunu işlemiş olur ve hapis ya da adli para cezasıyla yargılanır. Paranın yanlış gittiği kişi sana ben senden para istemedim, kendi hatan, harcadım veremem derse vereceğin net cevap şu: Hata ile ele geçen parayı iade etmemek TCK madde 160 kapsamında hapis cezalı suçtur, bankamın kaydıyla savcılığa başvuruyorum. Şimdi bankadan resmi olumsuz dönüş yazısını alma adımına geçiyoruz. Üçüncü hamle, bankadan olumsuz dönüş yazısını almak. Alıcı iadeyi reddeder veya bankaya dönüş yapmazsa, bankandan iade talebinin sonuçsuz kaldığına dair yazılı e-posta veya belge iste. Senin veya bir yakınının yanlış IBAN’a FAST veya EFT gönderdiği oldu mu? Karşı taraf parayı gönüllü iade etti mi, aşağıya yaz. Dördüncü detay, Cumhuriyet Başsavcılığı’na suç duyurusu yapmak. Dekontun, kimlik fotokopin ve bankanın yazılı dönüşüyle en yakın adliyedeki Cumhuriyet Başsavcılığı’na gidip TCK 160 kapsamında şikayet dilekçesi ver. Alıcı ifadeye çağrıldığında sabıka riski nedeniyle çoğu zaman parayı derhal iade edip uzlaşmak ister. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. TCK 160 ve banka adımlarını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin. Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol. Savcılık sürecine paralel olarak paranı yasal faiziyle tahsil etmenin ikinci yolu nedir? Son hamle, eş zamanlı ilamsız icra takibi başlatmak. Türk Borçlar Kanunu Sebepsiz Zenginleşme hükümlerine dayanarak dekontunla icra takibi başlatıp paranı yasal faizi ve tüm takip masraflarıyla birlikte tahsil edebilirsin. Süreç takvimi şöyledir: Banka karşı tarafa genellikle 3 ila 7 iş gününde ulaşır; iade olmazsa savcılık soruşturması ve ilamsız icra takibiyle para yasal faiziyle tahsil edilir. Yanlış IBAN’a giden EFT veya FAST parasını yasal yolla nasıl geri alacağını öğrendin; eğer para transferi değil de kredi kartından haberin olmadan internet alışverişi çekildiyse çok daha hızlı çalışan ters ibraz hakkın var. Ekrandaki videoda chargeback sürecini adım adım anlattım, hemen incele.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Tek bir rakam hatasıyla yanlış IBAN’a para gönderdin ve karşı taraf 'harcadım, vermiyorum' diyorsa paran yanmadı."
+    },
+    {
+      "i": "s2",
+      "t": "Banka parayı tek başına geri çekemez ama Türk Ceza Kanunu’ndaki hapis cezalı suç maddesini devreye soktuğunda karşı tarafı hızla masaya oturtursun."
+    },
+    {
+      "i": "s3",
+      "t": "İlk kural, ilk saatte bankana resmi hatalı transfer kaydı açtırmak."
+    },
+    {
+      "i": "s4",
+      "t": "Kendi bankanın çağrı merkezini ara veya mobil uygulamadaki Destek bölümünden Hatalı Transfer İade Talebi oluştur."
+    },
+    {
+      "i": "s5",
+      "t": "Transfer dekontunu PDF olarak indir ve bankanın verdiği kayıt numarasını not et."
+    },
+    {
+      "i": "s6",
+      "t": "Bankan, alıcı bankaya resmi iade mesajı iletir; ancak alıcı onay vermezse banka hesaptan zorla para çekemez."
+    },
+    {
+      "i": "s7",
+      "t": "İkinci kritik nokta, karşı tarafın işlediği suçu bilmek."
+    },
+    {
+      "i": "s8",
+      "t": "Hesabına yanlışlıkla gelen parayı iade etmeyen veya harcayan kişi sadece borçlu olmaz; Türk Ceza Kanunu madde 160 gereği Hata Sonucu Ele Geçmiş Eşya Üzerinde Tasarruf suçunu işlemiş olur ve hapis ya da adli para cezasıyla yargılanır."
+    },
+    {
+      "i": "s9",
+      "t": "Paranın yanlış gittiği kişi sana ben senden para istemedim, kendi hatan, harcadım veremem derse vereceğin net cevap şu: Hata ile ele geçen parayı iade etmemek TCK madde 160 kapsamında hapis cezalı suçtur, bankamın kaydıyla savcılığa başvuruyorum."
+    },
+    {
+      "i": "s10",
+      "t": "Şimdi bankadan resmi olumsuz dönüş yazısını alma adımına geçiyoruz."
+    },
+    {
+      "i": "s11",
+      "t": "Üçüncü hamle, bankadan olumsuz dönüş yazısını almak."
+    },
+    {
+      "i": "s12",
+      "t": "Alıcı iadeyi reddeder veya bankaya dönüş yapmazsa, bankandan iade talebinin sonuçsuz kaldığına dair yazılı e-posta veya belge iste."
+    },
+    {
+      "i": "s13",
+      "t": "Senin veya bir yakınının yanlış IBAN’a FAST veya EFT gönderdiği oldu mu?"
+    },
+    {
+      "i": "s14",
+      "t": "Karşı taraf parayı gönüllü iade etti mi, aşağıya yaz."
+    },
+    {
+      "i": "s15",
+      "t": "Dördüncü detay, Cumhuriyet Başsavcılığı’na suç duyurusu yapmak."
+    },
+    {
+      "i": "s16",
+      "t": "Dekontun, kimlik fotokopin ve bankanın yazılı dönüşüyle en yakın adliyedeki Cumhuriyet Başsavcılığı’na gidip TCK 160 kapsamında şikayet dilekçesi ver."
+    },
+    {
+      "i": "s17",
+      "t": "Alıcı ifadeye çağrıldığında sabıka riski nedeniyle çoğu zaman parayı derhal iade edip uzlaşmak ister."
+    },
+    {
+      "i": "s18",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s19",
+      "t": "TCK 160 ve banka adımlarını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s20",
+      "t": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol."
+    },
+    {
+      "i": "s21",
+      "t": "Savcılık sürecine paralel olarak paranı yasal faiziyle tahsil etmenin ikinci yolu nedir?"
+    },
+    {
+      "i": "s22",
+      "t": "Son hamle, eş zamanlı ilamsız icra takibi başlatmak."
+    },
+    {
+      "i": "s23",
+      "t": "Türk Borçlar Kanunu Sebepsiz Zenginleşme hükümlerine dayanarak dekontunla icra takibi başlatıp paranı yasal faizi ve tüm takip masraflarıyla birlikte tahsil edebilirsin."
+    },
+    {
+      "i": "s24",
+      "t": "Süreç takvimi şöyledir: Banka karşı tarafa genellikle 3 ila 7 iş gününde ulaşır; iade olmazsa savcılık soruşturması ve ilamsız icra takibiyle para yasal faiziyle tahsil edilir."
+    },
+    {
+      "i": "s25",
+      "t": "Yanlış IBAN’a giden EFT veya FAST parasını yasal yolla nasıl geri alacağını öğrendin; eğer para transferi değil de kredi kartından haberin olmadan internet alışverişi çekildiyse çok daha hızlı çalışan ters ibraz hakkın var."
+    },
+    {
+      "i": "s26",
+      "t": "Ekrandaki videoda chargeback sürecini adım adım anlattım, hemen incele."
+    }
+  ],
+  "hook": "Tek bir rakam hatasıyla yanlış IBAN’a para gönderdin ve karşı taraf 'harcadım, vermiyorum' diyorsa paran yanmadı. Banka parayı tek başına geri çekemez ama Türk Ceza Kanunu’ndaki hapis cezalı suç maddesini devreye soktuğunda karşı tarafı hızla masaya oturtursun.",
+  "titleShort": "Tek bir rakam hatasıyla yanlış IBAN’a para"
+}

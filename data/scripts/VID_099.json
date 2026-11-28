@@ -1,0 +1,105 @@
+{
+  "id": "VID_099",
+  "endScreenId": "VID_091",
+  "text": "Üniversite sınavından beklediğinden çok düşük not aldın ve hocan 'kağıdı göstermem, not kesindir' dedi. Sadece hocaya e-posta atıp bekleyen öğrenciler 3 ila 7 iş günlük hak düşürücü itiraz süresini kaçırıyor; kağıdını resmen yeniden inceletmenin kesin yoluna geçelim. Başlangıçta, hak düşürücü itiraz süresini sakın kaçırma. Notun Öğrenci Bilgi Sistemi’nde yani OBS’de ilan edildiği günü izleyen günden itibaren üniversitenin önlisans-lisans yönetmeliğine göre genellikle 3, 5 veya 7 iş günü içinde itiraz etme hakkın vardır; kendi üniversitenin yönetmeliğindeki gün sayısını hemen kontrol et. Devamında, sadece hocaya mail atma, resmi dilekçe ver. Hocaya atılan e-postalar resmi itiraz süresini durdurmaz. OBS’deki Dilekçe İşlemleri menüsünden veya fakülte öğrenci işlerine elden, bölüm başkanlığına hitaben dersin adını, kodunu, sınav tarihini yazarak Sınav kağıdımın maddi hata ve objektif değerlendirme yönünden yeniden incelenmesini talep ediyorum dilekçesini ver ve mutlaka evrak kayıt numarasını al. Öğretim görevlisi sana sınav kağıtları kesinleşti, itiraz etsen de not değişmez, boşuna dilekçe verme derse vereceğin net cevap şu: Üniversite sınav yönetmeliği kapsamındaki yasal itiraz süremde bölüm başkanlığına resmi dilekçemi veriyorum, kağıdımın incelenmesini talep ediyorum. Şimdi maddi hata ve kağıdı görme sürecine geçiyoruz. Bundan sonra, maddi hata ve kağıdı görme süreci. Resmi dilekçen üzerine fakülte puan toplama hatası veya okunmayan soru olup olmadığını inceleyip sana yazılı cevap vermek zorundadır; birçok üniversite yönetmeliği öğrencinin gözetim altında kendi kağıdını incelemesine de olanak tanır. Senin de üniversitede kesin yüksek beklediğin bir sınavda düşük not gelip dilekçeyle notunun yükseldiği oldu mu? Kaç puan değiştiğini aşağıya yaz. Unutmaman gereken nokta, objektiflik şüphesi varsa 3 kişilik bağımsız komisyon iste. Dersi veren öğretim üyesiyle aranda husumet varsa veya değerlendirme açıkça haksızsa, dekanlığa vereceğin ikinci dilekçeyle kağıdının ilgili alandan 3 kişilik bağımsız öğretim üyesi komisyonu tarafından yeniden okunmasını talep et. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. OBS süresi ve 3 kişilik komisyon kuralını unutmamak için ekrandaki öğrenci hakları kartının ekran görüntüsünü alabilirsin. Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol. Fakülte yönetmeliğe aykırı şekilde dilekçeni reddederse hangi iki üst mercie başvuracaksın? Kapanışta, yönetmeliğe aykırı ret gelirse B planı. Fakülte dilekçeni işleme almaz veya gerekçesiz reddederse e-Devlet CİMER üzerinden YÖK’e başvurabilir ve 60 gün içinde İdare Mahkemesi’nde iptal davası açabilirsin. Süreç takvimi hızlıdır: Resmi dilekçe bölüm başkanlığına verildikten sonra inceleme ve gerekirse 3 kişilik bağımsız komisyon değerlendirmesi genellikle 7 ila 15 iş günü içinde OBS sistemine işlenir. Üniversitede düşük gelen sınav notuna resmi dilekçe ve 3 kişilik komisyonla itiraz etmeyi öğrendin; üniversite hayatında öğrencilerin en çok maddi kayıp yaşadığı bir diğer alan ise dönem ortasında özel yurttan ayrılırken istenen yıllık senetlerdir. Ekrandaki videoda cezasız çıkış ve senet iadesini anlattım, oradan devam et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Üniversite sınavından beklediğinden çok düşük not aldın ve hocan 'kağıdı göstermem, not kesindir' dedi."
+    },
+    {
+      "i": "s2",
+      "t": "Sadece hocaya e-posta atıp bekleyen öğrenciler 3 ila 7 iş günlük hak düşürücü itiraz süresini kaçırıyor; kağıdını resmen yeniden inceletmenin kesin yoluna geçelim."
+    },
+    {
+      "i": "s3",
+      "t": "Başlangıçta, hak düşürücü itiraz süresini sakın kaçırma."
+    },
+    {
+      "i": "s4",
+      "t": "Notun Öğrenci Bilgi Sistemi’nde yani OBS’de ilan edildiği günü izleyen günden itibaren üniversitenin önlisans-lisans yönetmeliğine göre genellikle 3, 5 veya 7 iş günü içinde itiraz etme hakkın vardır; kendi üniversitenin yönetmeliğindeki gün sayısını hemen kontrol et."
+    },
+    {
+      "i": "s5",
+      "t": "Devamında, sadece hocaya mail atma, resmi dilekçe ver."
+    },
+    {
+      "i": "s6",
+      "t": "Hocaya atılan e-postalar resmi itiraz süresini durdurmaz."
+    },
+    {
+      "i": "s7",
+      "t": "OBS’deki Dilekçe İşlemleri menüsünden veya fakülte öğrenci işlerine elden, bölüm başkanlığına hitaben dersin adını, kodunu, sınav tarihini yazarak Sınav kağıdımın maddi hata ve objektif değerlendirme yönünden yeniden incelenmesini talep ediyorum dilekçesini ver ve mutlaka evrak kayıt numarasını al."
+    },
+    {
+      "i": "s8",
+      "t": "Öğretim görevlisi sana sınav kağıtları kesinleşti, itiraz etsen de not değişmez, boşuna dilekçe verme derse vereceğin net cevap şu: Üniversite sınav yönetmeliği kapsamındaki yasal itiraz süremde bölüm başkanlığına resmi dilekçemi veriyorum, kağıdımın incelenmesini talep ediyorum."
+    },
+    {
+      "i": "s9",
+      "t": "Şimdi maddi hata ve kağıdı görme sürecine geçiyoruz."
+    },
+    {
+      "i": "s10",
+      "t": "Bundan sonra, maddi hata ve kağıdı görme süreci."
+    },
+    {
+      "i": "s11",
+      "t": "Resmi dilekçen üzerine fakülte puan toplama hatası veya okunmayan soru olup olmadığını inceleyip sana yazılı cevap vermek zorundadır; birçok üniversite yönetmeliği öğrencinin gözetim altında kendi kağıdını incelemesine de olanak tanır."
+    },
+    {
+      "i": "s12",
+      "t": "Senin de üniversitede kesin yüksek beklediğin bir sınavda düşük not gelip dilekçeyle notunun yükseldiği oldu mu?"
+    },
+    {
+      "i": "s13",
+      "t": "Kaç puan değiştiğini aşağıya yaz."
+    },
+    {
+      "i": "s14",
+      "t": "Unutmaman gereken nokta, objektiflik şüphesi varsa 3 kişilik bağımsız komisyon iste."
+    },
+    {
+      "i": "s15",
+      "t": "Dersi veren öğretim üyesiyle aranda husumet varsa veya değerlendirme açıkça haksızsa, dekanlığa vereceğin ikinci dilekçeyle kağıdının ilgili alandan 3 kişilik bağımsız öğretim üyesi komisyonu tarafından yeniden okunmasını talep et."
+    },
+    {
+      "i": "s16",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s17",
+      "t": "OBS süresi ve 3 kişilik komisyon kuralını unutmamak için ekrandaki öğrenci hakları kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s18",
+      "t": "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol."
+    },
+    {
+      "i": "s19",
+      "t": "Fakülte yönetmeliğe aykırı şekilde dilekçeni reddederse hangi iki üst mercie başvuracaksın?"
+    },
+    {
+      "i": "s20",
+      "t": "Kapanışta, yönetmeliğe aykırı ret gelirse B planı."
+    },
+    {
+      "i": "s21",
+      "t": "Fakülte dilekçeni işleme almaz veya gerekçesiz reddederse e-Devlet CİMER üzerinden YÖK’e başvurabilir ve 60 gün içinde İdare Mahkemesi’nde iptal davası açabilirsin."
+    },
+    {
+      "i": "s22",
+      "t": "Süreç takvimi hızlıdır: Resmi dilekçe bölüm başkanlığına verildikten sonra inceleme ve gerekirse 3 kişilik bağımsız komisyon değerlendirmesi genellikle 7 ila 15 iş günü içinde OBS sistemine işlenir."
+    },
+    {
+      "i": "s23",
+      "t": "Üniversitede düşük gelen sınav notuna resmi dilekçe ve 3 kişilik komisyonla itiraz etmeyi öğrendin; üniversite hayatında öğrencilerin en çok maddi kayıp yaşadığı bir diğer alan ise dönem ortasında özel yurttan ayrılırken istenen yıllık senetlerdir."
+    },
+    {
+      "i": "s24",
+      "t": "Ekrandaki videoda cezasız çıkış ve senet iadesini anlattım, oradan devam et."
+    }
+  ],
+  "hook": "Üniversite sınavından beklediğinden çok düşük not aldın ve hocan 'kağıdı göstermem, not kesindir' dedi. Sadece hocaya e-posta atıp bekleyen öğrenciler 3 ila 7 iş günlük hak düşürücü itiraz süresini kaçırıyor; kağıdını resmen yeniden inceletmenin kesin yoluna geçelim.",
+  "titleShort": "Üniversite sınavından beklediğinden çok düşük not aldın"
+}

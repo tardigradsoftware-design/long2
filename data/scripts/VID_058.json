@@ -1,0 +1,101 @@
+{
+  "id": "VID_058",
+  "endScreenId": "VID_001",
+  "text": "Yıllar önce taşındığın eski evlerde unuttuğun elektrik ve doğalgaz güvence bedelleri hala dağıtım şirketlerinde adına bekliyor olabilir. Üstelik EPDK kuralına göre şirketler bu parayı eski düşük tutardan değil, güncel enflasyon oranıyla artırarak ödemek zorundadır. İlk kural, e-Devlet’ten tüm eski aboneliklerini taramak. e-Devlet’e giriş yap, arama çubuğuna yaşadığın ve daha önce yaşadığın illerdeki elektrik, doğalgaz ve su dağıtım şirketlerinin adını yaz. Açılan Abonelik Bilgileri Sorgulama ve Fesih ekranlarında adına açık kalmış veya sonlandırılmış tüm eski tesisat numaralarını listele. İkinci kritik nokta, enflasyon güncellemesi kuralını bilmek. EPDK mevzuatına göre abonelik açarken yatırdığın güvence bedeli, iptal tarihine kadar TÜFE artış oranıyla güncellenerek hesaplanır; şirket sana yıllar önceki düşük rakamı kesinlikle ödeyemez. Enerji şirketi sana 5 yıl önce yatırdığın 300 liralık eski güvence bedelini aynen 300 lira olarak iade ediyoruz derse vereceğin net cevap şu: EPDK yönetmeliği gereği güvence bedelimi güncel TÜFE enflasyon katsayısıyla hesaplayıp IBAN’ıma yatırın. Şimdi açık kalmış eski abonelikleri online feshetme adımına geçiyoruz. Üçüncü hamle, açık kalmış eski abonelikleri online feshetmek. Eski evinde senin üzerine açık kalmış bir abonelik görürsen e-Devlet’teki Abonelik Fesih Başvurusu ekranından sonlandırma talebi ver ve iade için kendi adına kayıtlı IBAN numaranı gir. Sen e-Devlet’te eski aboneliklerini kontrol ettiğinde unuttuğun bir elektrik veya doğalgaz güvence bedeli buldun mu? Ne kadar çıktığını aşağıya yaz. Dördüncü detay, kapalı aboneliklerde unutulan depozitoyu çekmek. İlgili elektrik, su veya doğalgaz şirketinin internet sitesindeki Online İşlemler ve Güvence Bedeli İade Sorgulama menüsüne T.C. kimlik numaranla girip bekleyen alacağını IBAN’ına aktar. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. 5 iş günü ve TÜFE güncelleme kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin. Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol. Peki şirket 5 iş günü içinde ödemeyi yapmaz veya enflasyon farkını eksik yatırırsa nereye şikayet edeceksin? Son hamle, 5 iş günü ödeme süresi ve şikayet. Şirket fesih sonrası en geç 5 iş günü içinde güncel tutarı hesabına yatırmak zorundadır; yatırmazsa veya eski tutardan ödeme yaparsa e-Devlet’ten EPDK’ya ve Tüketici Hakem Heyeti’ne başvurup farkı al. Süreç takvimi çok hızlıdır: Fesih ve iade talebini gönderdikten sonra dağıtım şirketi enflasyonla güncellenmiş güvence bedelini en geç 5 iş günü içinde doğrudan IBAN hesabına yatırır. Eski elektrik, su ve doğalgaz güvence bedellerini enflasyon güncellemesiyle geri almayı öğrendin; e-Devlet tarafında eski işyerlerinden kalan BES birikimleri ve SGK şahıs ödemeleri gibi başka unutulmuş paraların da olabilir. Ekrandaki videoda tamamını tek seferde nasıl sorgulayacağını gösteriyorum, hemen kontrol et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Yıllar önce taşındığın eski evlerde unuttuğun elektrik ve doğalgaz güvence bedelleri hala dağıtım şirketlerinde adına bekliyor olabilir."
+    },
+    {
+      "i": "s2",
+      "t": "Üstelik EPDK kuralına göre şirketler bu parayı eski düşük tutardan değil, güncel enflasyon oranıyla artırarak ödemek zorundadır."
+    },
+    {
+      "i": "s3",
+      "t": "İlk kural, e-Devlet’ten tüm eski aboneliklerini taramak. e-Devlet’e giriş yap, arama çubuğuna yaşadığın ve daha önce yaşadığın illerdeki elektrik, doğalgaz ve su dağıtım şirketlerinin adını yaz."
+    },
+    {
+      "i": "s4",
+      "t": "Açılan Abonelik Bilgileri Sorgulama ve Fesih ekranlarında adına açık kalmış veya sonlandırılmış tüm eski tesisat numaralarını listele."
+    },
+    {
+      "i": "s5",
+      "t": "İkinci kritik nokta, enflasyon güncellemesi kuralını bilmek."
+    },
+    {
+      "i": "s6",
+      "t": "EPDK mevzuatına göre abonelik açarken yatırdığın güvence bedeli, iptal tarihine kadar TÜFE artış oranıyla güncellenerek hesaplanır; şirket sana yıllar önceki düşük rakamı kesinlikle ödeyemez."
+    },
+    {
+      "i": "s7",
+      "t": "Enerji şirketi sana 5 yıl önce yatırdığın 300 liralık eski güvence bedelini aynen 300 lira olarak iade ediyoruz derse vereceğin net cevap şu: EPDK yönetmeliği gereği güvence bedelimi güncel TÜFE enflasyon katsayısıyla hesaplayıp IBAN’ıma yatırın."
+    },
+    {
+      "i": "s8",
+      "t": "Şimdi açık kalmış eski abonelikleri online feshetme adımına geçiyoruz."
+    },
+    {
+      "i": "s9",
+      "t": "Üçüncü hamle, açık kalmış eski abonelikleri online feshetmek."
+    },
+    {
+      "i": "s10",
+      "t": "Eski evinde senin üzerine açık kalmış bir abonelik görürsen e-Devlet’teki Abonelik Fesih Başvurusu ekranından sonlandırma talebi ver ve iade için kendi adına kayıtlı IBAN numaranı gir."
+    },
+    {
+      "i": "s11",
+      "t": "Sen e-Devlet’te eski aboneliklerini kontrol ettiğinde unuttuğun bir elektrik veya doğalgaz güvence bedeli buldun mu?"
+    },
+    {
+      "i": "s12",
+      "t": "Ne kadar çıktığını aşağıya yaz."
+    },
+    {
+      "i": "s13",
+      "t": "Dördüncü detay, kapalı aboneliklerde unutulan depozitoyu çekmek."
+    },
+    {
+      "i": "s14",
+      "t": "İlgili elektrik, su veya doğalgaz şirketinin internet sitesindeki Online İşlemler ve Güvence Bedeli İade Sorgulama menüsüne T.C. kimlik numaranla girip bekleyen alacağını IBAN’ına aktar."
+    },
+    {
+      "i": "s15",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s16",
+      "t": "5 iş günü ve TÜFE güncelleme kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s17",
+      "t": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol."
+    },
+    {
+      "i": "s18",
+      "t": "Peki şirket 5 iş günü içinde ödemeyi yapmaz veya enflasyon farkını eksik yatırırsa nereye şikayet edeceksin?"
+    },
+    {
+      "i": "s19",
+      "t": "Son hamle, 5 iş günü ödeme süresi ve şikayet."
+    },
+    {
+      "i": "s20",
+      "t": "Şirket fesih sonrası en geç 5 iş günü içinde güncel tutarı hesabına yatırmak zorundadır; yatırmazsa veya eski tutardan ödeme yaparsa e-Devlet’ten EPDK’ya ve Tüketici Hakem Heyeti’ne başvurup farkı al."
+    },
+    {
+      "i": "s21",
+      "t": "Süreç takvimi çok hızlıdır: Fesih ve iade talebini gönderdikten sonra dağıtım şirketi enflasyonla güncellenmiş güvence bedelini en geç 5 iş günü içinde doğrudan IBAN hesabına yatırır."
+    },
+    {
+      "i": "s22",
+      "t": "Eski elektrik, su ve doğalgaz güvence bedellerini enflasyon güncellemesiyle geri almayı öğrendin; e-Devlet tarafında eski işyerlerinden kalan BES birikimleri ve SGK şahıs ödemeleri gibi başka unutulmuş paraların da olabilir."
+    },
+    {
+      "i": "s23",
+      "t": "Ekrandaki videoda tamamını tek seferde nasıl sorgulayacağını gösteriyorum, hemen kontrol et."
+    }
+  ],
+  "hook": "Yıllar önce taşındığın eski evlerde unuttuğun elektrik ve doğalgaz güvence bedelleri hala dağıtım şirketlerinde adına bekliyor olabilir. Üstelik EPDK kuralına göre şirketler bu parayı eski düşük tutardan değil, güncel enflasyon oranıyla artırarak ödemek zorundadır.",
+  "titleShort": "Yıllar önce taşındığın eski evlerde unuttuğun elektrik"
+}

@@ -1,0 +1,105 @@
+{
+  "id": "VID_148",
+  "endScreenId": "VID_029",
+  "text": "İkinci el sitelerinde dolandırıcılar artık sadece alıcıları değil, ilan koyan satıcıları da 'parayı attım, şu Param Güvende linkine kartını gir' tuzağıyla saniyeler içinde soyuyor. Tuzağa düşmemenin ve para kaptırdıysan ilk dakikalarda kurtarmanın acil yoluna geçelim. İlk kural, sahte linki 3 saniyede tanı. Hiçbir gerçek ikinci el platformu WhatsApp veya SMS üzerinden harici ödeme linki göndermez; ödeme yalnızca resmi uygulamanın kendi içinden yapılır. Ayrıca alıcı gibi davranıp sana 'parayı yatırdım, hesabına geçmesi için şu linke kart bilgini gir' diyen herkes kesinlikle dolandırıcıdır. İkinci kritik nokta, ödeme yaptıysan ilk 5 dakikada kartı kapat ve ters ibraz aç. Sahte sayfaya kart bilgilerini girdiysen mobil bankacılıktan kartını kayıp-çalıntı olarak hemen kalıcı iptal et, ardından 3D onaysız veya dolandırıcılık çekimi için Harcama İtirazı yani chargeback kaydı başlat. Sahte alıcı sana ödemeyi sistem üzerinden yaptım, paranı hesabına çekmek için şu linke girip kart bilgini ve SMS kodunu onaylaman yeterli derse bil ki yüzde yüz dolandırıcıdır; ödeme almak için asla kart şifresi veya SMS kodu girilmez. Şimdi EFT yaptıysan banka dolandırıcılık masası adımına geçiyoruz. Üçüncü hamle, EFT veya FAST yaptıysan banka dolandırıcılık masasına bloke uyarısı geç. Bankanı arayıp paranın gittiği IBAN’a şüpheli işlem bildirimi açtır ve kayıt numarası al. Senin de ikinci el ilan koyduğunda karşına sahte Param Güvende veya sahte kargo linki gönderen dolandırıcılar çıktı mı? Nasıl anladığını aşağıya yaz. Dördüncü detay, ilan numarasını ve sahte linki dondur. İlan silinmeden önce ilan numarasını, satıcının profilini, WhatsApp numarasını, sana gönderilen sahte site adresini ve dekontu ekran kaydıyla arşivle. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. Sahte link işaretlerini ve acil kurtarma sırasını unutmamak için ekrandaki güvenlik kartının ekran görüntüsünü alabilirsin. Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol. Savcılığa vereceğin suç duyurusu dilekçesinde paranın uçmasını önlemek için hangi acil tedbiri özellikle yazacaksın? Son hamle, aynı gün Siber Suçlara ve Savcılığa başvur. Tüm delillerinle Cumhuriyet Başsavcılığı’na veya Siber Suçlarla Mücadele Şubesi’ne gidip karşı IBAN’lara acil tedbiren bloke konulması talepli suç duyurusunda bulun. Süreç takvimi dakikalıktır: İlk 5 dakikada kart blokajı ve banka dolandırıcılık ihbarı, aynı gün savcılık tedbir talebiyle birleştiğinde para karşı hesaptan çekilmeden yakalanma şansı en yüksek seviyeye çıkar. İkinci el ilan sitelerindeki sahte Param Güvende linki tuzağını 3 saniyede tanımayı ve kart bloke yolunu öğrendin; herhangi bir sahte siteye EFT veya kartla para kaptırıldığında ilk 24 saatte uygulanacak savcılık tedbir planını da tüm detaylarıyla bilmen şart. Ekrandaki videoda acil para kurtarma adımlarını anlattım, hemen oradan devam et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "İkinci el sitelerinde dolandırıcılar artık sadece alıcıları değil, ilan koyan satıcıları da 'parayı attım, şu Param Güvende linkine kartını gir' tuzağıyla saniyeler içinde soyuyor."
+    },
+    {
+      "i": "s2",
+      "t": "Tuzağa düşmemenin ve para kaptırdıysan ilk dakikalarda kurtarmanın acil yoluna geçelim."
+    },
+    {
+      "i": "s3",
+      "t": "İlk kural, sahte linki 3 saniyede tanı."
+    },
+    {
+      "i": "s4",
+      "t": "Hiçbir gerçek ikinci el platformu WhatsApp veya SMS üzerinden harici ödeme linki göndermez; ödeme yalnızca resmi uygulamanın kendi içinden yapılır."
+    },
+    {
+      "i": "s5",
+      "t": "Ayrıca alıcı gibi davranıp sana 'parayı yatırdım, hesabına geçmesi için şu linke kart bilgini gir' diyen herkes kesinlikle dolandırıcıdır."
+    },
+    {
+      "i": "s6",
+      "t": "İkinci kritik nokta, ödeme yaptıysan ilk 5 dakikada kartı kapat ve ters ibraz aç."
+    },
+    {
+      "i": "s7",
+      "t": "Sahte sayfaya kart bilgilerini girdiysen mobil bankacılıktan kartını kayıp-çalıntı olarak hemen kalıcı iptal et, ardından 3D onaysız veya dolandırıcılık çekimi için Harcama İtirazı yani chargeback kaydı başlat."
+    },
+    {
+      "i": "s8",
+      "t": "Sahte alıcı sana ödemeyi sistem üzerinden yaptım, paranı hesabına çekmek için şu linke girip kart bilgini ve SMS kodunu onaylaman yeterli derse bil ki yüzde yüz dolandırıcıdır; ödeme almak için asla kart şifresi veya SMS kodu girilmez."
+    },
+    {
+      "i": "s9",
+      "t": "Şimdi EFT yaptıysan banka dolandırıcılık masası adımına geçiyoruz."
+    },
+    {
+      "i": "s10",
+      "t": "Üçüncü hamle, EFT veya FAST yaptıysan banka dolandırıcılık masasına bloke uyarısı geç."
+    },
+    {
+      "i": "s11",
+      "t": "Bankanı arayıp paranın gittiği IBAN’a şüpheli işlem bildirimi açtır ve kayıt numarası al."
+    },
+    {
+      "i": "s12",
+      "t": "Senin de ikinci el ilan koyduğunda karşına sahte Param Güvende veya sahte kargo linki gönderen dolandırıcılar çıktı mı?"
+    },
+    {
+      "i": "s13",
+      "t": "Nasıl anladığını aşağıya yaz."
+    },
+    {
+      "i": "s14",
+      "t": "Dördüncü detay, ilan numarasını ve sahte linki dondur."
+    },
+    {
+      "i": "s15",
+      "t": "İlan silinmeden önce ilan numarasını, satıcının profilini, WhatsApp numarasını, sana gönderilen sahte site adresini ve dekontu ekran kaydıyla arşivle."
+    },
+    {
+      "i": "s16",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s17",
+      "t": "Sahte link işaretlerini ve acil kurtarma sırasını unutmamak için ekrandaki güvenlik kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s18",
+      "t": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol."
+    },
+    {
+      "i": "s19",
+      "t": "Savcılığa vereceğin suç duyurusu dilekçesinde paranın uçmasını önlemek için hangi acil tedbiri özellikle yazacaksın?"
+    },
+    {
+      "i": "s20",
+      "t": "Son hamle, aynı gün Siber Suçlara ve Savcılığa başvur."
+    },
+    {
+      "i": "s21",
+      "t": "Tüm delillerinle Cumhuriyet Başsavcılığı’na veya Siber Suçlarla Mücadele Şubesi’ne gidip karşı IBAN’lara acil tedbiren bloke konulması talepli suç duyurusunda bulun."
+    },
+    {
+      "i": "s22",
+      "t": "Süreç takvimi dakikalıktır: İlk 5 dakikada kart blokajı ve banka dolandırıcılık ihbarı, aynı gün savcılık tedbir talebiyle birleştiğinde para karşı hesaptan çekilmeden yakalanma şansı en yüksek seviyeye çıkar."
+    },
+    {
+      "i": "s23",
+      "t": "İkinci el ilan sitelerindeki sahte Param Güvende linki tuzağını 3 saniyede tanımayı ve kart bloke yolunu öğrendin; herhangi bir sahte siteye EFT veya kartla para kaptırıldığında ilk 24 saatte uygulanacak savcılık tedbir planını da tüm detaylarıyla bilmen şart."
+    },
+    {
+      "i": "s24",
+      "t": "Ekrandaki videoda acil para kurtarma adımlarını anlattım, hemen oradan devam et."
+    }
+  ],
+  "hook": "İkinci el sitelerinde dolandırıcılar artık sadece alıcıları değil, ilan koyan satıcıları da 'parayı attım, şu Param Güvende linkine kartını gir' tuzağıyla saniyeler içinde soyuyor. Tuzağa düşmemenin ve para kaptırdıysan ilk dakikalarda kurtarmanın acil yoluna geçelim.",
+  "titleShort": "İkinci el sitelerinde dolandırıcılar artık sadece alıcıları"
+}

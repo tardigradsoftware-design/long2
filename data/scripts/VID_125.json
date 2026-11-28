@@ -1,0 +1,109 @@
+{
+  "id": "VID_125",
+  "endScreenId": "VID_014",
+  "text": "ATM’ye para yatırırken makine paranı yuttuysa ya da çektiğin nakit eksik çıktıysa panik yapma; ama ATM başından cihaz kodunu fotoğraflamadan ayrılanların incelemesi haftalarca uzuyor. İlk 30 saniyede yapacağın iki hamleyle paranı hızla kurtaralım. İlk nokta, ATM başından ayrılmadan kritik bilgileri fotoğrafla. Makinenin ekranındaki hata kodunu, saati ve ATM’nin üst köşesinde yazan 4-6 haneli ATM Cihaz Kodunu hemen telefonla fotoğrafla. Eğer para eksik çıktıysa kamera görüş açısında elindeki banknotları tek tek sayarak göster. İkinci nokta, ilk 5 dakikada bankanın çağrı merkezini ara. ATM kendi bankana aitse kendi bankanı, başka bankanın ortak ATM’siyse yine kendi kartının bankasını ara. Tam saati, ATM kodunu ve sıkışan net tutarı vererek ATM Sıkışan Para veya Eksik Ödeme İtiraz Kaydı açtır ve takip numarasını not et. ATM ekranı kapandığında güvenlik görevlisi veya şube sana birkaç gün bekle, para kendi kendine hesabına döner derse asla kayıt açtırmadan bekleme; ilk 5 dakikada çağrı merkezinden kayıt numaranı al. Şimdi kasa sayım gününü ve iade süresini nasıl takip edeceğine geçiyoruz. Üçüncü nokta, kasa sayım gününü ve iade süresini takip et. Banka görevlileri ATM kasetlerini saydığında kasada çıkan nakit fazlalığı senin başvurunla eşleştirilir; kendi bankanda genelde 3 ila 7 iş gününde, başka banka ATM’sinde ise en geç 15 ila 30 günde tutar hesabına aktarılır. Senin de ATM’de paran yutulduğu veya çektiğin tutardan eksik nakit verildiği oldu mu? Banka kaç günde hesabına iade etti, aşağıya yaz. Dördüncü nokta, banka 'kasada fazla çıkmadı' deyip reddederse kamera kaydı iste. Bankaya yazılı itiraz dilekçesi verip işlem saatindeki ATM içi ve ön yüz güvenlik kamerası kayıtlarının ile kaset log dökümünün incelenmesini talep et. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. ATM acil müdahale ve TBB itiraz sırasını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin. Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol. Kamera kaydı talebine rağmen banka haksız ret verirse hangi ücretsiz üst kuruma başvuracaksın? Son nokta, e-Devlet TBB Hakem Heyeti ve BDDK başvurusu. Banka haksız ret verirse takip numaran, ATM fotoğrafın ve hesap özetinle e-Devlet’ten Türkiye Bankalar Birliği Müşteri Hakem Heyeti’ne ücretsiz başvurarak paranı kesin olarak geri alırsın. Süreç takvimi nettir: Bankalar ATM kasa sayımını genellikle 3 ila 10 iş gününde tamamlar; haksız ret gelirse kamera kaydı talebi ve TBB Hakem Heyeti ortalama 60 günde paranı geri aldırır. ATM’nin yuttuğu veya eksik verdiği parayı cihaz kodu, kasa sayımı ve kamera kaydıyla geri almayı öğrendin; ATM dışında kredi kartından internet üzerinden haberin olmadan harcama çekilirse de 3D Secure kuralıyla paranı bankadan geri alabilirsin. Ekrandaki videoda ters ibraz sürecini adım adım anlattım, oradan devam et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "ATM’ye para yatırırken makine paranı yuttuysa ya da çektiğin nakit eksik çıktıysa panik yapma; ama ATM başından cihaz kodunu fotoğraflamadan ayrılanların incelemesi haftalarca uzuyor."
+    },
+    {
+      "i": "s2",
+      "t": "İlk 30 saniyede yapacağın iki hamleyle paranı hızla kurtaralım."
+    },
+    {
+      "i": "s3",
+      "t": "İlk nokta, ATM başından ayrılmadan kritik bilgileri fotoğrafla."
+    },
+    {
+      "i": "s4",
+      "t": "Makinenin ekranındaki hata kodunu, saati ve ATM’nin üst köşesinde yazan 4-6 haneli ATM Cihaz Kodunu hemen telefonla fotoğrafla."
+    },
+    {
+      "i": "s5",
+      "t": "Eğer para eksik çıktıysa kamera görüş açısında elindeki banknotları tek tek sayarak göster."
+    },
+    {
+      "i": "s6",
+      "t": "İkinci nokta, ilk 5 dakikada bankanın çağrı merkezini ara."
+    },
+    {
+      "i": "s7",
+      "t": "ATM kendi bankana aitse kendi bankanı, başka bankanın ortak ATM’siyse yine kendi kartının bankasını ara."
+    },
+    {
+      "i": "s8",
+      "t": "Tam saati, ATM kodunu ve sıkışan net tutarı vererek ATM Sıkışan Para veya Eksik Ödeme İtiraz Kaydı açtır ve takip numarasını not et."
+    },
+    {
+      "i": "s9",
+      "t": "ATM ekranı kapandığında güvenlik görevlisi veya şube sana birkaç gün bekle, para kendi kendine hesabına döner derse asla kayıt açtırmadan bekleme; ilk 5 dakikada çağrı merkezinden kayıt numaranı al."
+    },
+    {
+      "i": "s10",
+      "t": "Şimdi kasa sayım gününü ve iade süresini nasıl takip edeceğine geçiyoruz."
+    },
+    {
+      "i": "s11",
+      "t": "Üçüncü nokta, kasa sayım gününü ve iade süresini takip et."
+    },
+    {
+      "i": "s12",
+      "t": "Banka görevlileri ATM kasetlerini saydığında kasada çıkan nakit fazlalığı senin başvurunla eşleştirilir; kendi bankanda genelde 3 ila 7 iş gününde, başka banka ATM’sinde ise en geç 15 ila 30 günde tutar hesabına aktarılır."
+    },
+    {
+      "i": "s13",
+      "t": "Senin de ATM’de paran yutulduğu veya çektiğin tutardan eksik nakit verildiği oldu mu?"
+    },
+    {
+      "i": "s14",
+      "t": "Banka kaç günde hesabına iade etti, aşağıya yaz."
+    },
+    {
+      "i": "s15",
+      "t": "Dördüncü nokta, banka 'kasada fazla çıkmadı' deyip reddederse kamera kaydı iste."
+    },
+    {
+      "i": "s16",
+      "t": "Bankaya yazılı itiraz dilekçesi verip işlem saatindeki ATM içi ve ön yüz güvenlik kamerası kayıtlarının ile kaset log dökümünün incelenmesini talep et."
+    },
+    {
+      "i": "s17",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s18",
+      "t": "ATM acil müdahale ve TBB itiraz sırasını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s19",
+      "t": "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol."
+    },
+    {
+      "i": "s20",
+      "t": "Kamera kaydı talebine rağmen banka haksız ret verirse hangi ücretsiz üst kuruma başvuracaksın?"
+    },
+    {
+      "i": "s21",
+      "t": "Son nokta, e-Devlet TBB Hakem Heyeti ve BDDK başvurusu."
+    },
+    {
+      "i": "s22",
+      "t": "Banka haksız ret verirse takip numaran, ATM fotoğrafın ve hesap özetinle e-Devlet’ten Türkiye Bankalar Birliği Müşteri Hakem Heyeti’ne ücretsiz başvurarak paranı kesin olarak geri alırsın."
+    },
+    {
+      "i": "s23",
+      "t": "Süreç takvimi nettir: Bankalar ATM kasa sayımını genellikle 3 ila 10 iş gününde tamamlar; haksız ret gelirse kamera kaydı talebi ve TBB Hakem Heyeti ortalama 60 günde paranı geri aldırır."
+    },
+    {
+      "i": "s24",
+      "t": "ATM’nin yuttuğu veya eksik verdiği parayı cihaz kodu, kasa sayımı ve kamera kaydıyla geri almayı öğrendin; ATM dışında kredi kartından internet üzerinden haberin olmadan harcama çekilirse de 3D Secure kuralıyla paranı bankadan geri alabilirsin."
+    },
+    {
+      "i": "s25",
+      "t": "Ekrandaki videoda ters ibraz sürecini adım adım anlattım, oradan devam et."
+    }
+  ],
+  "hook": "ATM’ye para yatırırken makine paranı yuttuysa ya da çektiğin nakit eksik çıktıysa panik yapma; ama ATM başından cihaz kodunu fotoğraflamadan ayrılanların incelemesi haftalarca uzuyor. İlk 30 saniyede yapacağın iki hamleyle paranı hızla kurtaralım.",
+  "titleShort": "ATM’ye para yatırırken makine paranı yuttuysa ya"
+}

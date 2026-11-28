@@ -1,0 +1,101 @@
+{
+  "id": "VID_106",
+  "endScreenId": "VID_014",
+  "text": "İnternetten veya mağazadan aldığın ürün haftalardır teslim edilmiyor ve satıcı sürekli 'haftaya geliyor' diye oyalıyorsa kanunun kesin bir bitiş çizgisi var. Satıcı sözleşmeye 60 gün yazsa bile yönetmelik 30 günü kesin üst sınır sayar; paranı faiziyle geri alma yoluna geçelim. İlk kural, 30 günlük yasal üst sınırı bilmek. Mesafeli Sözleşmeler Yönetmeliği madde 16’ya göre satıcı, sipariş tarihinden itibaren en geç 30 gün içinde ürünü sana eksiksiz teslim etmek zorundadır; sözleşmede daha uzun bir süre yazsa bile kişiye özel üretim dışındaki ürünlerde 30 gün kesin yasal üst sınırdır. İkinci kritik nokta, 30. gün dolmadan kanıt kaydı bırakmak. Platform destek sohbetinden veya satıcının e-posta adresinden sipariş numaranla birlikte 30 günlük yasal sürenin dolmak üzere olduğunu hatırlatıp yazışmaların ekran görüntüsünü al. Satıcı müşteri hizmetleri sana kargo yoğunluğu var, ürün ön siparişte, 15 gün daha beklemek zorundasınız derse vereceğin net cevap şu: 6502 sayılı kanuna göre 30 günlük yasal teslimat süresi dolmuştur, tek taraflı fesih hakkımı kullanıyorum ve 14 gün içinde iademi istiyorum. Şimdi tek taraflı fesih bildirimine geçiyoruz. Üçüncü hamle, 30 gün bittiği an tek taraflı fesih bildirimi yap. Süre dolduğunda satıcıya yazılı olarak 6502 sayılı kanun kapsamında sözleşmeyi tek taraflı feshettiğini ve ödediğin tutarın teslimat masraflarıyla birlikte 14 gün içinde yasal faiziyle iadesini istediğini bildir. Senin de internetten aldığın bir sipariş 30 günü geçtiği halde gönderilmediği ve iptal etmekte zorlandığın oldu mu? Hangi sitede yaşadığını aşağıya yaz. Dördüncü detay, kredi kartı ödediysen bankadan ters ibraz başlat. Satıcı iadeyi geciktirirse kredi kartı bankanın Harcama İtirazı menüsünden Mal veya hizmet teslim edilmedi gerekçesiyle chargeback açarak parayı kartına geri çek. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. 30 gün kuralını ve 14 gün iade zorunluluğunu unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin. Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol. Banka itirazına ek olarak satıcıdan resmi karar ve gecikme zararı almak için hangi e-Devlet ekranına başvuracaksın? Son hamle, e-Devlet Tüketici Hakem Heyeti başvurusu. Fesih yazışman, sipariş onayın ve dekontunla e-Devlet Tüketici Hakem Heyetlerine Başvuru ekranından ücretsiz iade ve zarar tazmini kararı aldır. Süreç takvimi nettir: 30. gün dolduktan sonra gönderilen fesih bildiriminden itibaren satıcı 14 gün içinde paranı iade etmek zorundadır; ödemezse banka ters ibrazı ve TÜBİS süreci paranı kesin olarak geri çeker. 30 günde teslim edilmeyen internet siparişinde tek taraflı iptal ve faiz hakkını öğrendin; satıcı iadeyi oyalarsa en hızlı çözüm kredi kartı bankandan ters ibraz başlatmaktır. Ekrandaki videoda bankadan chargeback başvurusunu nasıl yapacağını adım adım gösteriyorum, hemen oradan devam et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "İnternetten veya mağazadan aldığın ürün haftalardır teslim edilmiyor ve satıcı sürekli 'haftaya geliyor' diye oyalıyorsa kanunun kesin bir bitiş çizgisi var."
+    },
+    {
+      "i": "s2",
+      "t": "Satıcı sözleşmeye 60 gün yazsa bile yönetmelik 30 günü kesin üst sınır sayar; paranı faiziyle geri alma yoluna geçelim."
+    },
+    {
+      "i": "s3",
+      "t": "İlk kural, 30 günlük yasal üst sınırı bilmek."
+    },
+    {
+      "i": "s4",
+      "t": "Mesafeli Sözleşmeler Yönetmeliği madde 16’ya göre satıcı, sipariş tarihinden itibaren en geç 30 gün içinde ürünü sana eksiksiz teslim etmek zorundadır; sözleşmede daha uzun bir süre yazsa bile kişiye özel üretim dışındaki ürünlerde 30 gün kesin yasal üst sınırdır."
+    },
+    {
+      "i": "s5",
+      "t": "İkinci kritik nokta, 30. gün dolmadan kanıt kaydı bırakmak."
+    },
+    {
+      "i": "s6",
+      "t": "Platform destek sohbetinden veya satıcının e-posta adresinden sipariş numaranla birlikte 30 günlük yasal sürenin dolmak üzere olduğunu hatırlatıp yazışmaların ekran görüntüsünü al."
+    },
+    {
+      "i": "s7",
+      "t": "Satıcı müşteri hizmetleri sana kargo yoğunluğu var, ürün ön siparişte, 15 gün daha beklemek zorundasınız derse vereceğin net cevap şu: 6502 sayılı kanuna göre 30 günlük yasal teslimat süresi dolmuştur, tek taraflı fesih hakkımı kullanıyorum ve 14 gün içinde iademi istiyorum."
+    },
+    {
+      "i": "s8",
+      "t": "Şimdi tek taraflı fesih bildirimine geçiyoruz."
+    },
+    {
+      "i": "s9",
+      "t": "Üçüncü hamle, 30 gün bittiği an tek taraflı fesih bildirimi yap."
+    },
+    {
+      "i": "s10",
+      "t": "Süre dolduğunda satıcıya yazılı olarak 6502 sayılı kanun kapsamında sözleşmeyi tek taraflı feshettiğini ve ödediğin tutarın teslimat masraflarıyla birlikte 14 gün içinde yasal faiziyle iadesini istediğini bildir."
+    },
+    {
+      "i": "s11",
+      "t": "Senin de internetten aldığın bir sipariş 30 günü geçtiği halde gönderilmediği ve iptal etmekte zorlandığın oldu mu?"
+    },
+    {
+      "i": "s12",
+      "t": "Hangi sitede yaşadığını aşağıya yaz."
+    },
+    {
+      "i": "s13",
+      "t": "Dördüncü detay, kredi kartı ödediysen bankadan ters ibraz başlat."
+    },
+    {
+      "i": "s14",
+      "t": "Satıcı iadeyi geciktirirse kredi kartı bankanın Harcama İtirazı menüsünden Mal veya hizmet teslim edilmedi gerekçesiyle chargeback açarak parayı kartına geri çek."
+    },
+    {
+      "i": "s15",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s16",
+      "t": "30 gün kuralını ve 14 gün iade zorunluluğunu unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s17",
+      "t": "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol."
+    },
+    {
+      "i": "s18",
+      "t": "Banka itirazına ek olarak satıcıdan resmi karar ve gecikme zararı almak için hangi e-Devlet ekranına başvuracaksın?"
+    },
+    {
+      "i": "s19",
+      "t": "Son hamle, e-Devlet Tüketici Hakem Heyeti başvurusu."
+    },
+    {
+      "i": "s20",
+      "t": "Fesih yazışman, sipariş onayın ve dekontunla e-Devlet Tüketici Hakem Heyetlerine Başvuru ekranından ücretsiz iade ve zarar tazmini kararı aldır."
+    },
+    {
+      "i": "s21",
+      "t": "Süreç takvimi nettir: 30. gün dolduktan sonra gönderilen fesih bildiriminden itibaren satıcı 14 gün içinde paranı iade etmek zorundadır; ödemezse banka ters ibrazı ve TÜBİS süreci paranı kesin olarak geri çeker."
+    },
+    {
+      "i": "s22",
+      "t": "30 günde teslim edilmeyen internet siparişinde tek taraflı iptal ve faiz hakkını öğrendin; satıcı iadeyi oyalarsa en hızlı çözüm kredi kartı bankandan ters ibraz başlatmaktır."
+    },
+    {
+      "i": "s23",
+      "t": "Ekrandaki videoda bankadan chargeback başvurusunu nasıl yapacağını adım adım gösteriyorum, hemen oradan devam et."
+    }
+  ],
+  "hook": "İnternetten veya mağazadan aldığın ürün haftalardır teslim edilmiyor ve satıcı sürekli 'haftaya geliyor' diye oyalıyorsa kanunun kesin bir bitiş çizgisi var. Satıcı sözleşmeye 60 gün yazsa bile yönetmelik 30 günü kesin üst sınır sayar; paranı faiziyle geri alma yoluna geçelim.",
+  "titleShort": "İnternetten veya mağazadan aldığın ürün haftalardır teslim"
+}

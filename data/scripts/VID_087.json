@@ -1,0 +1,109 @@
+{
+  "id": "VID_087",
+  "endScreenId": "VID_044",
+  "text": "Tansiyon, şeker, astım, tiroit veya kalp gibi kronik bir rahatsızlık için her ay eczanede yüksek katılım payı ödüyorsan tek bir raporla bunu sıfırlayabilirsin. Üstelik hastane sırası kovalamadan 3 aylık ilacını aile hekiminden tek seferde almanın da yasal yolu var. Başlangıçta, devlet veya üniversite hastanesinde uzman hekimden e-Rapor istemek. MHRS üzerinden ilgili branş uzmanına randevu al ve düzenli kullandığın ilaçlar için 1 veya 2 yıl geçerli İlaç Kullanım Raporu düzenlenmesini talep et. Doktor raporu onayladığı saniye kağıt beklemeden doğrudan e-Rapor olarak SGK ve e-Nabız sistemine işlenir. Devamında, katılım payı muafiyet tanı kodunun işlendiğini kontrol etmek. SGK’nın kronik hastalık muafiyet listesindeki doğru ICD tanı kodu rapora eklendiğinde, o rapora bağlı ilaçları eczaneden alırken normalde kesilen yüzde 10 ile yüzde 20 arasındaki ilaç katılım payı tamamen sıfırlanır. Eczanede sana kronik ilacın için yine katılım payı çıktığını söylüyorlarsa mutlaka soracağın soru şu: Sistemde ilaç kullanım raporum ve muafiyet tanı kodum aktif görünüyor mu? Şimdi e-Nabız üzerinden rapor detayını ve bitiş tarihini kontrol etme adımına geçiyoruz. Bundan sonra, e-Nabız üzerinden rapor detayını ve bitiş tarihini takip etmek. Telefonundan e-Nabız’a gir, sol menüden Raporlarım, ardından İlaç Raporları sekmesine tıkla. Rapor numarasını, etken madde dozlarını ve geçerlilik bitiş tarihini burada gör. Sen de kronik ilacın için e-Rapor çıkardıktan sonra eczanede ödediğin tutarın ne kadar düştüğünü fark ettin mi? Aşağıya yaz, bilmeyen hastalar da faydalansın. Unutmaman gereken nokta, hastane sırası beklemeden aile hekiminden 3 aylık yazdırmak. Raporun aktif olduğu sürece ilacın bittiğinde tekrar hastaneye gitmene gerek yoktur; kendi aile hekimine gidip raporlu ilaçlarını tek seferde 3 aylık doz olarak yazdırabilir ve eczaneden doğrudan alabilirsin. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. İlaç raporu ve eşdeğer ilaç kuralını unutmamak için ekrandaki sağlık hakları kartının ekran görüntüsünü alabilirsin. Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol. Katılım payın sıfırlandığı halde eczanede hala fark çıkıyorsa eczacıya hangi soruyu sormalısın? Kapanışta, eşdeğer ilaç fiyat farkına dikkat. Katılım payın sıfırlansa bile bazı ithal marka ilaçlarda SGK tavanının üstünde fiyat farkı çıkabilir; eczacıdan SGK’nın tam karşıladığı eşdeğer ilacı sorarak cebinden çıkacak farkı da en aza indirebilirsin. Süreç anlıktır: Uzman hekim e-Raporu sisteme işlediği gün eczanede katılım payın sıfırlanır ve bitiş tarihine kadar aile hekiminden 3 aylık ilaçlarını tek seferde yazdırabilirsin. Kronik hastalıklarda SGK ilaç kullanım raporuyla eczane katılım payını sıfırlamayı öğrendin; muayene ve tahlil için özel hastaneye gittiğinde de hastanelerin yasal yüzde 200 fark sınırını aşmasına izin verme. Ekrandaki videoda e-Nabız’dan fazla hastane ücretini geri almayı gösteriyorum, hemen oradan devam et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Tansiyon, şeker, astım, tiroit veya kalp gibi kronik bir rahatsızlık için her ay eczanede yüksek katılım payı ödüyorsan tek bir raporla bunu sıfırlayabilirsin."
+    },
+    {
+      "i": "s2",
+      "t": "Üstelik hastane sırası kovalamadan 3 aylık ilacını aile hekiminden tek seferde almanın da yasal yolu var."
+    },
+    {
+      "i": "s3",
+      "t": "Başlangıçta, devlet veya üniversite hastanesinde uzman hekimden e-Rapor istemek."
+    },
+    {
+      "i": "s4",
+      "t": "MHRS üzerinden ilgili branş uzmanına randevu al ve düzenli kullandığın ilaçlar için 1 veya 2 yıl geçerli İlaç Kullanım Raporu düzenlenmesini talep et."
+    },
+    {
+      "i": "s5",
+      "t": "Doktor raporu onayladığı saniye kağıt beklemeden doğrudan e-Rapor olarak SGK ve e-Nabız sistemine işlenir."
+    },
+    {
+      "i": "s6",
+      "t": "Devamında, katılım payı muafiyet tanı kodunun işlendiğini kontrol etmek."
+    },
+    {
+      "i": "s7",
+      "t": "SGK’nın kronik hastalık muafiyet listesindeki doğru ICD tanı kodu rapora eklendiğinde, o rapora bağlı ilaçları eczaneden alırken normalde kesilen yüzde 10 ile yüzde 20 arasındaki ilaç katılım payı tamamen sıfırlanır."
+    },
+    {
+      "i": "s8",
+      "t": "Eczanede sana kronik ilacın için yine katılım payı çıktığını söylüyorlarsa mutlaka soracağın soru şu: Sistemde ilaç kullanım raporum ve muafiyet tanı kodum aktif görünüyor mu?"
+    },
+    {
+      "i": "s9",
+      "t": "Şimdi e-Nabız üzerinden rapor detayını ve bitiş tarihini kontrol etme adımına geçiyoruz."
+    },
+    {
+      "i": "s10",
+      "t": "Bundan sonra, e-Nabız üzerinden rapor detayını ve bitiş tarihini takip etmek."
+    },
+    {
+      "i": "s11",
+      "t": "Telefonundan e-Nabız’a gir, sol menüden Raporlarım, ardından İlaç Raporları sekmesine tıkla."
+    },
+    {
+      "i": "s12",
+      "t": "Rapor numarasını, etken madde dozlarını ve geçerlilik bitiş tarihini burada gör."
+    },
+    {
+      "i": "s13",
+      "t": "Sen de kronik ilacın için e-Rapor çıkardıktan sonra eczanede ödediğin tutarın ne kadar düştüğünü fark ettin mi?"
+    },
+    {
+      "i": "s14",
+      "t": "Aşağıya yaz, bilmeyen hastalar da faydalansın."
+    },
+    {
+      "i": "s15",
+      "t": "Unutmaman gereken nokta, hastane sırası beklemeden aile hekiminden 3 aylık yazdırmak."
+    },
+    {
+      "i": "s16",
+      "t": "Raporun aktif olduğu sürece ilacın bittiğinde tekrar hastaneye gitmene gerek yoktur; kendi aile hekimine gidip raporlu ilaçlarını tek seferde 3 aylık doz olarak yazdırabilir ve eczaneden doğrudan alabilirsin."
+    },
+    {
+      "i": "s17",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s18",
+      "t": "İlaç raporu ve eşdeğer ilaç kuralını unutmamak için ekrandaki sağlık hakları kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s19",
+      "t": "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol."
+    },
+    {
+      "i": "s20",
+      "t": "Katılım payın sıfırlandığı halde eczanede hala fark çıkıyorsa eczacıya hangi soruyu sormalısın?"
+    },
+    {
+      "i": "s21",
+      "t": "Kapanışta, eşdeğer ilaç fiyat farkına dikkat."
+    },
+    {
+      "i": "s22",
+      "t": "Katılım payın sıfırlansa bile bazı ithal marka ilaçlarda SGK tavanının üstünde fiyat farkı çıkabilir; eczacıdan SGK’nın tam karşıladığı eşdeğer ilacı sorarak cebinden çıkacak farkı da en aza indirebilirsin."
+    },
+    {
+      "i": "s23",
+      "t": "Süreç anlıktır: Uzman hekim e-Raporu sisteme işlediği gün eczanede katılım payın sıfırlanır ve bitiş tarihine kadar aile hekiminden 3 aylık ilaçlarını tek seferde yazdırabilirsin."
+    },
+    {
+      "i": "s24",
+      "t": "Kronik hastalıklarda SGK ilaç kullanım raporuyla eczane katılım payını sıfırlamayı öğrendin; muayene ve tahlil için özel hastaneye gittiğinde de hastanelerin yasal yüzde 200 fark sınırını aşmasına izin verme."
+    },
+    {
+      "i": "s25",
+      "t": "Ekrandaki videoda e-Nabız’dan fazla hastane ücretini geri almayı gösteriyorum, hemen oradan devam et."
+    }
+  ],
+  "hook": "Tansiyon, şeker, astım, tiroit veya kalp gibi kronik bir rahatsızlık için her ay eczanede yüksek katılım payı ödüyorsan tek bir raporla bunu sıfırlayabilirsin. Üstelik hastane sırası kovalamadan 3 aylık ilacını aile hekiminden tek seferde almanın da yasal yolu var.",
+  "titleShort": "Tansiyon, şeker, astım, tiroit veya kalp gibi"
+}

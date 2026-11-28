@@ -1,0 +1,117 @@
+{
+  "id": "VID_019",
+  "endScreenId": "VID_016",
+  "text": "Uyarı levhasız radardan, fotoğrafsız tutanaktan veya hatalı plaka okumasından gelen trafik cezasını adliyeye bile gitmeden UYAP’tan ücretsiz iptal ettirebilirsin. Üstelik en başta yapacağın indirim hamlesiyle itirazı kaybetsen bile faiz ödemez, kazanırsan ödediğin parayı geri alırsın. İlk hamle, 15 günlük itiraz süresini ve indirim taktiğini bilmek. Trafik cezası sana tebliğ edildiği günden itibaren tam 15 takvim günü içinde itiraz etme hakkın vardır. Burada en akıllı strateji şudur: Ceza eline geçtiğinde yüzde 25 erken ödeme indirimiyle ödeyip yine 15 gün içinde itiraz edebilirsin. İtirazı kazanırsan ödediğin para hesabına geri yatar, kaybedersen de faiz ödememiş olursun. Hemen ardından, mahkemenin iptal ettiği güçlü gerekçeleri kontrol etmek. Cezanın yanında ihlali gösteren fotoğraf veya radar kayıt belgesi yoksa, hız kontrolü öncesi sürücüyü uyaran radar levhası bulunmuyorsa, plaka başka araca aitse ya da ceza tutanağı kesildikten sonra 10 iş günü içinde tebligata çıkarılmadıysa iptal şansın çok yüksektir. Çoğu sürücü itiraz etsem de nasıl olsa iptal olmaz, uğraşmaya değmez deyip haksız cezayı kabulleniyor; oysa uyarısız radar ve fotoğrafı olmayan cezalarda mahkemeler her gün iptal kararı veriyor. Şimdi evraklarını tek PDF’te birleştirme adımına geçiyoruz. Sıradaki hamle, evraklarını tek PDF dosyasında birleştirmek. İtiraz dilekçeni, ceza tutanağının ön-arka görselini, araç ruhsat fotokopini, kimlik görüntünü ve varsa ödeme makbuzun ile yol levhasız fotoğrafını tek PDF’te topla. Sana da hiç bulunmadığın bir yerde hatalı plaka okumasından veya uyarı levhasız radardan ceza geldi mi? İtiraz edip iptal ettirebildin mi, aşağıya yaz. Atlamaman gereken detay, UYAP Vatandaş Portalı’ndan ücretsiz başvurmak. E-imzan veya mobil imzan varsa vatandas.uyap.gov.tr adresine gir, sol menüden Dava Açılış İşlemleri, ardından Sulh Ceza Hakimliği ve İdari Para Cezasına İtiraz seçeneğine tıkla. Cezanın kesildiği ilin Sulh Ceza Hakimliği’ni seç, PDF dosyanı yükleyip imzala ve gönder; hiçbir mahkeme harcı alınmaz. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. 15 gün kuralını ve belgeleri unutmamak için ekrandaki trafik cezası itiraz kartının ekran görüntüsünü alabilirsin. Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol. Peki e-imzan yoksa ücretsiz başvuruyu nasıl yapacaksın ve iptal kararı çıkınca ödediğin parayı nereden geri çekeceksin? Son aşamada, e-imzan yoksa ve kazanırsan iade. E-imzan yoksa aynı evraklarla bulunduğun adliyedeki Sulh Ceza Hakimliği ön bürosuna ücretsiz teslim et. İptal kararı çıktığında kararı Dijital Vergi Dairesi’nden yükleyip ödediğin parayı IBAN’ına geri al. Süreç takvimi şöyledir: UYAP’tan 15 gün içinde yapılan başvuru ortalama 1 ila 3 ay içinde karara bağlanır; iptal kararı çıktığında Dijital Vergi Dairesi ödediğin tutarı doğrudan IBAN’ına iade eder. Haksız trafik cezasını adliyeye bile gitmeden nasıl iptal ettireceğini öğrendin; ama eline hiç tebligat ulaşmadan biriken başka vergi borçların, dava veya icra dosyaların da olabilir. Ekrandaki videoda e-Devlet’ten aylık yapman gereken üç kritik borç kontrolünü gösteriyorum, hemen bak.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Uyarı levhasız radardan, fotoğrafsız tutanaktan veya hatalı plaka okumasından gelen trafik cezasını adliyeye bile gitmeden UYAP’tan ücretsiz iptal ettirebilirsin."
+    },
+    {
+      "i": "s2",
+      "t": "Üstelik en başta yapacağın indirim hamlesiyle itirazı kaybetsen bile faiz ödemez, kazanırsan ödediğin parayı geri alırsın."
+    },
+    {
+      "i": "s3",
+      "t": "İlk hamle, 15 günlük itiraz süresini ve indirim taktiğini bilmek."
+    },
+    {
+      "i": "s4",
+      "t": "Trafik cezası sana tebliğ edildiği günden itibaren tam 15 takvim günü içinde itiraz etme hakkın vardır."
+    },
+    {
+      "i": "s5",
+      "t": "Burada en akıllı strateji şudur: Ceza eline geçtiğinde yüzde 25 erken ödeme indirimiyle ödeyip yine 15 gün içinde itiraz edebilirsin."
+    },
+    {
+      "i": "s6",
+      "t": "İtirazı kazanırsan ödediğin para hesabına geri yatar, kaybedersen de faiz ödememiş olursun."
+    },
+    {
+      "i": "s7",
+      "t": "Hemen ardından, mahkemenin iptal ettiği güçlü gerekçeleri kontrol etmek."
+    },
+    {
+      "i": "s8",
+      "t": "Cezanın yanında ihlali gösteren fotoğraf veya radar kayıt belgesi yoksa, hız kontrolü öncesi sürücüyü uyaran radar levhası bulunmuyorsa, plaka başka araca aitse ya da ceza tutanağı kesildikten sonra 10 iş günü içinde tebligata çıkarılmadıysa iptal şansın çok yüksektir."
+    },
+    {
+      "i": "s9",
+      "t": "Çoğu sürücü itiraz etsem de nasıl olsa iptal olmaz, uğraşmaya değmez deyip haksız cezayı kabulleniyor; oysa uyarısız radar ve fotoğrafı olmayan cezalarda mahkemeler her gün iptal kararı veriyor."
+    },
+    {
+      "i": "s10",
+      "t": "Şimdi evraklarını tek PDF’te birleştirme adımına geçiyoruz."
+    },
+    {
+      "i": "s11",
+      "t": "Sıradaki hamle, evraklarını tek PDF dosyasında birleştirmek."
+    },
+    {
+      "i": "s12",
+      "t": "İtiraz dilekçeni, ceza tutanağının ön-arka görselini, araç ruhsat fotokopini, kimlik görüntünü ve varsa ödeme makbuzun ile yol levhasız fotoğrafını tek PDF’te topla."
+    },
+    {
+      "i": "s13",
+      "t": "Sana da hiç bulunmadığın bir yerde hatalı plaka okumasından veya uyarı levhasız radardan ceza geldi mi?"
+    },
+    {
+      "i": "s14",
+      "t": "İtiraz edip iptal ettirebildin mi, aşağıya yaz."
+    },
+    {
+      "i": "s15",
+      "t": "Atlamaman gereken detay, UYAP Vatandaş Portalı’ndan ücretsiz başvurmak."
+    },
+    {
+      "i": "s16",
+      "t": "E-imzan veya mobil imzan varsa vatandas.uyap.gov.tr adresine gir, sol menüden Dava Açılış İşlemleri, ardından Sulh Ceza Hakimliği ve İdari Para Cezasına İtiraz seçeneğine tıkla."
+    },
+    {
+      "i": "s17",
+      "t": "Cezanın kesildiği ilin Sulh Ceza Hakimliği’ni seç, PDF dosyanı yükleyip imzala ve gönder; hiçbir mahkeme harcı alınmaz."
+    },
+    {
+      "i": "s18",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s19",
+      "t": "15 gün kuralını ve belgeleri unutmamak için ekrandaki trafik cezası itiraz kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s20",
+      "t": "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol."
+    },
+    {
+      "i": "s21",
+      "t": "Peki e-imzan yoksa ücretsiz başvuruyu nasıl yapacaksın ve iptal kararı çıkınca ödediğin parayı nereden geri çekeceksin?"
+    },
+    {
+      "i": "s22",
+      "t": "Son aşamada, e-imzan yoksa ve kazanırsan iade."
+    },
+    {
+      "i": "s23",
+      "t": "E-imzan yoksa aynı evraklarla bulunduğun adliyedeki Sulh Ceza Hakimliği ön bürosuna ücretsiz teslim et."
+    },
+    {
+      "i": "s24",
+      "t": "İptal kararı çıktığında kararı Dijital Vergi Dairesi’nden yükleyip ödediğin parayı IBAN’ına geri al."
+    },
+    {
+      "i": "s25",
+      "t": "Süreç takvimi şöyledir: UYAP’tan 15 gün içinde yapılan başvuru ortalama 1 ila 3 ay içinde karara bağlanır; iptal kararı çıktığında Dijital Vergi Dairesi ödediğin tutarı doğrudan IBAN’ına iade eder."
+    },
+    {
+      "i": "s26",
+      "t": "Haksız trafik cezasını adliyeye bile gitmeden nasıl iptal ettireceğini öğrendin; ama eline hiç tebligat ulaşmadan biriken başka vergi borçların, dava veya icra dosyaların da olabilir."
+    },
+    {
+      "i": "s27",
+      "t": "Ekrandaki videoda e-Devlet’ten aylık yapman gereken üç kritik borç kontrolünü gösteriyorum, hemen bak."
+    }
+  ],
+  "hook": "Uyarı levhasız radardan, fotoğrafsız tutanaktan veya hatalı plaka okumasından gelen trafik cezasını adliyeye bile gitmeden UYAP’tan ücretsiz iptal ettirebilirsin. Üstelik en başta yapacağın indirim hamlesiyle itirazı kaybetsen bile faiz ödemez, kazanırsan ödediğin parayı geri alırsın.",
+  "titleShort": "Uyarı levhasız radardan, fotoğrafsız tutanaktan veya hatalı"
+}

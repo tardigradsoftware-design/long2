@@ -1,0 +1,105 @@
+{
+  "id": "VID_134",
+  "endScreenId": "VID_024",
+  "text": "Trafik kazası sonrası SBM komisyonu haklı olduğun halde sana yüzde 50 veya yüzde 100 kusur yazdıysa karar SMS’i geldiği an tam 5 iş günü süren başlar. Fakat yeni delil eklemeden sadece 'ben haklıyım' yazanların itirazı reddediliyor; kusur oranını bozma yoluna geçelim. Öncelikle, e-Devlet’ten kusur oranını anlık takip et. Kazadan sonra e-Devlet arama çubuğuna Kaza Tespit Tutanağı Sorgulama ve İtiraz yaz ve Sigorta Bilgi ve Gözetim Merkezi yani SBM hizmetini aç. Plakanı ve T.C. kimlik numaranı girerek kusur dağılımının açıklanıp açıklanmadığını gör. Bunun yanında, 5 iş günü itiraz süresini kaçırma. Kusur oranı SBM sisteminde kesinleşip sana SMS ile bildirildiği günden itibaren tam 5 iş günü içinde itiraz etme hakkın vardır. Karşı tarafın sigortası sana SBM komisyonu yüzde 100 kusuru sana verdi, karar kesinleşti, itiraz etsen de değişmez derse vereceğin net cevap şu: Karar SMS’inden itibaren 5 iş günü içinde yeni kamera ve yol delillerimle e-Devlet SBM üzerinden resmi itiraz hakkımı kullanıyorum. Şimdi itirazı kazandıran yeni delil adımına geçiyoruz. Gelelim asıl kısma, itiraz için yeni ve güçlü delil ekle. Aynı e-Devlet ekranındaki İtiraz Et butonuna bas. İtirazın kabul edilmesi için sadece haklıyım yazmak yetmez; varsa araç içi kamera videosunu, çevredeki işyeri güvenlik kamerası kaydını, yolun levha ve şerit düzenini gösteren geniş açılı fotoğrafları ve detaylı açıklamanı mutlaka yükle. Senin de haklı olduğun bir trafik kazasında SBM tutanak değerlendirmesinde haksız kusur oranı verildiği oldu mu? İtirazla değiştirebildin mi, aşağıya yaz. Bir diğer önemli nokta, Tutanak Değerlendirme Komisyonu incelemesi. İtiraz ettiğinde dosya sigorta şirketlerinden alınıp bağımsız Tutanak Değerlendirme Komisyonu’na gider ve 3 iş günü içinde yeniden kusur değerlendirmesi yapılır. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. e-Devlet SBM 5 iş günü kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin. Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol. 5 iş günü geçtiğinde bağımsız trafik bilirkişisiyle gerçek kusuru nereden tespit ettireceksin? Son olarak, komisyon reddederse veya 5 iş günü geçtiyse B planı. 5 iş gününü kaçırdıysan ya da komisyon kusuru değiştirmediyse, kamera kayıtları ve tanıklarınla Sigorta Tahkim Komisyonu’na veya Sulh Hukuk Mahkemesi’ne başvurarak bağımsız trafik bilirkişisi raporuyla gerçek kusur oranını tespit ettirebilirsin. Süreç takvimi hızlıdır: 5 iş günü içinde yapılan SBM itirazı genellikle 5 ila 10 iş günü içinde yeniden karara bağlanır; ret gelirse bağımsız trafik bilirkişisiyle Sigorta Tahkim’den düzeltilir. Kaza tespit tutanağındaki haksız kusur oranına e-Devlet SBM üzerinden 5 iş gününde itiraz etmeyi öğrendin; kusur oranı lehine döndüğü an tamir masrafının yanında aracının düşen ikinci el değeri için nakit değer kaybı tazminatı hakkın da doğar. Ekrandaki videoda komisyonsuz değer kaybı başvurusunu anlattım, oradan devam et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Trafik kazası sonrası SBM komisyonu haklı olduğun halde sana yüzde 50 veya yüzde 100 kusur yazdıysa karar SMS’i geldiği an tam 5 iş günü süren başlar."
+    },
+    {
+      "i": "s2",
+      "t": "Fakat yeni delil eklemeden sadece 'ben haklıyım' yazanların itirazı reddediliyor; kusur oranını bozma yoluna geçelim."
+    },
+    {
+      "i": "s3",
+      "t": "Öncelikle, e-Devlet’ten kusur oranını anlık takip et."
+    },
+    {
+      "i": "s4",
+      "t": "Kazadan sonra e-Devlet arama çubuğuna Kaza Tespit Tutanağı Sorgulama ve İtiraz yaz ve Sigorta Bilgi ve Gözetim Merkezi yani SBM hizmetini aç."
+    },
+    {
+      "i": "s5",
+      "t": "Plakanı ve T.C. kimlik numaranı girerek kusur dağılımının açıklanıp açıklanmadığını gör."
+    },
+    {
+      "i": "s6",
+      "t": "Bunun yanında, 5 iş günü itiraz süresini kaçırma."
+    },
+    {
+      "i": "s7",
+      "t": "Kusur oranı SBM sisteminde kesinleşip sana SMS ile bildirildiği günden itibaren tam 5 iş günü içinde itiraz etme hakkın vardır."
+    },
+    {
+      "i": "s8",
+      "t": "Karşı tarafın sigortası sana SBM komisyonu yüzde 100 kusuru sana verdi, karar kesinleşti, itiraz etsen de değişmez derse vereceğin net cevap şu: Karar SMS’inden itibaren 5 iş günü içinde yeni kamera ve yol delillerimle e-Devlet SBM üzerinden resmi itiraz hakkımı kullanıyorum."
+    },
+    {
+      "i": "s9",
+      "t": "Şimdi itirazı kazandıran yeni delil adımına geçiyoruz."
+    },
+    {
+      "i": "s10",
+      "t": "Gelelim asıl kısma, itiraz için yeni ve güçlü delil ekle."
+    },
+    {
+      "i": "s11",
+      "t": "Aynı e-Devlet ekranındaki İtiraz Et butonuna bas."
+    },
+    {
+      "i": "s12",
+      "t": "İtirazın kabul edilmesi için sadece haklıyım yazmak yetmez; varsa araç içi kamera videosunu, çevredeki işyeri güvenlik kamerası kaydını, yolun levha ve şerit düzenini gösteren geniş açılı fotoğrafları ve detaylı açıklamanı mutlaka yükle."
+    },
+    {
+      "i": "s13",
+      "t": "Senin de haklı olduğun bir trafik kazasında SBM tutanak değerlendirmesinde haksız kusur oranı verildiği oldu mu?"
+    },
+    {
+      "i": "s14",
+      "t": "İtirazla değiştirebildin mi, aşağıya yaz."
+    },
+    {
+      "i": "s15",
+      "t": "Bir diğer önemli nokta, Tutanak Değerlendirme Komisyonu incelemesi."
+    },
+    {
+      "i": "s16",
+      "t": "İtiraz ettiğinde dosya sigorta şirketlerinden alınıp bağımsız Tutanak Değerlendirme Komisyonu’na gider ve 3 iş günü içinde yeniden kusur değerlendirmesi yapılır."
+    },
+    {
+      "i": "s17",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. e-Devlet SBM 5 iş günü kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s18",
+      "t": "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol."
+    },
+    {
+      "i": "s19",
+      "t": "5 iş günü geçtiğinde bağımsız trafik bilirkişisiyle gerçek kusuru nereden tespit ettireceksin?"
+    },
+    {
+      "i": "s20",
+      "t": "Son olarak, komisyon reddederse veya 5 iş günü geçtiyse B planı."
+    },
+    {
+      "i": "s21",
+      "t": "5 iş gününü kaçırdıysan ya da komisyon kusuru değiştirmediyse, kamera kayıtları ve tanıklarınla Sigorta Tahkim Komisyonu’na veya Sulh Hukuk Mahkemesi’ne başvurarak bağımsız trafik bilirkişisi raporuyla gerçek kusur oranını tespit ettirebilirsin."
+    },
+    {
+      "i": "s22",
+      "t": "Süreç takvimi hızlıdır: 5 iş günü içinde yapılan SBM itirazı genellikle 5 ila 10 iş günü içinde yeniden karara bağlanır; ret gelirse bağımsız trafik bilirkişisiyle Sigorta Tahkim’den düzeltilir."
+    },
+    {
+      "i": "s23",
+      "t": "Kaza tespit tutanağındaki haksız kusur oranına e-Devlet SBM üzerinden 5 iş gününde itiraz etmeyi öğrendin; kusur oranı lehine döndüğü an tamir masrafının yanında aracının düşen ikinci el değeri için nakit değer kaybı tazminatı hakkın da doğar."
+    },
+    {
+      "i": "s24",
+      "t": "Ekrandaki videoda komisyonsuz değer kaybı başvurusunu anlattım, oradan devam et."
+    }
+  ],
+  "hook": "Trafik kazası sonrası SBM komisyonu haklı olduğun halde sana yüzde 50 veya yüzde 100 kusur yazdıysa karar SMS’i geldiği an tam 5 iş günü süren başlar. Fakat yeni delil eklemeden sadece 'ben haklıyım' yazanların itirazı reddediliyor; kusur oranını bozma yoluna geçelim.",
+  "titleShort": "Trafik kazası sonrası SBM komisyonu haklı olduğun"
+}

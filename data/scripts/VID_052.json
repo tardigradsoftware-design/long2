@@ -1,0 +1,109 @@
+{
+  "id": "VID_052",
+  "endScreenId": "VID_050",
+  "text": "WhatsApp’taki bir borç itirafını, tehdidi veya anlaşmayı mahkemede delil yapmak için sadece ekran görüntüsü alıp sohbeti sildiysen büyük hata yaptın. Karşı taraf 'bu görüntü montaj' dediğinde delilin çürümesin istiyorsan uygulaman gereken kesin kurallar burada. İlk kural, karşı tarafı rehberinden silmek. Ekran görüntüsü almadan önce o kişiyi telefon rehberinden sil. Böylece WhatsApp sohbetinin en üst çubuğunda senin verdiğin takma ad değil, doğrudan karşı tarafın +90 ile başlayan gerçek telefon numarası görünür; mahkeme BTK’dan o numaranın kime ait olduğunu anında doğrular. İkinci kritik nokta, orijinal sohbeti telefondan asla silmemek. Sadece ekran görüntüsü alıp sohbeti silersen en büyük hatayı yaparsın. Karşı taraf inkar ederse mahkeme bilirkişisi senin telefonundaki orijinal WhatsApp veritabanını inceleyerek mesajın gerçekliğini kesinleştirir. Karşı taraf mahkemede o WhatsApp ekran görüntüsü sahte, montaj yapılmış, ben öyle bir şey yazmadım derse seni kurtaran tek hamle orijinal sohbetin telefonunda durması ve dışa aktarılmış olmasıdır. Şimdi mahkeme bilirkişisinin kabul edeceği yedekleme adımına geçiyoruz. Üçüncü hamle, sohbeti medya dahil dışa aktarıp yedeklemek. WhatsApp sohbet ekranında sağ üstteki üç noktaya bas, Diğer, ardından Sohbeti Dışa Aktar ve Medyayı Dahil Et seçeneğiyle tüm konuşmayı ses kayıtları ve fotoğraflarla birlikte kendi e-postana yedekle. Senin de mahkemede veya bir anlaşmazlıkta WhatsApp yazışmasını delil olarak kullanman gerekti mi? Ekran görüntüsünün tek başına yetmeyeceğini biliyor muydun, aşağıya yaz. Dördüncü detay, kesintisiz ekran kaydı almak. Telefonun ekran kaydı özelliğini aç; önce kişinin profil bilgisindeki numarasını göster, sonra tüm sohbeti tarih damgaları görünecek şekilde baştan sona kaydırarak tek video kaydet. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. Dört aşamalı WhatsApp delil protokolünü unutmamak için ekrandaki kontrol kartının ekran görüntüsünü alabilirsin. Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol. Peki yüksek tutarlı bir borç ikrarında karşı tarafın inkar yolunu tamamen kapatmak için hangi resmi onayı alacaksın? Son hamle, kritik davalarda noter tespiti yaptırmak. Yüksek tutarlı alacak veya ağır ceza dosyalarında telefonunla bir notere gidip ekrandaki yazışmaları resmi Tespit Tutanağı’na bağlatırsan karşı taraf mesajları hukuken inkar edemez. Süreç nettir: Orijinal sohbet, medya yedeği ve ekran videosu birlikte sunulduğunda adli bilişim bilirkişisi mesajı doğrular; yüksek tutarlı alacaklarda noter tespiti inkar yolunu aynı gün kapatır. WhatsApp yazışmalarını mahkemede çürütülemez delil haline getirmeyi öğrendin; peki yazılı mesaj yerine ses veya video kaydı alman gereken ani bir tehdit ya da hakaret yaşarsan hangi sınırda kalmalısın? Ekrandaki videoda gizli kaydın ne zaman yasal delil sayıldığını anlattım, hemen oradan devam et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "WhatsApp’taki bir borç itirafını, tehdidi veya anlaşmayı mahkemede delil yapmak için sadece ekran görüntüsü alıp sohbeti sildiysen büyük hata yaptın."
+    },
+    {
+      "i": "s2",
+      "t": "Karşı taraf 'bu görüntü montaj' dediğinde delilin çürümesin istiyorsan uygulaman gereken kesin kurallar burada."
+    },
+    {
+      "i": "s3",
+      "t": "İlk kural, karşı tarafı rehberinden silmek."
+    },
+    {
+      "i": "s4",
+      "t": "Ekran görüntüsü almadan önce o kişiyi telefon rehberinden sil."
+    },
+    {
+      "i": "s5",
+      "t": "Böylece WhatsApp sohbetinin en üst çubuğunda senin verdiğin takma ad değil, doğrudan karşı tarafın +90 ile başlayan gerçek telefon numarası görünür; mahkeme BTK’dan o numaranın kime ait olduğunu anında doğrular."
+    },
+    {
+      "i": "s6",
+      "t": "İkinci kritik nokta, orijinal sohbeti telefondan asla silmemek."
+    },
+    {
+      "i": "s7",
+      "t": "Sadece ekran görüntüsü alıp sohbeti silersen en büyük hatayı yaparsın."
+    },
+    {
+      "i": "s8",
+      "t": "Karşı taraf inkar ederse mahkeme bilirkişisi senin telefonundaki orijinal WhatsApp veritabanını inceleyerek mesajın gerçekliğini kesinleştirir."
+    },
+    {
+      "i": "s9",
+      "t": "Karşı taraf mahkemede o WhatsApp ekran görüntüsü sahte, montaj yapılmış, ben öyle bir şey yazmadım derse seni kurtaran tek hamle orijinal sohbetin telefonunda durması ve dışa aktarılmış olmasıdır."
+    },
+    {
+      "i": "s10",
+      "t": "Şimdi mahkeme bilirkişisinin kabul edeceği yedekleme adımına geçiyoruz."
+    },
+    {
+      "i": "s11",
+      "t": "Üçüncü hamle, sohbeti medya dahil dışa aktarıp yedeklemek."
+    },
+    {
+      "i": "s12",
+      "t": "WhatsApp sohbet ekranında sağ üstteki üç noktaya bas, Diğer, ardından Sohbeti Dışa Aktar ve Medyayı Dahil Et seçeneğiyle tüm konuşmayı ses kayıtları ve fotoğraflarla birlikte kendi e-postana yedekle."
+    },
+    {
+      "i": "s13",
+      "t": "Senin de mahkemede veya bir anlaşmazlıkta WhatsApp yazışmasını delil olarak kullanman gerekti mi?"
+    },
+    {
+      "i": "s14",
+      "t": "Ekran görüntüsünün tek başına yetmeyeceğini biliyor muydun, aşağıya yaz."
+    },
+    {
+      "i": "s15",
+      "t": "Dördüncü detay, kesintisiz ekran kaydı almak."
+    },
+    {
+      "i": "s16",
+      "t": "Telefonun ekran kaydı özelliğini aç; önce kişinin profil bilgisindeki numarasını göster, sonra tüm sohbeti tarih damgaları görünecek şekilde baştan sona kaydırarak tek video kaydet."
+    },
+    {
+      "i": "s17",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s18",
+      "t": "Dört aşamalı WhatsApp delil protokolünü unutmamak için ekrandaki kontrol kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s19",
+      "t": "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol."
+    },
+    {
+      "i": "s20",
+      "t": "Peki yüksek tutarlı bir borç ikrarında karşı tarafın inkar yolunu tamamen kapatmak için hangi resmi onayı alacaksın?"
+    },
+    {
+      "i": "s21",
+      "t": "Son hamle, kritik davalarda noter tespiti yaptırmak."
+    },
+    {
+      "i": "s22",
+      "t": "Yüksek tutarlı alacak veya ağır ceza dosyalarında telefonunla bir notere gidip ekrandaki yazışmaları resmi Tespit Tutanağı’na bağlatırsan karşı taraf mesajları hukuken inkar edemez."
+    },
+    {
+      "i": "s23",
+      "t": "Süreç nettir: Orijinal sohbet, medya yedeği ve ekran videosu birlikte sunulduğunda adli bilişim bilirkişisi mesajı doğrular; yüksek tutarlı alacaklarda noter tespiti inkar yolunu aynı gün kapatır."
+    },
+    {
+      "i": "s24",
+      "t": "WhatsApp yazışmalarını mahkemede çürütülemez delil haline getirmeyi öğrendin; peki yazılı mesaj yerine ses veya video kaydı alman gereken ani bir tehdit ya da hakaret yaşarsan hangi sınırda kalmalısın?"
+    },
+    {
+      "i": "s25",
+      "t": "Ekrandaki videoda gizli kaydın ne zaman yasal delil sayıldığını anlattım, hemen oradan devam et."
+    }
+  ],
+  "hook": "WhatsApp’taki bir borç itirafını, tehdidi veya anlaşmayı mahkemede delil yapmak için sadece ekran görüntüsü alıp sohbeti sildiysen büyük hata yaptın. Karşı taraf 'bu görüntü montaj' dediğinde delilin çürümesin istiyorsan uygulaman gereken kesin kurallar burada.",
+  "titleShort": "WhatsApp’taki bir borç itirafını, tehdidi veya anlaşmayı"
+}

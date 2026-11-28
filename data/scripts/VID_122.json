@@ -1,0 +1,105 @@
+{
+  "id": "VID_122",
+  "endScreenId": "VID_006",
+  "text": "Kullanmadığın kredi kartını kapatmak istediğinde çağrı merkezi 'devam eden taksitlerin var, kapatamayız' diyorsa açıkça kanuna aykırı konuşuyor. İkna hattında saatlerce oyalanmadan kartını 7 gün içinde kesin kapatmanın yoluna geçelim. Öncelikle, 7 gün yasal kapatma zorunluluğunu bilmek. 5464 sayılı Banka Kartları ve Kredi Kartları Kanunu madde 24’e göre kart hamili iptal talebinde bulunduğunda banka kartı anında kullanıma kapatmak ve en geç 7 gün içinde tamamen iptal etmek zorundadır. Bunun yanında, taksitli borcun olması kart kapatmaya engel değildir. Bankaların en sık söylediği 'taksitlerin bitmeden kart kapanmaz' cümlesi yanlıştır; kart hemen harcamaya kapatılır ve kalan taksitlerin eski vadesinde aynen ödenmeye devam eder. Banka temsilcisi sana kartında 6 ay daha devam eden taksitler var, taksitlerin tamamını kapatmadan kartını iptal edemeyiz derse vereceğin net cevap şu: 5464 sayılı kanun madde 24 gereği taksitli borç kart kapatmaya engel değildir, kartımı 7 gün içinde kapatın. Şimdi yazılı kapatma kanallarına geçiyoruz. Gelelim asıl kısma, telefon yerine yazılı veya e-Devlet kanalı kullan. Mobil bankacılıktaki İletişim Formu’ndan veya bankanın resmi destek e-postasından kartının son 4 hanesini yazıp 5464 sayılı kanun gereği derhal iptalini istediğini bildir ve ekran görüntüsü al. Ayrıca bankan destekliyorsa e-Devlet’te Banka Kartı/Kredi Kartı İptal Talebi veya internet şubesi Kart İptal adımını kullan. Senin de kredi kartını kapatmak istediğinde taksit bahanesiyle veya sonu gelmeyen ikna görüşmeleriyle oyalandığın oldu mu? Hangi bankada yaşadığını aşağıya yaz. Bir diğer önemli nokta, otomatik ödemeleri ve abonelikleri taşımayı unutma. Kartı kapatmadan önce bağlı fatura talimatlarını ve dijital aboneliklerini iptal et ki faturaların gecikmeye düşmesin. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. 5464 madde 24 ve 7 gün kapatma kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin. Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol. Banka 7 gün dolmasına rağmen kartını hala aktif tutuyorsa hangi e-Devlet şikayetiyle anında kapattıracaksın? Son olarak, 7 günde kapatmazlarsa BDDK şikayeti. 7 gün sonunda kartın hala aktif görünüyorsa yazılı talebinin görüntüsüyle e-Devlet BDDK e-Şikayet ekranına başvur; hem kart anında kapanır hem de kart aidatı kesilemez. Süreç takvimi kesindir: Yazılı kapatma talebinden itibaren banka en geç 7 gün içinde kartı iptal etmek zorundadır; kapatmazsa e-Devlet BDDK şikayetiyle birkaç gün içinde kesin kapatılır. Kredi kartını 7 gün kuralıyla taksitlerin bitmeden bile kesin olarak nasıl kapatacağını öğrendin; kartı kapatmadan önce bankanın bugüne kadar her yıl kestiği yıllık üyelik aidatlarını da son 10 yıla kadar nakit geri isteyebilirsin. Ekrandaki videoda kart aidatı iade adımlarını gösteriyorum, hemen oradan devam et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Kullanmadığın kredi kartını kapatmak istediğinde çağrı merkezi 'devam eden taksitlerin var, kapatamayız' diyorsa açıkça kanuna aykırı konuşuyor."
+    },
+    {
+      "i": "s2",
+      "t": "İkna hattında saatlerce oyalanmadan kartını 7 gün içinde kesin kapatmanın yoluna geçelim."
+    },
+    {
+      "i": "s3",
+      "t": "Öncelikle, 7 gün yasal kapatma zorunluluğunu bilmek."
+    },
+    {
+      "i": "s4",
+      "t": "5464 sayılı Banka Kartları ve Kredi Kartları Kanunu madde 24’e göre kart hamili iptal talebinde bulunduğunda banka kartı anında kullanıma kapatmak ve en geç 7 gün içinde tamamen iptal etmek zorundadır."
+    },
+    {
+      "i": "s5",
+      "t": "Bunun yanında, taksitli borcun olması kart kapatmaya engel değildir."
+    },
+    {
+      "i": "s6",
+      "t": "Bankaların en sık söylediği 'taksitlerin bitmeden kart kapanmaz' cümlesi yanlıştır; kart hemen harcamaya kapatılır ve kalan taksitlerin eski vadesinde aynen ödenmeye devam eder."
+    },
+    {
+      "i": "s7",
+      "t": "Banka temsilcisi sana kartında 6 ay daha devam eden taksitler var, taksitlerin tamamını kapatmadan kartını iptal edemeyiz derse vereceğin net cevap şu: 5464 sayılı kanun madde 24 gereği taksitli borç kart kapatmaya engel değildir, kartımı 7 gün içinde kapatın."
+    },
+    {
+      "i": "s8",
+      "t": "Şimdi yazılı kapatma kanallarına geçiyoruz."
+    },
+    {
+      "i": "s9",
+      "t": "Gelelim asıl kısma, telefon yerine yazılı veya e-Devlet kanalı kullan."
+    },
+    {
+      "i": "s10",
+      "t": "Mobil bankacılıktaki İletişim Formu’ndan veya bankanın resmi destek e-postasından kartının son 4 hanesini yazıp 5464 sayılı kanun gereği derhal iptalini istediğini bildir ve ekran görüntüsü al."
+    },
+    {
+      "i": "s11",
+      "t": "Ayrıca bankan destekliyorsa e-Devlet’te Banka Kartı/Kredi Kartı İptal Talebi veya internet şubesi Kart İptal adımını kullan."
+    },
+    {
+      "i": "s12",
+      "t": "Senin de kredi kartını kapatmak istediğinde taksit bahanesiyle veya sonu gelmeyen ikna görüşmeleriyle oyalandığın oldu mu?"
+    },
+    {
+      "i": "s13",
+      "t": "Hangi bankada yaşadığını aşağıya yaz."
+    },
+    {
+      "i": "s14",
+      "t": "Bir diğer önemli nokta, otomatik ödemeleri ve abonelikleri taşımayı unutma."
+    },
+    {
+      "i": "s15",
+      "t": "Kartı kapatmadan önce bağlı fatura talimatlarını ve dijital aboneliklerini iptal et ki faturaların gecikmeye düşmesin."
+    },
+    {
+      "i": "s16",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s17",
+      "t": "5464 madde 24 ve 7 gün kapatma kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s18",
+      "t": "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol."
+    },
+    {
+      "i": "s19",
+      "t": "Banka 7 gün dolmasına rağmen kartını hala aktif tutuyorsa hangi e-Devlet şikayetiyle anında kapattıracaksın?"
+    },
+    {
+      "i": "s20",
+      "t": "Son olarak, 7 günde kapatmazlarsa BDDK şikayeti."
+    },
+    {
+      "i": "s21",
+      "t": "7 gün sonunda kartın hala aktif görünüyorsa yazılı talebinin görüntüsüyle e-Devlet BDDK e-Şikayet ekranına başvur; hem kart anında kapanır hem de kart aidatı kesilemez."
+    },
+    {
+      "i": "s22",
+      "t": "Süreç takvimi kesindir: Yazılı kapatma talebinden itibaren banka en geç 7 gün içinde kartı iptal etmek zorundadır; kapatmazsa e-Devlet BDDK şikayetiyle birkaç gün içinde kesin kapatılır."
+    },
+    {
+      "i": "s23",
+      "t": "Kredi kartını 7 gün kuralıyla taksitlerin bitmeden bile kesin olarak nasıl kapatacağını öğrendin; kartı kapatmadan önce bankanın bugüne kadar her yıl kestiği yıllık üyelik aidatlarını da son 10 yıla kadar nakit geri isteyebilirsin."
+    },
+    {
+      "i": "s24",
+      "t": "Ekrandaki videoda kart aidatı iade adımlarını gösteriyorum, hemen oradan devam et."
+    }
+  ],
+  "hook": "Kullanmadığın kredi kartını kapatmak istediğinde çağrı merkezi 'devam eden taksitlerin var, kapatamayız' diyorsa açıkça kanuna aykırı konuşuyor. İkna hattında saatlerce oyalanmadan kartını 7 gün içinde kesin kapatmanın yoluna geçelim.",
+  "titleShort": "Kullanmadığın kredi kartını kapatmak istediğinde çağrı merkezi"
+}

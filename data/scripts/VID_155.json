@@ -1,0 +1,93 @@
+{
+  "id": "VID_155",
+  "endScreenId": "VID_033",
+  "text": "Ev kiralarken kırtasiye kağıtlarıyla uğraşıp sonradan sayfa değiştirme veya tarih tartışması yaşama dönemi bitti. e-Devlet Kira Sözleşmesi hizmetiyle sıfır noter masrafıyla 3 dakikada barkodlu ve zaman damgalı resmi sözleşme hazırlamanın yoluna geçelim. İlk nokta, taşınmaz sahibi veya yetkili emlakçı sözleşmeyi başlatır. Ev sahibi e-Devlet’e girer, arama çubuğuna Kira Sözleşmesi İşlemleri yazar ve Hazine ve Maliye Bakanlığı hizmetini açar. Taşınmaz Listesi’nden tapusu kendi adına kayıtlı konutu seçip Yeni Sözleşme Oluştur butonuna basar; dilerse emlak danışmanına yetki de verebilir. İkinci nokta, kira tutarı, depozito ve özel şartlar eksiksiz girilir. Sistemde kira başlangıç tarihi, aylık net kira bedeli, IBAN bilgisi, depozito tutarı, demirbaş listesi ve kefil varsa kefil T.C. kimlik numarası tek tek girilir; sözleşme taslağı oluşturulduğunda kiracıya SMS bildirimi gider. Ev sahibi veya emlakçı sana e-Devlet kira sözleşmesiyle uğraşmayalım, kırtasiye kağıdına yazıp imzalayalım derse vereceğin net cevap şu: e-Devlet sözleşmesi hem tamamen ücretsiz hem barkodlu resmi belgedir, iki tarafı da tarih ve tutar tartışmasından korur. Şimdi kiracının 3 gün içinde yapacağı onay adımına geçiyoruz. Üçüncü nokta, kiracı 3 gün içinde onaylar. Kiracı kendi e-Devlet hesabından Kira Sözleşmesi İşlemleri ekranına girer, tüm maddeleri, demirbaşları ve depozito tutarını dikkatle kontrol eder; hata yoksa Onayla butonuna basarak dijital sözleşmeyi imzalar. Sen yeni ev kiralarken e-Devlet’in ücretsiz barkodlu kira sözleşmesi sistemini kullandın mı? Aşağıya yaz, bu güvenli yolu herkes öğrensin. Dördüncü nokta, barkodlu resmi belgeyi indir. Onay tamamlandığı an sistem zaman damgalı ve doğrulama kodlu barkodlu PDF kira sözleşmesi üretir; bu belge hem adres beyanında hem abonelik açılışlarında hem de mahkemelerde kesin resmi delildir. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. e-Devlet kira sözleşmesi onay sırasını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin. Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol. İleride evden çıkarken depozito ve anahtar teslimi tartışması yaşamamak için aynı e-Devlet ekranından son olarak ne yapacaksın? Son nokta, sözleşme feshi ve güncelleme. İleride kiracı çıkarken veya sözleşme sonlanırken yine aynı e-Devlet ekranından karşılıklı fesih kaydı girilerek anahtar ve depozito süreci güvenle kapatılır. İşlem takvimi anlıktır: Kiracı 3 gün içinde e-Devlet’ten onay verdiği saniye noter masrafı olmadan barkodlu resmi kira sözleşmen PDF olarak oluşur. e-Devlet üzerinden sıfır noter masrafıyla 3 dakikada barkodlu resmi kira sözleşmesi oluşturmayı öğrendin; sözleşmeni yaparken mutlaka netleştirmen gereken en kritik kalemlerden biri de çıkarken güncel değerinden geri alacağın depozitodur. Ekrandaki videoda depozito kurallarını ve boya kesintisi tuzağını anlattım, oradan devam et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Ev kiralarken kırtasiye kağıtlarıyla uğraşıp sonradan sayfa değiştirme veya tarih tartışması yaşama dönemi bitti. e-Devlet Kira Sözleşmesi hizmetiyle sıfır noter masrafıyla 3 dakikada barkodlu ve zaman damgalı resmi sözleşme hazırlamanın yoluna geçelim."
+    },
+    {
+      "i": "s2",
+      "t": "İlk nokta, taşınmaz sahibi veya yetkili emlakçı sözleşmeyi başlatır."
+    },
+    {
+      "i": "s3",
+      "t": "Ev sahibi e-Devlet’e girer, arama çubuğuna Kira Sözleşmesi İşlemleri yazar ve Hazine ve Maliye Bakanlığı hizmetini açar."
+    },
+    {
+      "i": "s4",
+      "t": "Taşınmaz Listesi’nden tapusu kendi adına kayıtlı konutu seçip Yeni Sözleşme Oluştur butonuna basar; dilerse emlak danışmanına yetki de verebilir."
+    },
+    {
+      "i": "s5",
+      "t": "İkinci nokta, kira tutarı, depozito ve özel şartlar eksiksiz girilir."
+    },
+    {
+      "i": "s6",
+      "t": "Sistemde kira başlangıç tarihi, aylık net kira bedeli, IBAN bilgisi, depozito tutarı, demirbaş listesi ve kefil varsa kefil T.C. kimlik numarası tek tek girilir; sözleşme taslağı oluşturulduğunda kiracıya SMS bildirimi gider."
+    },
+    {
+      "i": "s7",
+      "t": "Ev sahibi veya emlakçı sana e-Devlet kira sözleşmesiyle uğraşmayalım, kırtasiye kağıdına yazıp imzalayalım derse vereceğin net cevap şu: e-Devlet sözleşmesi hem tamamen ücretsiz hem barkodlu resmi belgedir, iki tarafı da tarih ve tutar tartışmasından korur."
+    },
+    {
+      "i": "s8",
+      "t": "Şimdi kiracının 3 gün içinde yapacağı onay adımına geçiyoruz."
+    },
+    {
+      "i": "s9",
+      "t": "Üçüncü nokta, kiracı 3 gün içinde onaylar."
+    },
+    {
+      "i": "s10",
+      "t": "Kiracı kendi e-Devlet hesabından Kira Sözleşmesi İşlemleri ekranına girer, tüm maddeleri, demirbaşları ve depozito tutarını dikkatle kontrol eder; hata yoksa Onayla butonuna basarak dijital sözleşmeyi imzalar."
+    },
+    {
+      "i": "s11",
+      "t": "Sen yeni ev kiralarken e-Devlet’in ücretsiz barkodlu kira sözleşmesi sistemini kullandın mı?"
+    },
+    {
+      "i": "s12",
+      "t": "Aşağıya yaz, bu güvenli yolu herkes öğrensin."
+    },
+    {
+      "i": "s13",
+      "t": "Dördüncü nokta, barkodlu resmi belgeyi indir."
+    },
+    {
+      "i": "s14",
+      "t": "Onay tamamlandığı an sistem zaman damgalı ve doğrulama kodlu barkodlu PDF kira sözleşmesi üretir; bu belge hem adres beyanında hem abonelik açılışlarında hem de mahkemelerde kesin resmi delildir."
+    },
+    {
+      "i": "s15",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. e-Devlet kira sözleşmesi onay sırasını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s16",
+      "t": "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol."
+    },
+    {
+      "i": "s17",
+      "t": "İleride evden çıkarken depozito ve anahtar teslimi tartışması yaşamamak için aynı e-Devlet ekranından son olarak ne yapacaksın?"
+    },
+    {
+      "i": "s18",
+      "t": "Son nokta, sözleşme feshi ve güncelleme."
+    },
+    {
+      "i": "s19",
+      "t": "İleride kiracı çıkarken veya sözleşme sonlanırken yine aynı e-Devlet ekranından karşılıklı fesih kaydı girilerek anahtar ve depozito süreci güvenle kapatılır."
+    },
+    {
+      "i": "s20",
+      "t": "İşlem takvimi anlıktır: Kiracı 3 gün içinde e-Devlet’ten onay verdiği saniye noter masrafı olmadan barkodlu resmi kira sözleşmen PDF olarak oluşur. e-Devlet üzerinden sıfır noter masrafıyla 3 dakikada barkodlu resmi kira sözleşmesi oluşturmayı öğrendin; sözleşmeni yaparken mutlaka netleştirmen gereken en kritik kalemlerden biri de çıkarken güncel değerinden geri alacağın depozitodur."
+    },
+    {
+      "i": "s21",
+      "t": "Ekrandaki videoda depozito kurallarını ve boya kesintisi tuzağını anlattım, oradan devam et."
+    }
+  ],
+  "hook": "Ev kiralarken kırtasiye kağıtlarıyla uğraşıp sonradan sayfa değiştirme veya tarih tartışması yaşama dönemi bitti. e-Devlet Kira Sözleşmesi hizmetiyle sıfır noter masrafıyla 3 dakikada barkodlu ve zaman damgalı resmi sözleşme hazırlamanın yoluna geçelim. İlk nokta, taşınmaz sahibi veya yetkili emlakçı sözleşmeyi başlatır.",
+  "titleShort": "Ev kiralarken kırtasiye kağıtlarıyla uğraşıp sonradan sayfa"
+}

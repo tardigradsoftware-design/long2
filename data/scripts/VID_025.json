@@ -1,0 +1,113 @@
+{
+  "id": "VID_025",
+  "endScreenId": "VID_008",
+  "text": "Elektrik gidip geldiğinde kombin, buzdolabın veya televizyonun yandıysa tamir faturasını cebinden ödeme; EPDK yönetmeliği tüm zararı dağıtım şirketine yüklüyor. Ancak servis raporuna yazdırman gereken tek bir teknik cümle eksikse dağıtım şirketi başvuruyu anında reddediyor. İlk hamle, aynı gün 186 hattından arıza kayıt numarası almak. Cihazın bozulduğu gün hemen 186 Elektrik Arıza hattını ara, adresinde voltaj dalgalanması veya kesinti yaşandığını ve cihazının hasar gördüğünü bildirip mutlaka resmi arıza takip numarasını not et. Hemen ardından, yetkili servisten kritik ibareli rapor almak. Cihazı mutlaka markanın yetkili servisine göster. Servis teknisyeninin düzenleyeceği arıza tespit raporunda arızanın şebeke kaynaklı voltaj dalgalanmasından oluştuğunun açıkça yazmasını sağla ve tamir ya da parça değişim faturasını kendi adına kestir. Dağıtım şirketi çağrı merkezi sana o saatte bölgemizde voltaj sorunu görünmüyor, cihaz arızası sizden kaynaklı derse vereceğin net cevap şu: 186 arıza kayıt numaram ve yetkili servisin şebeke kaynaklı arıza raporu elimde, 30 günlük yasal süremde yazılı tazminat başvurumu açıyorum. Şimdi online başvuru adımına geçiyoruz. Sıradaki hamle, 30 gün geçmeden dağıtım şirketine tazminat başvurusu yapmak. Hasarın oluştuğu tarihten itibaren en geç 30 iş günü içinde bölgendeki elektrik dağıtım şirketinin internet sitesindeki Online İşlemler ve Hasar Tazminat Başvurusu menüsüne gir. Elektrik faturanı, servis raporunu, tamir faturanı, 186 kayıt numaranı ve IBAN bilgini yükleyip başvuruyu onayla. Senin evinde de ani elektrik kesintisi veya voltaj dalgalanması yüzünden kombi, buzdolabı ya da televizyon yandığı oldu mu? Paranı alabildin mi, aşağıya yaz. Atlamaman gereken detay, 10 iş günü yasal inceleme süresi. Dağıtım şirketi teknik incelemeyi en geç 10 iş günü içinde sonuçlandırıp haklı bulduğunda tamir tutarını doğrudan banka hesabına yatırmak zorundadır. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. 186 kaydı, 30 gün ve 10 iş günü sürelerini unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin. Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol. Peki dağıtım şirketi şebekede dalgalanma yok bahanesiyle talebini reddederse paranı nasıl alacaksın? Son aşamada, şirket reddederse B planı. Şirket şebekede dalgalanma yok bahanesiyle ret verirse, elindeki servis raporu, fatura ve ret yazısıyla e-Devlet’te Tüketici Hakem Heyetlerine Başvuru ekranından ücretsiz şikayet aç. Heyet bilirkişisi seni haklı bulduğunda şirket tüm faturanı ödemek zorunda kalır. Süreç takvimi nettir: Online başvurudan sonra dağıtım şirketi 10 iş günü içinde incelemeyi bitirip ödemeyi yapar; haksız ret gelirse e-Devlet TÜBİS ortalama 2 ila 4 ayda tamir bedelini tahsil ettirir. Voltaj dalgalanmasından yanan cihazın parasını elektrik şirketinden almayı öğrendin; cihazın normal kullanımda bozulduğunda yetkili servis 'kullanıcı hatası' deyip tamir parası isterse de aynı güçlü haklara sahipsin. Ekrandaki videoda 6 ay kuralıyla sıfır cihaz alma yolunu anlattım, hemen izle.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Elektrik gidip geldiğinde kombin, buzdolabın veya televizyonun yandıysa tamir faturasını cebinden ödeme; EPDK yönetmeliği tüm zararı dağıtım şirketine yüklüyor."
+    },
+    {
+      "i": "s2",
+      "t": "Ancak servis raporuna yazdırman gereken tek bir teknik cümle eksikse dağıtım şirketi başvuruyu anında reddediyor."
+    },
+    {
+      "i": "s3",
+      "t": "İlk hamle, aynı gün 186 hattından arıza kayıt numarası almak."
+    },
+    {
+      "i": "s4",
+      "t": "Cihazın bozulduğu gün hemen 186 Elektrik Arıza hattını ara, adresinde voltaj dalgalanması veya kesinti yaşandığını ve cihazının hasar gördüğünü bildirip mutlaka resmi arıza takip numarasını not et."
+    },
+    {
+      "i": "s5",
+      "t": "Hemen ardından, yetkili servisten kritik ibareli rapor almak."
+    },
+    {
+      "i": "s6",
+      "t": "Cihazı mutlaka markanın yetkili servisine göster."
+    },
+    {
+      "i": "s7",
+      "t": "Servis teknisyeninin düzenleyeceği arıza tespit raporunda arızanın şebeke kaynaklı voltaj dalgalanmasından oluştuğunun açıkça yazmasını sağla ve tamir ya da parça değişim faturasını kendi adına kestir."
+    },
+    {
+      "i": "s8",
+      "t": "Dağıtım şirketi çağrı merkezi sana o saatte bölgemizde voltaj sorunu görünmüyor, cihaz arızası sizden kaynaklı derse vereceğin net cevap şu: 186 arıza kayıt numaram ve yetkili servisin şebeke kaynaklı arıza raporu elimde, 30 günlük yasal süremde yazılı tazminat başvurumu açıyorum."
+    },
+    {
+      "i": "s9",
+      "t": "Şimdi online başvuru adımına geçiyoruz."
+    },
+    {
+      "i": "s10",
+      "t": "Sıradaki hamle, 30 gün geçmeden dağıtım şirketine tazminat başvurusu yapmak."
+    },
+    {
+      "i": "s11",
+      "t": "Hasarın oluştuğu tarihten itibaren en geç 30 iş günü içinde bölgendeki elektrik dağıtım şirketinin internet sitesindeki Online İşlemler ve Hasar Tazminat Başvurusu menüsüne gir."
+    },
+    {
+      "i": "s12",
+      "t": "Elektrik faturanı, servis raporunu, tamir faturanı, 186 kayıt numaranı ve IBAN bilgini yükleyip başvuruyu onayla."
+    },
+    {
+      "i": "s13",
+      "t": "Senin evinde de ani elektrik kesintisi veya voltaj dalgalanması yüzünden kombi, buzdolabı ya da televizyon yandığı oldu mu?"
+    },
+    {
+      "i": "s14",
+      "t": "Paranı alabildin mi, aşağıya yaz."
+    },
+    {
+      "i": "s15",
+      "t": "Atlamaman gereken detay, 10 iş günü yasal inceleme süresi."
+    },
+    {
+      "i": "s16",
+      "t": "Dağıtım şirketi teknik incelemeyi en geç 10 iş günü içinde sonuçlandırıp haklı bulduğunda tamir tutarını doğrudan banka hesabına yatırmak zorundadır."
+    },
+    {
+      "i": "s17",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s18",
+      "t": "186 kaydı, 30 gün ve 10 iş günü sürelerini unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s19",
+      "t": "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol."
+    },
+    {
+      "i": "s20",
+      "t": "Peki dağıtım şirketi şebekede dalgalanma yok bahanesiyle talebini reddederse paranı nasıl alacaksın?"
+    },
+    {
+      "i": "s21",
+      "t": "Son aşamada, şirket reddederse B planı."
+    },
+    {
+      "i": "s22",
+      "t": "Şirket şebekede dalgalanma yok bahanesiyle ret verirse, elindeki servis raporu, fatura ve ret yazısıyla e-Devlet’te Tüketici Hakem Heyetlerine Başvuru ekranından ücretsiz şikayet aç."
+    },
+    {
+      "i": "s23",
+      "t": "Heyet bilirkişisi seni haklı bulduğunda şirket tüm faturanı ödemek zorunda kalır."
+    },
+    {
+      "i": "s24",
+      "t": "Süreç takvimi nettir: Online başvurudan sonra dağıtım şirketi 10 iş günü içinde incelemeyi bitirip ödemeyi yapar; haksız ret gelirse e-Devlet TÜBİS ortalama 2 ila 4 ayda tamir bedelini tahsil ettirir."
+    },
+    {
+      "i": "s25",
+      "t": "Voltaj dalgalanmasından yanan cihazın parasını elektrik şirketinden almayı öğrendin; cihazın normal kullanımda bozulduğunda yetkili servis 'kullanıcı hatası' deyip tamir parası isterse de aynı güçlü haklara sahipsin."
+    },
+    {
+      "i": "s26",
+      "t": "Ekrandaki videoda 6 ay kuralıyla sıfır cihaz alma yolunu anlattım, hemen izle."
+    }
+  ],
+  "hook": "Elektrik gidip geldiğinde kombin, buzdolabın veya televizyonun yandıysa tamir faturasını cebinden ödeme; EPDK yönetmeliği tüm zararı dağıtım şirketine yüklüyor. Ancak servis raporuna yazdırman gereken tek bir teknik cümle eksikse dağıtım şirketi başvuruyu anında reddediyor.",
+  "titleShort": "Elektrik gidip geldiğinde kombin, buzdolabın veya televizyonun"
+}

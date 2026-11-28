@@ -1,0 +1,113 @@
+{
+  "id": "VID_017",
+  "endScreenId": "VID_014",
+  "text": "Ücretsiz deneme diye başlatıp sildiğin uygulamalar, her ay kredi kartından habersizce yüzlerce lira çekmeye devam ediyor olabilir. Çoğu kişi uygulamayı telefondan silince aboneliğin bittiğini sanıyor; oysa banka katmanını kapatmazsan o gizli çekimler kesilmez. İlk nokta, telefon uygulama mağazasından abonelikleri kapatmak. Sadece uygulamayı telefondan silmek aboneliği asla durdurmaz. iPhone’da Ayarlar, en üstte Apple Kimliğin ve Abonelikler menüsüne; Android’de Google Play Store, sağ üst profil simgesi, Ödemeler ve Abonelikler, ardından Abonelikler sekmesine gir. Aktif listedeki kullanmadığın her uygulamanın içine girip Aboneliği İptal Et butonuna bas ve bitiş tarihini gör. İkinci nokta, doğrudan web sitelerinden yapılan kart çekimlerini bankadan kesmek. Uygulama mağazası dışındaki spor, tasarım veya yapay zeka sitelerinin çekimlerini görmek için mobil bankacılığa gir. Kartlarım, Kart Ayarları ve Abonelik veya Tekrarlayan Ödeme Yönetimi bölümünden tanımadığın tüm işyerlerinin çekim iznini kapat. Dijital platform desteği sana deneme süresi bittiği için otomatik yenilendi, politikamız gereği iade yapmıyoruz derse vereceğin net cevap şu: Açık onayım olmadan yenilenen ve hiç kullanmadığım dönemin iadesini talep ediyorum, aksi halde bankamdan ters ibraz başlatacağım. Şimdi iade isteme adımına geçiyoruz. Üçüncü nokta, yeni yenilenen ödemeyi geri istemek. Haberin olmadan son 48 saat içinde para çekildiyse Apple için reportaproblem.apple.com adresine girip İade İste ve Aboneliği yenilemek istemedim seçeneğini işaretle. Google Play’de ise Ödemeler Geçmişi üzerinden Sorun Bildir ve İade Talep Et adımını tamamla. Senin kart ekstrende de unuttuğun bir uygulama veya dijital üyelik yüzünden aylarca gizlice para çekildiği oldu mu? Ne kadar fark ettin, aşağıya yaz. Dördüncü nokta, site iade etmezse banka itirazı. Yabancı bir web sitesi iptal ettiğin halde para çektiyse iptal ekran görüntünle bankanın Harcama İtirazı menüsünden ters ibraz başlat. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. Tüm iptal yollarını unutmamak için ekrandaki gizli abonelik temizleme kartının ekran görüntüsünü alabilirsin. Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol. Bir daha hiçbir deneme üyeliğinde sürpriz çekim yaşamamak için hangi kalıcı kalkanı kurmalısın? Son nokta, kalıcı sanal kart kalkanı. Bundan sonra hiçbir deneme üyeliğine ana kartını girme; limitini sadece kullanacağın an açtığın sanal kart kullanarak sürpriz çekimleri tamamen bitir. Süreç takvimi nettir: Uygulama mağazası iadeleri genellikle 3 ila 7 iş gününde kartına döner; banka harcama itirazları ise 30 ila 45 günde sonuçlanır. Unutulan dijital abonelikleri kapatıp son ödemeyi geri istedin; eğer kart ekstrende hiç üye olmadığın bir yerden izinsiz çekim fark edersen normal iptal yetmez, bankadan ters ibraz başlatman gerekir. Ekrandaki videoda izinsiz kart çekimini kuruşuna kadar nasıl geri alacağını anlattım, hemen kontrol et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Ücretsiz deneme diye başlatıp sildiğin uygulamalar, her ay kredi kartından habersizce yüzlerce lira çekmeye devam ediyor olabilir."
+    },
+    {
+      "i": "s2",
+      "t": "Çoğu kişi uygulamayı telefondan silince aboneliğin bittiğini sanıyor; oysa banka katmanını kapatmazsan o gizli çekimler kesilmez."
+    },
+    {
+      "i": "s3",
+      "t": "İlk nokta, telefon uygulama mağazasından abonelikleri kapatmak."
+    },
+    {
+      "i": "s4",
+      "t": "Sadece uygulamayı telefondan silmek aboneliği asla durdurmaz. iPhone’da Ayarlar, en üstte Apple Kimliğin ve Abonelikler menüsüne; Android’de Google Play Store, sağ üst profil simgesi, Ödemeler ve Abonelikler, ardından Abonelikler sekmesine gir."
+    },
+    {
+      "i": "s5",
+      "t": "Aktif listedeki kullanmadığın her uygulamanın içine girip Aboneliği İptal Et butonuna bas ve bitiş tarihini gör."
+    },
+    {
+      "i": "s6",
+      "t": "İkinci nokta, doğrudan web sitelerinden yapılan kart çekimlerini bankadan kesmek."
+    },
+    {
+      "i": "s7",
+      "t": "Uygulama mağazası dışındaki spor, tasarım veya yapay zeka sitelerinin çekimlerini görmek için mobil bankacılığa gir."
+    },
+    {
+      "i": "s8",
+      "t": "Kartlarım, Kart Ayarları ve Abonelik veya Tekrarlayan Ödeme Yönetimi bölümünden tanımadığın tüm işyerlerinin çekim iznini kapat."
+    },
+    {
+      "i": "s9",
+      "t": "Dijital platform desteği sana deneme süresi bittiği için otomatik yenilendi, politikamız gereği iade yapmıyoruz derse vereceğin net cevap şu: Açık onayım olmadan yenilenen ve hiç kullanmadığım dönemin iadesini talep ediyorum, aksi halde bankamdan ters ibraz başlatacağım."
+    },
+    {
+      "i": "s10",
+      "t": "Şimdi iade isteme adımına geçiyoruz."
+    },
+    {
+      "i": "s11",
+      "t": "Üçüncü nokta, yeni yenilenen ödemeyi geri istemek."
+    },
+    {
+      "i": "s12",
+      "t": "Haberin olmadan son 48 saat içinde para çekildiyse Apple için reportaproblem.apple.com adresine girip İade İste ve Aboneliği yenilemek istemedim seçeneğini işaretle."
+    },
+    {
+      "i": "s13",
+      "t": "Google Play’de ise Ödemeler Geçmişi üzerinden Sorun Bildir ve İade Talep Et adımını tamamla."
+    },
+    {
+      "i": "s14",
+      "t": "Senin kart ekstrende de unuttuğun bir uygulama veya dijital üyelik yüzünden aylarca gizlice para çekildiği oldu mu?"
+    },
+    {
+      "i": "s15",
+      "t": "Ne kadar fark ettin, aşağıya yaz."
+    },
+    {
+      "i": "s16",
+      "t": "Dördüncü nokta, site iade etmezse banka itirazı."
+    },
+    {
+      "i": "s17",
+      "t": "Yabancı bir web sitesi iptal ettiğin halde para çektiyse iptal ekran görüntünle bankanın Harcama İtirazı menüsünden ters ibraz başlat."
+    },
+    {
+      "i": "s18",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s19",
+      "t": "Tüm iptal yollarını unutmamak için ekrandaki gizli abonelik temizleme kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s20",
+      "t": "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol."
+    },
+    {
+      "i": "s21",
+      "t": "Bir daha hiçbir deneme üyeliğinde sürpriz çekim yaşamamak için hangi kalıcı kalkanı kurmalısın?"
+    },
+    {
+      "i": "s22",
+      "t": "Son nokta, kalıcı sanal kart kalkanı."
+    },
+    {
+      "i": "s23",
+      "t": "Bundan sonra hiçbir deneme üyeliğine ana kartını girme; limitini sadece kullanacağın an açtığın sanal kart kullanarak sürpriz çekimleri tamamen bitir."
+    },
+    {
+      "i": "s24",
+      "t": "Süreç takvimi nettir: Uygulama mağazası iadeleri genellikle 3 ila 7 iş gününde kartına döner; banka harcama itirazları ise 30 ila 45 günde sonuçlanır."
+    },
+    {
+      "i": "s25",
+      "t": "Unutulan dijital abonelikleri kapatıp son ödemeyi geri istedin; eğer kart ekstrende hiç üye olmadığın bir yerden izinsiz çekim fark edersen normal iptal yetmez, bankadan ters ibraz başlatman gerekir."
+    },
+    {
+      "i": "s26",
+      "t": "Ekrandaki videoda izinsiz kart çekimini kuruşuna kadar nasıl geri alacağını anlattım, hemen kontrol et."
+    }
+  ],
+  "hook": "Ücretsiz deneme diye başlatıp sildiğin uygulamalar, her ay kredi kartından habersizce yüzlerce lira çekmeye devam ediyor olabilir. Çoğu kişi uygulamayı telefondan silince aboneliğin bittiğini sanıyor; oysa banka katmanını kapatmazsan o gizli çekimler kesilmez.",
+  "titleShort": "Ücretsiz deneme diye başlatıp sildiğin uygulamalar, her"
+}

@@ -1,0 +1,105 @@
+{
+  "id": "VID_093",
+  "endScreenId": "VID_047",
+  "text": "Ailende bakıma muhtaç ağır engelli bir yakının varsa Aile Bakanlığı’nın her ay düzenli ödediği Evde Bakım Yardımı’nı alabilirsin. Fakat başvuruların büyük kısmı rapordaki tek bir ibare eksik olduğu ya da hane gelir hesabı yanlış yapıldığı için baştan reddediliyor. Başlangıçta, sağlık kurulu raporundaki zorunlu ibareyi kontrol et. Yetkili devlet veya üniversite hastanesinden alınmış Engelli Sağlık Kurulu Raporu’nda 18 yaş üstü bireyler için mutlaka Tam Bağımlı, eski raporlarda ise Ağır Engelli Evet ibaresi bulunmalıdır. 18 yaş altı çocuklarda ise ÇÖZGER raporunda Özel Koşul Gereksinimi Vardır yani ÖKGV veya üst düzey bağımlılık ibaresi şarttır. Devamında, hane içi kişi başı gelir sınırını hesapla. Aynı adreste ikamet eden tüm bireylerin toplam aylık net gelirini hane nüfusuna böl; çıkan kişi başı tutar, o yılki net asgari ücretin üçte ikisinden az olmalıdır. Birçok aile evde çalışan biri var diye gelir hesabını yapmadan başvurudan vazgeçiyor; oysa toplam gelir evdeki kişi sayısına bölündüğünde sınırın altında kalıyorsa her ay düzenli nakit destek bağlanır. Şimdi gerekli evrakları tek dosyada hazırlama adımına geçiyoruz. Bundan sonra, gerekli evrakları tek dosyada hazırla. Bakıma muhtaç kişinin ve bakım verecek akrabanın kimlik fotokopileri, engelli sağlık kurulu raporu, hanede çalışanların maaş veya gelir belgeleri ve varsa mahkeme vasi kararını dosya haline getir. Senin çevrende Evde Bakım Yardımı’na başvuran veya alan var mı? Heyet ziyareti ve onay süreci kaç gün sürdü, aşağıya yaz. Unutmaman gereken nokta, Sosyal Hizmet Merkezi veya e-Devlet’ten başvurunu yap. Ön kaydı e-Devlet’te Sosyal Yardım Başvuru Hizmeti ekranından başlatabilir, evrak teslimini ise ikametgahının bağlı olduğu ilçe Sosyal Hizmet Merkezi Müdürlüğü’ne bizzat yapabilirsin. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. Tam Bağımlı / ÖKGV şartını ve gelir sınırını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin. Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol. Başvurun onaylandığında her ay yatan tutarı e-Devlet’te hangi ekrandan anlık takip edeceksin? Kapanışta, heyet ziyareti ve ödeme takibi. Bakanlık bakım heyeti evinizi ziyaret edip bakım şartlarını onayladıktan sonra aylık ödemen başlar; her ayın ödeme durumunu e-Devlet’te Engelli Evde Bakım Ödeme Bilgileri Sorgulama ekranından anlık takip edebilirsin. Süreç takvimi düzenlidir: Başvuru sonrası sosyal inceleme heyeti genellikle 1 ila 2 ay içinde eve gelir ve onaylandığında Evde Bakım Yardımı her ayın 15’i ile 31’i arasında düzenli olarak hesaba yatar. Evde Bakım Yardımı şartlarını, kişi başı gelir hesabını ve başvuru sürecini eksiksiz öğrendin; ailede çalışmayan ve sigortası bulunmayan bireylerin ücretsiz sağlık hakkı için GSS gelir testi yaptırması da çok önemlidir. Ekrandaki videoda GSS borç silme ve ücretsiz sağlık adımını anlattım, hemen bak.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Ailende bakıma muhtaç ağır engelli bir yakının varsa Aile Bakanlığı’nın her ay düzenli ödediği Evde Bakım Yardımı’nı alabilirsin."
+    },
+    {
+      "i": "s2",
+      "t": "Fakat başvuruların büyük kısmı rapordaki tek bir ibare eksik olduğu ya da hane gelir hesabı yanlış yapıldığı için baştan reddediliyor."
+    },
+    {
+      "i": "s3",
+      "t": "Başlangıçta, sağlık kurulu raporundaki zorunlu ibareyi kontrol et."
+    },
+    {
+      "i": "s4",
+      "t": "Yetkili devlet veya üniversite hastanesinden alınmış Engelli Sağlık Kurulu Raporu’nda 18 yaş üstü bireyler için mutlaka Tam Bağımlı, eski raporlarda ise Ağır Engelli Evet ibaresi bulunmalıdır."
+    },
+    {
+      "i": "s5",
+      "t": "18 yaş altı çocuklarda ise ÇÖZGER raporunda Özel Koşul Gereksinimi Vardır yani ÖKGV veya üst düzey bağımlılık ibaresi şarttır."
+    },
+    {
+      "i": "s6",
+      "t": "Devamında, hane içi kişi başı gelir sınırını hesapla."
+    },
+    {
+      "i": "s7",
+      "t": "Aynı adreste ikamet eden tüm bireylerin toplam aylık net gelirini hane nüfusuna böl; çıkan kişi başı tutar, o yılki net asgari ücretin üçte ikisinden az olmalıdır."
+    },
+    {
+      "i": "s8",
+      "t": "Birçok aile evde çalışan biri var diye gelir hesabını yapmadan başvurudan vazgeçiyor; oysa toplam gelir evdeki kişi sayısına bölündüğünde sınırın altında kalıyorsa her ay düzenli nakit destek bağlanır."
+    },
+    {
+      "i": "s9",
+      "t": "Şimdi gerekli evrakları tek dosyada hazırlama adımına geçiyoruz."
+    },
+    {
+      "i": "s10",
+      "t": "Bundan sonra, gerekli evrakları tek dosyada hazırla."
+    },
+    {
+      "i": "s11",
+      "t": "Bakıma muhtaç kişinin ve bakım verecek akrabanın kimlik fotokopileri, engelli sağlık kurulu raporu, hanede çalışanların maaş veya gelir belgeleri ve varsa mahkeme vasi kararını dosya haline getir."
+    },
+    {
+      "i": "s12",
+      "t": "Senin çevrende Evde Bakım Yardımı’na başvuran veya alan var mı?"
+    },
+    {
+      "i": "s13",
+      "t": "Heyet ziyareti ve onay süreci kaç gün sürdü, aşağıya yaz."
+    },
+    {
+      "i": "s14",
+      "t": "Unutmaman gereken nokta, Sosyal Hizmet Merkezi veya e-Devlet’ten başvurunu yap."
+    },
+    {
+      "i": "s15",
+      "t": "Ön kaydı e-Devlet’te Sosyal Yardım Başvuru Hizmeti ekranından başlatabilir, evrak teslimini ise ikametgahının bağlı olduğu ilçe Sosyal Hizmet Merkezi Müdürlüğü’ne bizzat yapabilirsin."
+    },
+    {
+      "i": "s16",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s17",
+      "t": "Tam Bağımlı / ÖKGV şartını ve gelir sınırını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s18",
+      "t": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol."
+    },
+    {
+      "i": "s19",
+      "t": "Başvurun onaylandığında her ay yatan tutarı e-Devlet’te hangi ekrandan anlık takip edeceksin?"
+    },
+    {
+      "i": "s20",
+      "t": "Kapanışta, heyet ziyareti ve ödeme takibi."
+    },
+    {
+      "i": "s21",
+      "t": "Bakanlık bakım heyeti evinizi ziyaret edip bakım şartlarını onayladıktan sonra aylık ödemen başlar; her ayın ödeme durumunu e-Devlet’te Engelli Evde Bakım Ödeme Bilgileri Sorgulama ekranından anlık takip edebilirsin."
+    },
+    {
+      "i": "s22",
+      "t": "Süreç takvimi düzenlidir: Başvuru sonrası sosyal inceleme heyeti genellikle 1 ila 2 ay içinde eve gelir ve onaylandığında Evde Bakım Yardımı her ayın 15’i ile 31’i arasında düzenli olarak hesaba yatar."
+    },
+    {
+      "i": "s23",
+      "t": "Evde Bakım Yardımı şartlarını, kişi başı gelir hesabını ve başvuru sürecini eksiksiz öğrendin; ailede çalışmayan ve sigortası bulunmayan bireylerin ücretsiz sağlık hakkı için GSS gelir testi yaptırması da çok önemlidir."
+    },
+    {
+      "i": "s24",
+      "t": "Ekrandaki videoda GSS borç silme ve ücretsiz sağlık adımını anlattım, hemen bak."
+    }
+  ],
+  "hook": "Ailende bakıma muhtaç ağır engelli bir yakının varsa Aile Bakanlığı’nın her ay düzenli ödediği Evde Bakım Yardımı’nı alabilirsin. Fakat başvuruların büyük kısmı rapordaki tek bir ibare eksik olduğu ya da hane gelir hesabı yanlış yapıldığı için baştan reddediliyor.",
+  "titleShort": "Ailende bakıma muhtaç ağır engelli bir yakının"
+}

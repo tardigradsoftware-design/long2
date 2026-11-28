@@ -1,0 +1,101 @@
+{
+  "id": "VID_190",
+  "endScreenId": "VID_044",
+  "text": "Özel hastaneler ameliyat veya doğum sonrası tek satırlık 'Ameliyat Paketi' faturası keserek SGK’nın zaten ödediği sarf malzemeleri için hastadan ikinci kez yüksek ücret alabiliyor. Kalem kalem barkodlu fatura isteme ve fazla tutarı geri alma yoluna geçelim. İlk kural, SUT kapsamındaki temel sarf malzemeleri ücretsizdir. Sağlık Uygulama Tebliği’ne göre SGK’nın paket işlem bedeli içinde zaten ödediği serum, enjektör, eldiven, dikiş ipi, standart laboratuvar tahlili ve temel ameliyat malzemeleri için özel hastane hastadan tek kuruş ek ücret isteyemez. İkinci kritik nokta, işlem öncesi yazılı 'İlave Ücret Kabul Belgesi' şartı. Özel hastane senden herhangi bir özel ithal malzeme veya ek ücret alacaksa, bunu işlem başlamadan önce tutarını net yazarak sana imzalatmak zorundadır; ameliyat sonrası sürpriz çıkarılan malzeme faturaları hukuken geçersizdir. Özel hastane mali işleri sana bu ameliyat paket fiyattır, tek satır fatura kesiyoruz, malzeme dökümü veremeyiz derse vereceğin net cevap şu: Sağlık Uygulama Tebliği gereği kalem kalem SUT kodlu ve barkodlu malzeme faturamı vermek zorundasınız, SGK’nın ödediği malzemeye ikinci kez ödeme yapmıyorum. Şimdi kan ürünleri yasağına geçiyoruz. Üçüncü hamle, kan ve kan ürünleri için ücret alınamaz. Kızılay’dan temin edilen kan ve kan ürünleri ile bunların çapraz eşleştirme testleri için özel hastaneler ekstra ticari kar ekleyip fatura kesemez. Senden de özel hastanede ameliyat veya doğum sonrası paket fiyat adı altında ne olduğu belirsiz tek satırlık yüksek malzeme faturası istendi mi? Aşağıya yaz. Dördüncü detay, kalem kalem barkodlu malzeme faturası iste. Çıkışta toplu 'Ameliyat Paketi' yazan tek satırlık faturayı kabul etme; kullanılan her malzemenin SUT kodu ve UBB barkod numarasının yazılı olduğu detaylı fatura ile e-Nabız Ziyaretlerim çıktısını karşılaştır. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. İlave Ücret Kabul Belgesi ve SUT kodlu fatura kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin. Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol. SGK’nın ödediği malzemeyi senden de tahsil eden hastaneyi hangi iki resmi kanala aynı anda şikayet edeceksin? Son hamle, haksız malzeme farkını SGK ve TÜBİS’ten geri al. SGK’nın zaten ödediği malzemeyi senden de tahsil eden hastaneyi detaylı faturanla e-Devlet CİMER’den Sosyal Güvenlik Kurumu’na ve Tüketici Hakem Heyeti’ne şikayet ederek paranı kuruşuna kadar geri al. Süreç takvimi nettir: Barkodlu faturan ve e-Nabız kaydınla SGK ve e-Devlet TÜBİS başvurusu açıldığında mükerrer tahsil edilen tüm malzeme paraları ortalama 2 ila 4 ayda hesabına iade edilir. Özel hastanede ameliyat ve doğum sırasında SGK’nın zaten ödediği sarf malzemeler için ikinci kez para ödememeyi öğrendin; malzeme dışında muayene ve ameliyatın kendisinde de hastanelerin yasal yüzde 200 fark tavanı vardır. Ekrandaki videoda e-Nabız’dan fazla hastane farkını yakalayıp geri almayı gösteriyorum, oradan devam et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Özel hastaneler ameliyat veya doğum sonrası tek satırlık 'Ameliyat Paketi' faturası keserek SGK’nın zaten ödediği sarf malzemeleri için hastadan ikinci kez yüksek ücret alabiliyor."
+    },
+    {
+      "i": "s2",
+      "t": "Kalem kalem barkodlu fatura isteme ve fazla tutarı geri alma yoluna geçelim."
+    },
+    {
+      "i": "s3",
+      "t": "İlk kural, SUT kapsamındaki temel sarf malzemeleri ücretsizdir."
+    },
+    {
+      "i": "s4",
+      "t": "Sağlık Uygulama Tebliği’ne göre SGK’nın paket işlem bedeli içinde zaten ödediği serum, enjektör, eldiven, dikiş ipi, standart laboratuvar tahlili ve temel ameliyat malzemeleri için özel hastane hastadan tek kuruş ek ücret isteyemez."
+    },
+    {
+      "i": "s5",
+      "t": "İkinci kritik nokta, işlem öncesi yazılı 'İlave Ücret Kabul Belgesi' şartı."
+    },
+    {
+      "i": "s6",
+      "t": "Özel hastane senden herhangi bir özel ithal malzeme veya ek ücret alacaksa, bunu işlem başlamadan önce tutarını net yazarak sana imzalatmak zorundadır; ameliyat sonrası sürpriz çıkarılan malzeme faturaları hukuken geçersizdir."
+    },
+    {
+      "i": "s7",
+      "t": "Özel hastane mali işleri sana bu ameliyat paket fiyattır, tek satır fatura kesiyoruz, malzeme dökümü veremeyiz derse vereceğin net cevap şu: Sağlık Uygulama Tebliği gereği kalem kalem SUT kodlu ve barkodlu malzeme faturamı vermek zorundasınız, SGK’nın ödediği malzemeye ikinci kez ödeme yapmıyorum."
+    },
+    {
+      "i": "s8",
+      "t": "Şimdi kan ürünleri yasağına geçiyoruz."
+    },
+    {
+      "i": "s9",
+      "t": "Üçüncü hamle, kan ve kan ürünleri için ücret alınamaz."
+    },
+    {
+      "i": "s10",
+      "t": "Kızılay’dan temin edilen kan ve kan ürünleri ile bunların çapraz eşleştirme testleri için özel hastaneler ekstra ticari kar ekleyip fatura kesemez."
+    },
+    {
+      "i": "s11",
+      "t": "Senden de özel hastanede ameliyat veya doğum sonrası paket fiyat adı altında ne olduğu belirsiz tek satırlık yüksek malzeme faturası istendi mi?"
+    },
+    {
+      "i": "s12",
+      "t": "Aşağıya yaz."
+    },
+    {
+      "i": "s13",
+      "t": "Dördüncü detay, kalem kalem barkodlu malzeme faturası iste."
+    },
+    {
+      "i": "s14",
+      "t": "Çıkışta toplu 'Ameliyat Paketi' yazan tek satırlık faturayı kabul etme; kullanılan her malzemenin SUT kodu ve UBB barkod numarasının yazılı olduğu detaylı fatura ile e-Nabız Ziyaretlerim çıktısını karşılaştır."
+    },
+    {
+      "i": "s15",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s16",
+      "t": "İlave Ücret Kabul Belgesi ve SUT kodlu fatura kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s17",
+      "t": "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol."
+    },
+    {
+      "i": "s18",
+      "t": "SGK’nın ödediği malzemeyi senden de tahsil eden hastaneyi hangi iki resmi kanala aynı anda şikayet edeceksin?"
+    },
+    {
+      "i": "s19",
+      "t": "Son hamle, haksız malzeme farkını SGK ve TÜBİS’ten geri al."
+    },
+    {
+      "i": "s20",
+      "t": "SGK’nın zaten ödediği malzemeyi senden de tahsil eden hastaneyi detaylı faturanla e-Devlet CİMER’den Sosyal Güvenlik Kurumu’na ve Tüketici Hakem Heyeti’ne şikayet ederek paranı kuruşuna kadar geri al."
+    },
+    {
+      "i": "s21",
+      "t": "Süreç takvimi nettir: Barkodlu faturan ve e-Nabız kaydınla SGK ve e-Devlet TÜBİS başvurusu açıldığında mükerrer tahsil edilen tüm malzeme paraları ortalama 2 ila 4 ayda hesabına iade edilir."
+    },
+    {
+      "i": "s22",
+      "t": "Özel hastanede ameliyat ve doğum sırasında SGK’nın zaten ödediği sarf malzemeler için ikinci kez para ödememeyi öğrendin; malzeme dışında muayene ve ameliyatın kendisinde de hastanelerin yasal yüzde 200 fark tavanı vardır."
+    },
+    {
+      "i": "s23",
+      "t": "Ekrandaki videoda e-Nabız’dan fazla hastane farkını yakalayıp geri almayı gösteriyorum, oradan devam et."
+    }
+  ],
+  "hook": "Özel hastaneler ameliyat veya doğum sonrası tek satırlık 'Ameliyat Paketi' faturası keserek SGK’nın zaten ödediği sarf malzemeleri için hastadan ikinci kez yüksek ücret alabiliyor. Kalem kalem barkodlu fatura isteme ve fazla tutarı geri alma yoluna geçelim.",
+  "titleShort": "Özel hastaneler ameliyat veya doğum sonrası tek"
+}

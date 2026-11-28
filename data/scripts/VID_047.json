@@ -1,0 +1,101 @@
+{
+  "id": "VID_047",
+  "endScreenId": "VID_001",
+  "text": "İşten ayrıldığın veya okuldan mezun olduğun için sigortan durduğunda, hastaneye hiç gitmesen bile e-Devlet’te her ay adına GSS prim borcu ve faiz birikiyor olabilir. Özellikle yeni mezunlar 2 yıllık muafiyet hakkını bilmediği için aslında borçsuz oldukları dönemlere faiz ödüyor. İlk nokta, e-Devlet’ten GSS borcunu saniyeler içinde sorgulamak. e-Devlet’e giriş yap, arama çubuğuna Genel Sağlık Sigortası Tescil ve Prim Borcu Sorgulama yaz ve Sosyal Güvenlik Kurumu hizmetine tıkla. Adına işleyen aylık GSS borçları, başlangıç tarihi ve gecikme zammı ekranda kuruşu kuruşuna listelenir. İkinci nokta, lise ve üniversite mezunu 2 yıl muafiyetini kontrol etmek. Liseden mezun olduysan 20 yaşını, üniversiteden mezun olduysan 25 yaşını geçmemek şartıyla mezuniyet tarihinden itibaren tam 2 yıl boyunca GSS primi ödemezsin. Sistem bu dönem için hatalı borç çıkardıysa e-Devlet’ten aldığın barkodlu mezuniyet belgesiyle SGK ilçe müdürlüğüne başvurup o dönemin borcunu anında sildirebilirsin. Çoğu yeni mezun veya çalışmayan kişi hiç hastaneye gitmedim, bana sağlık borcu çıkmaz diye düşünüyor; oysa GSS primi hastaneye hiç gitmesen bile her ay otomatik işleyip faiz biriktirir. Şimdi öğrencilik veya aile üstünden sigorta ile borç silme adımına geçiyoruz. Üçüncü nokta, öğrencilik veya eş/anne-baba üstünden bakılma kontrolü. Aktif öğrenciysen veya sigortalı eşinin, anne-babanın sağlık güvencesinden yararlanma şartın varsa öğrenci belgenle SGK’dan aktivasyon yaptırıp borcu durdur. Sen de e-Devlet’e girip baktığında haberin olmadan binlerce liralık GSS prim borcu biriktiğini gördün mü? Gelir testiyle sildirebildin mi, aşağıya yaz. Dördüncü nokta, ücretsiz sağlık için Gelir Testi başvurusu yapmak. Hiçbir gelirin yoksa nüfus cüzdanınla ikametgahındaki kaymakamlık binasında bulunan Sosyal Yardımlaşma ve Dayanışma Vakfı’na gidip Gelir Testi yaptırmak istediğini söyle. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. 2 yıl mezun muafiyetini ve gelir testi şartını unutmamak için ekrandaki GSS özet kartının ekran görüntüsünü alabilirsin. Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol. Gelir testinde hanedeki kişi başı gelir hangi sınırın altında çıkarsa tüm borcun silinir? Son nokta, kişi başı gelir sınırı ve borcun silinmesi. Hanedeki kişi başı aylık gelir brüt asgari ücretin üçte birinin altında çıkarsa GSS primini devlet öder, hastane hizmetlerinden tamamen ücretsiz faydalanırsın ve geriye dönük borcun silinir. Süreç takvimi hızlıdır: Kaymakamlık gelir testi başvurusu genellikle 15 ila 30 gün içinde sonuçlanır ve gelir sınırının altında çıkarsan geçmiş GSS borçlarının tamamı silinir. e-Devlet’te gizlice biriken GSS prim borcunu nasıl sorgulayıp sildireceğini öğrendin; aynı SGK ekranındayken adına unutulmuş şahıs ödemesi, rapor parası veya eski BES birikimi kalıp kalmadığını da kontrol etmen şart. Ekrandaki videoda unutulan paralarını hesabına nasıl çekeceğini gösteriyorum, oradan devam et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "İşten ayrıldığın veya okuldan mezun olduğun için sigortan durduğunda, hastaneye hiç gitmesen bile e-Devlet’te her ay adına GSS prim borcu ve faiz birikiyor olabilir."
+    },
+    {
+      "i": "s2",
+      "t": "Özellikle yeni mezunlar 2 yıllık muafiyet hakkını bilmediği için aslında borçsuz oldukları dönemlere faiz ödüyor."
+    },
+    {
+      "i": "s3",
+      "t": "İlk nokta, e-Devlet’ten GSS borcunu saniyeler içinde sorgulamak. e-Devlet’e giriş yap, arama çubuğuna Genel Sağlık Sigortası Tescil ve Prim Borcu Sorgulama yaz ve Sosyal Güvenlik Kurumu hizmetine tıkla."
+    },
+    {
+      "i": "s4",
+      "t": "Adına işleyen aylık GSS borçları, başlangıç tarihi ve gecikme zammı ekranda kuruşu kuruşuna listelenir."
+    },
+    {
+      "i": "s5",
+      "t": "İkinci nokta, lise ve üniversite mezunu 2 yıl muafiyetini kontrol etmek."
+    },
+    {
+      "i": "s6",
+      "t": "Liseden mezun olduysan 20 yaşını, üniversiteden mezun olduysan 25 yaşını geçmemek şartıyla mezuniyet tarihinden itibaren tam 2 yıl boyunca GSS primi ödemezsin."
+    },
+    {
+      "i": "s7",
+      "t": "Sistem bu dönem için hatalı borç çıkardıysa e-Devlet’ten aldığın barkodlu mezuniyet belgesiyle SGK ilçe müdürlüğüne başvurup o dönemin borcunu anında sildirebilirsin."
+    },
+    {
+      "i": "s8",
+      "t": "Çoğu yeni mezun veya çalışmayan kişi hiç hastaneye gitmedim, bana sağlık borcu çıkmaz diye düşünüyor; oysa GSS primi hastaneye hiç gitmesen bile her ay otomatik işleyip faiz biriktirir."
+    },
+    {
+      "i": "s9",
+      "t": "Şimdi öğrencilik veya aile üstünden sigorta ile borç silme adımına geçiyoruz."
+    },
+    {
+      "i": "s10",
+      "t": "Üçüncü nokta, öğrencilik veya eş/anne-baba üstünden bakılma kontrolü."
+    },
+    {
+      "i": "s11",
+      "t": "Aktif öğrenciysen veya sigortalı eşinin, anne-babanın sağlık güvencesinden yararlanma şartın varsa öğrenci belgenle SGK’dan aktivasyon yaptırıp borcu durdur."
+    },
+    {
+      "i": "s12",
+      "t": "Sen de e-Devlet’e girip baktığında haberin olmadan binlerce liralık GSS prim borcu biriktiğini gördün mü?"
+    },
+    {
+      "i": "s13",
+      "t": "Gelir testiyle sildirebildin mi, aşağıya yaz."
+    },
+    {
+      "i": "s14",
+      "t": "Dördüncü nokta, ücretsiz sağlık için Gelir Testi başvurusu yapmak."
+    },
+    {
+      "i": "s15",
+      "t": "Hiçbir gelirin yoksa nüfus cüzdanınla ikametgahındaki kaymakamlık binasında bulunan Sosyal Yardımlaşma ve Dayanışma Vakfı’na gidip Gelir Testi yaptırmak istediğini söyle."
+    },
+    {
+      "i": "s16",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s17",
+      "t": "2 yıl mezun muafiyetini ve gelir testi şartını unutmamak için ekrandaki GSS özet kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s18",
+      "t": "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol."
+    },
+    {
+      "i": "s19",
+      "t": "Gelir testinde hanedeki kişi başı gelir hangi sınırın altında çıkarsa tüm borcun silinir?"
+    },
+    {
+      "i": "s20",
+      "t": "Son nokta, kişi başı gelir sınırı ve borcun silinmesi."
+    },
+    {
+      "i": "s21",
+      "t": "Hanedeki kişi başı aylık gelir brüt asgari ücretin üçte birinin altında çıkarsa GSS primini devlet öder, hastane hizmetlerinden tamamen ücretsiz faydalanırsın ve geriye dönük borcun silinir."
+    },
+    {
+      "i": "s22",
+      "t": "Süreç takvimi hızlıdır: Kaymakamlık gelir testi başvurusu genellikle 15 ila 30 gün içinde sonuçlanır ve gelir sınırının altında çıkarsan geçmiş GSS borçlarının tamamı silinir. e-Devlet’te gizlice biriken GSS prim borcunu nasıl sorgulayıp sildireceğini öğrendin; aynı SGK ekranındayken adına unutulmuş şahıs ödemesi, rapor parası veya eski BES birikimi kalıp kalmadığını da kontrol etmen şart."
+    },
+    {
+      "i": "s23",
+      "t": "Ekrandaki videoda unutulan paralarını hesabına nasıl çekeceğini gösteriyorum, oradan devam et."
+    }
+  ],
+  "hook": "İşten ayrıldığın veya okuldan mezun olduğun için sigortan durduğunda, hastaneye hiç gitmesen bile e-Devlet’te her ay adına GSS prim borcu ve faiz birikiyor olabilir. Özellikle yeni mezunlar 2 yıllık muafiyet hakkını bilmediği için aslında borçsuz oldukları dönemlere faiz ödüyor.",
+  "titleShort": "İşten ayrıldığın veya okuldan mezun olduğun için"
+}

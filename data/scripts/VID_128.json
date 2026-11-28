@@ -1,0 +1,101 @@
+{
+  "id": "VID_128",
+  "endScreenId": "VID_102",
+  "text": "İşveren haklı bir sebep olmadan seni önceden haber vermeden aynı gün işten çıkardıysa, kıdem tazminatına ek olarak peşin İhbar Tazminatı ödemek zorundadır. Üstelik kıdemdeki 1 yıl şartı ihbarda yoktur ve giydirilmiş brüt ücretle rakam ciddi biçimde yükselir. Öncelikle, kıdemine göre yasal ihbar haftanı bilmek. İşyerinde 6 aydan az çalıştıysan 2 hafta yani 14 gün, 6 aydan 1 buçuk yıla kadar 4 hafta yani 28 gün, 1 buçuk yıldan 3 yıla kadar 6 hafta yani 42 gün, 3 yıldan fazla çalıştıysan tam 8 hafta yani 56 günlük ücretin kadar ihbar süren vardır. Bunun yanında, ihbar tazminatında 1 yıl kıdem şartı aranmaz. Kıdem tazminatı için en az 1 yıl çalışmak gerekir ama ihbar tazminatı için deneme süresi geçtikten sonra 2 ay çalışmış olsan bile habersiz çıkarıldığında 2 haftalık brüt ücretini alırsın. İşverenin sana henüz 1 yılın dolmadığı için sana ne kıdem ne ihbar tazminatı çıkmaz, bugün itibarıyla çıkabilirsin derse vereceğin net cevap şu: Kıdem tazminatında 1 yıl şartı vardır ama ihbar tazminatında 1 yıl şartı yoktur, peşin ihbar tazminatımı ödemek zorundasınız. Şimdi ihbarın giydirilmiş brüt hesaptan nasıl yükseldiğine geçiyoruz. Gelelim asıl kısma, hesaplama giydirilmiş brüt ücret üzerinden yapılır. İhbar tazminatı sadece çıplak maaşından değil; düzenli aldığın yemek, yol, ikramiye ve primlerin eklendiği giydirilmiş brüt ücretinden hesaplanır, sadece gelir ve damga vergisi kesilir. İhbar tazminatı almak için 1 yıl çalışmış olma şartı aranmadığını ve yol-yemek yan haklarının da hesaba katıldığını daha önce biliyor muydun? Aşağıya yaz. Bir diğer önemli nokta, aynı kural istifa ederken senin için de geçerlidir. Haklı bir fesih sebebin yoksa ve kendi isteğinle istifa ediyorsan işverene kıdemine göre bu haftalar kadar önceden yazılı haber vermen gerekir; yoksa işveren senden ihbar tazminatı isteyebilir. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. 2, 4, 6 ve 8 haftalık ihbar tablosunu unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin. Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol. İşveren habersiz çıkış sonrası ihbar tazminatını yatırmazsa kaç yıl içinde nasıl tahsil edeceksin? Son olarak, işveren ihbarını ödemezse arabuluculuk. İşten çıkış bildirgeni ve son bordrolarını alıp adliyedeki Arabuluculuk Bürosu’na ücretsiz başvur; geriye dönük 5 yıl içinde ihbar tazminatını yasal faiziyle tahsil edersin. Süreç takvimi nettir: Habersiz fesih anında peşin ödenmesi gereken 2 ila 8 haftalık ihbar tazminatı yatırılmazsa 5 yıl içinde ücretsiz arabuluculukla ortalama 3 ila 4 haftada tahsil edilir. Habersiz işten çıkarıldığında 2 ila 8 haftalık peşin ihbar tazminatını nasıl hesaplayacağını öğrendin; eğer işyerinde en az 30 çalışan ve 6 ay kıdemin varsa kıdem ve ihbar dışında 1 ay içinde işe iade ve 8 maaşa kadar ek tazminat hakkın da doğar. Ekrandaki videoda işe iade şartlarını anlattım, hemen kontrol et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "İşveren haklı bir sebep olmadan seni önceden haber vermeden aynı gün işten çıkardıysa, kıdem tazminatına ek olarak peşin İhbar Tazminatı ödemek zorundadır."
+    },
+    {
+      "i": "s2",
+      "t": "Üstelik kıdemdeki 1 yıl şartı ihbarda yoktur ve giydirilmiş brüt ücretle rakam ciddi biçimde yükselir."
+    },
+    {
+      "i": "s3",
+      "t": "Öncelikle, kıdemine göre yasal ihbar haftanı bilmek."
+    },
+    {
+      "i": "s4",
+      "t": "İşyerinde 6 aydan az çalıştıysan 2 hafta yani 14 gün, 6 aydan 1 buçuk yıla kadar 4 hafta yani 28 gün, 1 buçuk yıldan 3 yıla kadar 6 hafta yani 42 gün, 3 yıldan fazla çalıştıysan tam 8 hafta yani 56 günlük ücretin kadar ihbar süren vardır."
+    },
+    {
+      "i": "s5",
+      "t": "Bunun yanında, ihbar tazminatında 1 yıl kıdem şartı aranmaz."
+    },
+    {
+      "i": "s6",
+      "t": "Kıdem tazminatı için en az 1 yıl çalışmak gerekir ama ihbar tazminatı için deneme süresi geçtikten sonra 2 ay çalışmış olsan bile habersiz çıkarıldığında 2 haftalık brüt ücretini alırsın."
+    },
+    {
+      "i": "s7",
+      "t": "İşverenin sana henüz 1 yılın dolmadığı için sana ne kıdem ne ihbar tazminatı çıkmaz, bugün itibarıyla çıkabilirsin derse vereceğin net cevap şu: Kıdem tazminatında 1 yıl şartı vardır ama ihbar tazminatında 1 yıl şartı yoktur, peşin ihbar tazminatımı ödemek zorundasınız."
+    },
+    {
+      "i": "s8",
+      "t": "Şimdi ihbarın giydirilmiş brüt hesaptan nasıl yükseldiğine geçiyoruz."
+    },
+    {
+      "i": "s9",
+      "t": "Gelelim asıl kısma, hesaplama giydirilmiş brüt ücret üzerinden yapılır."
+    },
+    {
+      "i": "s10",
+      "t": "İhbar tazminatı sadece çıplak maaşından değil; düzenli aldığın yemek, yol, ikramiye ve primlerin eklendiği giydirilmiş brüt ücretinden hesaplanır, sadece gelir ve damga vergisi kesilir."
+    },
+    {
+      "i": "s11",
+      "t": "İhbar tazminatı almak için 1 yıl çalışmış olma şartı aranmadığını ve yol-yemek yan haklarının da hesaba katıldığını daha önce biliyor muydun?"
+    },
+    {
+      "i": "s12",
+      "t": "Aşağıya yaz."
+    },
+    {
+      "i": "s13",
+      "t": "Bir diğer önemli nokta, aynı kural istifa ederken senin için de geçerlidir."
+    },
+    {
+      "i": "s14",
+      "t": "Haklı bir fesih sebebin yoksa ve kendi isteğinle istifa ediyorsan işverene kıdemine göre bu haftalar kadar önceden yazılı haber vermen gerekir; yoksa işveren senden ihbar tazminatı isteyebilir."
+    },
+    {
+      "i": "s15",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s16",
+      "t": "2, 4, 6 ve 8 haftalık ihbar tablosunu unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s17",
+      "t": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol."
+    },
+    {
+      "i": "s18",
+      "t": "İşveren habersiz çıkış sonrası ihbar tazminatını yatırmazsa kaç yıl içinde nasıl tahsil edeceksin?"
+    },
+    {
+      "i": "s19",
+      "t": "Son olarak, işveren ihbarını ödemezse arabuluculuk."
+    },
+    {
+      "i": "s20",
+      "t": "İşten çıkış bildirgeni ve son bordrolarını alıp adliyedeki Arabuluculuk Bürosu’na ücretsiz başvur; geriye dönük 5 yıl içinde ihbar tazminatını yasal faiziyle tahsil edersin."
+    },
+    {
+      "i": "s21",
+      "t": "Süreç takvimi nettir: Habersiz fesih anında peşin ödenmesi gereken 2 ila 8 haftalık ihbar tazminatı yatırılmazsa 5 yıl içinde ücretsiz arabuluculukla ortalama 3 ila 4 haftada tahsil edilir."
+    },
+    {
+      "i": "s22",
+      "t": "Habersiz işten çıkarıldığında 2 ila 8 haftalık peşin ihbar tazminatını nasıl hesaplayacağını öğrendin; eğer işyerinde en az 30 çalışan ve 6 ay kıdemin varsa kıdem ve ihbar dışında 1 ay içinde işe iade ve 8 maaşa kadar ek tazminat hakkın da doğar."
+    },
+    {
+      "i": "s23",
+      "t": "Ekrandaki videoda işe iade şartlarını anlattım, hemen kontrol et."
+    }
+  ],
+  "hook": "İşveren haklı bir sebep olmadan seni önceden haber vermeden aynı gün işten çıkardıysa, kıdem tazminatına ek olarak peşin İhbar Tazminatı ödemek zorundadır. Üstelik kıdemdeki 1 yıl şartı ihbarda yoktur ve giydirilmiş brüt ücretle rakam ciddi biçimde yükselir.",
+  "titleShort": "İşveren haklı bir sebep olmadan seni önceden"
+}

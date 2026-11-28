@@ -1,0 +1,109 @@
+{
+  "id": "VID_090",
+  "endScreenId": "VID_020",
+  "text": "Otobüs biletini iptal etmek istediğinde yazıhane 'promosyon bilet iptal olmaz, paran yandı' diyorsa Karayolu Taşıma Yönetmeliği’ni açıkça çiğniyor demektir. 24 saat ve 12 saat kurallarını kullanarak firmayı tam iadeye mecbur bırakmanın yoluna geçelim. İlk aşamada, 24 saat tam iade ve 12 saat açık bilet kuralını bilmek. Otobüsün hareket saatine en az 24 saat kala iptal talep edersen firma hiçbir komisyon kesmeden bilet bedelinin yüzde yüzünü iade etmek zorundadır. Hareket saatine 12 saat kalana kadar başvurursan firma biletini 6 ay boyunca geçerli açık bilete çevirmek zorundadır. Ardından, 30 kilo ücretsiz bagaj ve kayıp bagaj tazminatı hakkın. Her yolcunun 30 kilograma kadar ücretsiz bagaj taşıma hakkı vardır; valizini muavine verirken mutlaka numaralı bagaj fişini al. Valizin kaybolursa veya hasar görürse firma bilet ücretinin en az 3 katına kadar tazminat ödemekle yükümlüdür. Otogar yazıhanesi sana promosyon bilet iptal edilmez, paran yandı, ancak başka güne çeviririz derse vereceğin net cevap şu: Karayolu Taşıma Yönetmeliği’ne göre sefere 24 saat kala kesintisiz tam iade hakkım vardır, yazılı ret belgesi verin. Şimdi sefer iptali ve gecikme haklarına geçiyoruz. Hemen peşinden, sefer iptali ve gecikme hakların. Firma seferi iptal ederse veya aracın arızalanması yüzünden yolculuk aksarsa tam ücret iadesi ya da en yakın eşdeğer seferle ücretsiz ulaşım sağlamak zorundadır; bilette yazan terminal dışında seni yol kenarında bırakamaz. Senin de otobüs biletini 24 saat önceden iptal etmek istediğinde yazıhanenin iade yapmayıp kesinti uyguladığı oldu mu? Hangi firmada yaşadığını aşağıya yaz. Kritik kontrol, yazılı ret kanıtını al. Bilet PNR numaranı, ödeme dekontunu ve firmanın iptali reddettiğine dair WhatsApp, çağrı veya site ekran görüntüsünü kaydet. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. 24 saat, 12 saat ve 30 kilo bagaj kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin. Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol. Firma tüm haklarına rağmen iadeyi reddederse hem paranı almak hem ceza kestirmek için nereye başvuracaksın? Ve son olarak, e-Devlet’ten çifte şikayet. Bilet paranı geri almak için e-Devlet Tüketici Hakem Heyeti’ne, firmaya idari para cezası kesilmesi için ise e-Devlet CİMER üzerinden Ulaştırma ve Altyapı Bakanlığı’na PNR numaranla başvur. Süreç takvimi nettir: Yazılı ret kanıtıyla e-Devlet Ulaştırma Bakanlığı ve TÜBİS şikayeti açıldığında firmaya idari ceza kesilir ve bilet bedelin ortalama 2 ila 4 ayda iade edilir. Şehirlerarası otobüs biletinde 24 saat tam iade ve kayıp bagaj haklarını öğrendin; uçak yolculuklarında ise rötar ve iptal durumunda hakların çok daha yüksek ve 600 Euro’ya kadar nakit tazminata ulaşıyor. Ekrandaki videoda uçuş tazminatı başvuru adımlarını gösteriyorum, oradan devam et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Otobüs biletini iptal etmek istediğinde yazıhane 'promosyon bilet iptal olmaz, paran yandı' diyorsa Karayolu Taşıma Yönetmeliği’ni açıkça çiğniyor demektir."
+    },
+    {
+      "i": "s2",
+      "t": "24 saat ve 12 saat kurallarını kullanarak firmayı tam iadeye mecbur bırakmanın yoluna geçelim."
+    },
+    {
+      "i": "s3",
+      "t": "İlk aşamada, 24 saat tam iade ve 12 saat açık bilet kuralını bilmek."
+    },
+    {
+      "i": "s4",
+      "t": "Otobüsün hareket saatine en az 24 saat kala iptal talep edersen firma hiçbir komisyon kesmeden bilet bedelinin yüzde yüzünü iade etmek zorundadır."
+    },
+    {
+      "i": "s5",
+      "t": "Hareket saatine 12 saat kalana kadar başvurursan firma biletini 6 ay boyunca geçerli açık bilete çevirmek zorundadır."
+    },
+    {
+      "i": "s6",
+      "t": "Ardından, 30 kilo ücretsiz bagaj ve kayıp bagaj tazminatı hakkın."
+    },
+    {
+      "i": "s7",
+      "t": "Her yolcunun 30 kilograma kadar ücretsiz bagaj taşıma hakkı vardır; valizini muavine verirken mutlaka numaralı bagaj fişini al."
+    },
+    {
+      "i": "s8",
+      "t": "Valizin kaybolursa veya hasar görürse firma bilet ücretinin en az 3 katına kadar tazminat ödemekle yükümlüdür."
+    },
+    {
+      "i": "s9",
+      "t": "Otogar yazıhanesi sana promosyon bilet iptal edilmez, paran yandı, ancak başka güne çeviririz derse vereceğin net cevap şu: Karayolu Taşıma Yönetmeliği’ne göre sefere 24 saat kala kesintisiz tam iade hakkım vardır, yazılı ret belgesi verin."
+    },
+    {
+      "i": "s10",
+      "t": "Şimdi sefer iptali ve gecikme haklarına geçiyoruz."
+    },
+    {
+      "i": "s11",
+      "t": "Hemen peşinden, sefer iptali ve gecikme hakların."
+    },
+    {
+      "i": "s12",
+      "t": "Firma seferi iptal ederse veya aracın arızalanması yüzünden yolculuk aksarsa tam ücret iadesi ya da en yakın eşdeğer seferle ücretsiz ulaşım sağlamak zorundadır; bilette yazan terminal dışında seni yol kenarında bırakamaz."
+    },
+    {
+      "i": "s13",
+      "t": "Senin de otobüs biletini 24 saat önceden iptal etmek istediğinde yazıhanenin iade yapmayıp kesinti uyguladığı oldu mu?"
+    },
+    {
+      "i": "s14",
+      "t": "Hangi firmada yaşadığını aşağıya yaz."
+    },
+    {
+      "i": "s15",
+      "t": "Kritik kontrol, yazılı ret kanıtını al."
+    },
+    {
+      "i": "s16",
+      "t": "Bilet PNR numaranı, ödeme dekontunu ve firmanın iptali reddettiğine dair WhatsApp, çağrı veya site ekran görüntüsünü kaydet."
+    },
+    {
+      "i": "s17",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s18",
+      "t": "24 saat, 12 saat ve 30 kilo bagaj kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s19",
+      "t": "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol."
+    },
+    {
+      "i": "s20",
+      "t": "Firma tüm haklarına rağmen iadeyi reddederse hem paranı almak hem ceza kestirmek için nereye başvuracaksın?"
+    },
+    {
+      "i": "s21",
+      "t": "Ve son olarak, e-Devlet’ten çifte şikayet."
+    },
+    {
+      "i": "s22",
+      "t": "Bilet paranı geri almak için e-Devlet Tüketici Hakem Heyeti’ne, firmaya idari para cezası kesilmesi için ise e-Devlet CİMER üzerinden Ulaştırma ve Altyapı Bakanlığı’na PNR numaranla başvur."
+    },
+    {
+      "i": "s23",
+      "t": "Süreç takvimi nettir: Yazılı ret kanıtıyla e-Devlet Ulaştırma Bakanlığı ve TÜBİS şikayeti açıldığında firmaya idari ceza kesilir ve bilet bedelin ortalama 2 ila 4 ayda iade edilir."
+    },
+    {
+      "i": "s24",
+      "t": "Şehirlerarası otobüs biletinde 24 saat tam iade ve kayıp bagaj haklarını öğrendin; uçak yolculuklarında ise rötar ve iptal durumunda hakların çok daha yüksek ve 600 Euro’ya kadar nakit tazminata ulaşıyor."
+    },
+    {
+      "i": "s25",
+      "t": "Ekrandaki videoda uçuş tazminatı başvuru adımlarını gösteriyorum, oradan devam et."
+    }
+  ],
+  "hook": "Otobüs biletini iptal etmek istediğinde yazıhane 'promosyon bilet iptal olmaz, paran yandı' diyorsa Karayolu Taşıma Yönetmeliği’ni açıkça çiğniyor demektir. 24 saat ve 12 saat kurallarını kullanarak firmayı tam iadeye mecbur bırakmanın yoluna geçelim.",
+  "titleShort": "Otobüs biletini iptal etmek istediğinde yazıhane 'promosyon"
+}

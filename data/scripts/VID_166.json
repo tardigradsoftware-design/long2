@@ -1,0 +1,89 @@
+{
+  "id": "VID_166",
+  "endScreenId": "VID_165",
+  "text": "Vefat eden sigortalı veya emeklinin yakınlarına SGK tarafından nakit Cenaze Ödeneği ödenir; ama bu destek otomatik yatmadığı için her yıl binlerce aile parayı kurumda unutuyor. Üstelik son 5 yıl içinde vefat varsa bugün bile geriye dönük alabilirsin. İlk kural, kimlerin vefatında bu hak doğar? Vefat eden kişinin kendi adına emekli aylığı veya sürekli iş göremezlik geliri alması ya da vefatından önce adına en az 360 gün malullük, yaşlılık ve ölüm sigortası primi bildirilmiş olması yeterlidir; iş kazası ve meslek hastalığı sonucu vefatta hiç gün şartı aranmaz. İkinci kritik nokta, ödeneği sırayla kimler alabilir? Cenaze ödeneği sırasıyla önce vefat edenin eşine, eşi yoksa çocuklarına, çocukları da yoksa anne-babasına, onlar da yoksa kardeşlerine ödenir; hiçbir yakını yoksa cenazeyi kaldırdığını belgeleyen kişiye masrafı ödenir. Çoğu aile vefatın acısıyla bu ödeneği hiç bilmiyor ve SGK’nın parayı kendiliğinden hesaba yatıracağını sanıyor; oysa talep edilmediği sürece cenaze ödeneği 5 yıl boyunca kurumda bekler. Şimdi e-Devlet’ten IBAN tanımlama ve başvuru adımına geçiyoruz. Üçüncü hamle, e-Devlet’ten IBAN tanımla ve başvuruyu başlat. e-Devlet arama çubuğuna Gelir Aylık Ödenek Talep Belgesinin Verilmesi yaz ve SGK ekranından Cenaze Ödeneği talebini oluştur ya da ölüm belgesiyle en yakın SGK ilçe müdürlüğüne tek sayfalık talep dilekçesi ver. Son 5 yıl içinde vefat eden yakını için SGK Cenaze Ödeneği’nin geriye dönük alınabildiğini ilk kez duyuyorsan aşağıya yaz, bilmeyen aileler de öğrensin. Dördüncü detay, paranı PTT’de bekletme, IBAN’a çek. e-Devlet’te Şahıs Ödemeleri Banka Hesabı Tanımlama ekranından kendi adına kayıtlı IBAN’ını tanımla ve Şahıs Ödemeleri Sorgulama ekranından yatan tutarı takip et. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. 360 gün kuralını ve 5 yıl geriye dönük hakkı unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin. Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol. Yakınını son 5 yıl içinde kaybettiysen ve o gün başvuru yapmadıysan bugün geriye dönük nasıl alacaksın? Son hamle, 5 yıllık geriye dönük talep hakkını unutma. Yakınını son 5 yıl içinde kaybettiysen ve o dönemde bu ödeneği hiç almadıysan, 5 yıllık zamanaşımı dolmadan bugün bile SGK’ya başvurup nakit cenaze ödeneğini alabilirsin. Süreç takvimi hızlıdır: e-Devlet’ten IBAN tanımlayıp talebi açtığında SGK cenaze ödeneği genellikle 15 ila 30 gün içinde doğrudan banka hesabına yatırılır. SGK nakit Cenaze Ödeneği şartlarını ve 5 yıllık geriye dönük alma hakkını öğrendin; vefat eden yakının 900 gün SSK veya 1800 gün Bağ-Kur primi varsa cenaze ödeneğine ek olarak aileye her ay düzenli dul ve yetim aylığı da bağlanır. Ekrandaki videoda e-Devlet ölüm aylığı başvurusunu adım adım anlattım, oradan devam et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Vefat eden sigortalı veya emeklinin yakınlarına SGK tarafından nakit Cenaze Ödeneği ödenir; ama bu destek otomatik yatmadığı için her yıl binlerce aile parayı kurumda unutuyor."
+    },
+    {
+      "i": "s2",
+      "t": "Üstelik son 5 yıl içinde vefat varsa bugün bile geriye dönük alabilirsin."
+    },
+    {
+      "i": "s3",
+      "t": "İlk kural, kimlerin vefatında bu hak doğar?"
+    },
+    {
+      "i": "s4",
+      "t": "Vefat eden kişinin kendi adına emekli aylığı veya sürekli iş göremezlik geliri alması ya da vefatından önce adına en az 360 gün malullük, yaşlılık ve ölüm sigortası primi bildirilmiş olması yeterlidir; iş kazası ve meslek hastalığı sonucu vefatta hiç gün şartı aranmaz."
+    },
+    {
+      "i": "s5",
+      "t": "İkinci kritik nokta, ödeneği sırayla kimler alabilir?"
+    },
+    {
+      "i": "s6",
+      "t": "Cenaze ödeneği sırasıyla önce vefat edenin eşine, eşi yoksa çocuklarına, çocukları da yoksa anne-babasına, onlar da yoksa kardeşlerine ödenir; hiçbir yakını yoksa cenazeyi kaldırdığını belgeleyen kişiye masrafı ödenir."
+    },
+    {
+      "i": "s7",
+      "t": "Çoğu aile vefatın acısıyla bu ödeneği hiç bilmiyor ve SGK’nın parayı kendiliğinden hesaba yatıracağını sanıyor; oysa talep edilmediği sürece cenaze ödeneği 5 yıl boyunca kurumda bekler."
+    },
+    {
+      "i": "s8",
+      "t": "Şimdi e-Devlet’ten IBAN tanımlama ve başvuru adımına geçiyoruz."
+    },
+    {
+      "i": "s9",
+      "t": "Üçüncü hamle, e-Devlet’ten IBAN tanımla ve başvuruyu başlat. e-Devlet arama çubuğuna Gelir Aylık Ödenek Talep Belgesinin Verilmesi yaz ve SGK ekranından Cenaze Ödeneği talebini oluştur ya da ölüm belgesiyle en yakın SGK ilçe müdürlüğüne tek sayfalık talep dilekçesi ver."
+    },
+    {
+      "i": "s10",
+      "t": "Son 5 yıl içinde vefat eden yakını için SGK Cenaze Ödeneği’nin geriye dönük alınabildiğini ilk kez duyuyorsan aşağıya yaz, bilmeyen aileler de öğrensin."
+    },
+    {
+      "i": "s11",
+      "t": "Dördüncü detay, paranı PTT’de bekletme, IBAN’a çek. e-Devlet’te Şahıs Ödemeleri Banka Hesabı Tanımlama ekranından kendi adına kayıtlı IBAN’ını tanımla ve Şahıs Ödemeleri Sorgulama ekranından yatan tutarı takip et."
+    },
+    {
+      "i": "s12",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s13",
+      "t": "360 gün kuralını ve 5 yıl geriye dönük hakkı unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s14",
+      "t": "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol."
+    },
+    {
+      "i": "s15",
+      "t": "Yakınını son 5 yıl içinde kaybettiysen ve o gün başvuru yapmadıysan bugün geriye dönük nasıl alacaksın?"
+    },
+    {
+      "i": "s16",
+      "t": "Son hamle, 5 yıllık geriye dönük talep hakkını unutma."
+    },
+    {
+      "i": "s17",
+      "t": "Yakınını son 5 yıl içinde kaybettiysen ve o dönemde bu ödeneği hiç almadıysan, 5 yıllık zamanaşımı dolmadan bugün bile SGK’ya başvurup nakit cenaze ödeneğini alabilirsin."
+    },
+    {
+      "i": "s18",
+      "t": "Süreç takvimi hızlıdır: e-Devlet’ten IBAN tanımlayıp talebi açtığında SGK cenaze ödeneği genellikle 15 ila 30 gün içinde doğrudan banka hesabına yatırılır."
+    },
+    {
+      "i": "s19",
+      "t": "SGK nakit Cenaze Ödeneği şartlarını ve 5 yıllık geriye dönük alma hakkını öğrendin; vefat eden yakının 900 gün SSK veya 1800 gün Bağ-Kur primi varsa cenaze ödeneğine ek olarak aileye her ay düzenli dul ve yetim aylığı da bağlanır."
+    },
+    {
+      "i": "s20",
+      "t": "Ekrandaki videoda e-Devlet ölüm aylığı başvurusunu adım adım anlattım, oradan devam et."
+    }
+  ],
+  "hook": "Vefat eden sigortalı veya emeklinin yakınlarına SGK tarafından nakit Cenaze Ödeneği ödenir; ama bu destek otomatik yatmadığı için her yıl binlerce aile parayı kurumda unutuyor. Üstelik son 5 yıl içinde vefat varsa bugün bile geriye dönük alabilirsin.",
+  "titleShort": "Vefat eden sigortalı veya emeklinin yakınlarına SGK"
+}

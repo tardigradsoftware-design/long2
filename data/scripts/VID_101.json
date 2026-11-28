@@ -1,0 +1,101 @@
+{
+  "id": "VID_101",
+  "endScreenId": "VID_006",
+  "text": "Birçok banka müşterisi hesabına haber verilmeden Ek Hesap yani KMH açıldığını veya kart limitinin artırıldığını ancak aylar sonra yüksek günlük faiz kesildiğinde fark ediyor. Açık onayın olmadan yapılan bu tanımlamaları kapatıp kesilen faizi geri almanın yoluna hemen geçelim. İlk nokta, BDDK açık onay kuralını bilmek. Banka Kartları ve Kredi Kartları Yönetmeliği’ne göre müşterinin açık talebi ve onayı olmadan kredi kartı limiti otomatik artırılamaz ve ek hesap açılamaz. İkinci nokta, mobil bankacılıktan otomatik limit iznini kapatmak. Banka uygulamana gir, Kartlarım, Kart Ayarları ve Limit İşlemleri menüsüne tıkla; Düzenli Limit Artışı Talimatı kutucuğu açıksa derhal kapat ve limitini istediğin tutara düşür. Banka çağrı merkezi sana ek hesabın açık kalması acil durumlarda avantajlı, kapatırsan tekrar açılmaz derse vereceğin net cevap şu: Açık onayım olmadan tanımlanan KMH ve düzenli limit artışını istemiyorum, derhal kapatıp kayıt numarası verin. Şimdi kullanmadığın Ek Hesap’ı sıfırlayıp kapatma adımına geçiyoruz. Üçüncü nokta, kullanmadığın KMH yani Ek Hesap’ı sıfırlayıp kapatmak. Hesaplarım menüsünden Ek Hesap veya KMH sekmesine gir, bakiye sıfırsa Kapatma Talebi oluştur; uygulamada buton yoksa müşteri hizmetlerinden kayıt numarası alarak kapattır. Senin bankan da haberin olmadan kredi kartı limitini yükselttiği veya hesabına KMH yani Ek Hesap açtığı oldu mu? Hangi bankada yaşadığını aşağıya yaz. Dördüncü nokta, izinsiz açılan hesap veya faiz için yazılı iade istemek. Onayın olmadan açılan KMH’dan kesilen faiz ve vergilerin ekstresini PDF indirip banka iletişim formundan yazılı iade talep et. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. BDDK açık onay kuralını ve KMH kapatma yolunu unutmamak için ekrandaki kontrol kartının ekran görüntüsünü alabilirsin. Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol. Banka iade talebini reddederse hangi iki ücretsiz üst kuruma başvurup paranı zorla alacaksın? Son nokta, banka reddederse B planı. Gelen ret cevabı ve ekstreyle e-Devlet’ten BDDK e-Şikayet ekranına ve Türkiye Bankalar Birliği Bireysel Müşteri Hakem Heyeti’ne ücretsiz başvurarak paranı geri alırsın. Süreç takvimi hızlıdır: Otomatik limit izni mobil uygulamadan saniyeler içinde kapanır; haksız KMH faizi iadesi ise yazılı başvurudan sonra 15 iş gününde, ret gelirse TBB Hakem Heyeti’nden ortalama 60 günde alınır. Bankanın onayın olmadan artırdığı kredi kartı limitini ve gizlice açtığı Ek Hesap yani KMH’yı kapatıp haksız faizden kurtuldun; kart ekstreni kontrol etmişken bankanın her yıl kestiği kart aidatlarını da son 10 yıla kadar nakit geri alabilirsin. Ekrandaki videoda e-Devlet’ten aidat iadesini gösteriyorum, hemen oradan devam et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Birçok banka müşterisi hesabına haber verilmeden Ek Hesap yani KMH açıldığını veya kart limitinin artırıldığını ancak aylar sonra yüksek günlük faiz kesildiğinde fark ediyor."
+    },
+    {
+      "i": "s2",
+      "t": "Açık onayın olmadan yapılan bu tanımlamaları kapatıp kesilen faizi geri almanın yoluna hemen geçelim."
+    },
+    {
+      "i": "s3",
+      "t": "İlk nokta, BDDK açık onay kuralını bilmek."
+    },
+    {
+      "i": "s4",
+      "t": "Banka Kartları ve Kredi Kartları Yönetmeliği’ne göre müşterinin açık talebi ve onayı olmadan kredi kartı limiti otomatik artırılamaz ve ek hesap açılamaz."
+    },
+    {
+      "i": "s5",
+      "t": "İkinci nokta, mobil bankacılıktan otomatik limit iznini kapatmak."
+    },
+    {
+      "i": "s6",
+      "t": "Banka uygulamana gir, Kartlarım, Kart Ayarları ve Limit İşlemleri menüsüne tıkla; Düzenli Limit Artışı Talimatı kutucuğu açıksa derhal kapat ve limitini istediğin tutara düşür."
+    },
+    {
+      "i": "s7",
+      "t": "Banka çağrı merkezi sana ek hesabın açık kalması acil durumlarda avantajlı, kapatırsan tekrar açılmaz derse vereceğin net cevap şu: Açık onayım olmadan tanımlanan KMH ve düzenli limit artışını istemiyorum, derhal kapatıp kayıt numarası verin."
+    },
+    {
+      "i": "s8",
+      "t": "Şimdi kullanmadığın Ek Hesap’ı sıfırlayıp kapatma adımına geçiyoruz."
+    },
+    {
+      "i": "s9",
+      "t": "Üçüncü nokta, kullanmadığın KMH yani Ek Hesap’ı sıfırlayıp kapatmak."
+    },
+    {
+      "i": "s10",
+      "t": "Hesaplarım menüsünden Ek Hesap veya KMH sekmesine gir, bakiye sıfırsa Kapatma Talebi oluştur; uygulamada buton yoksa müşteri hizmetlerinden kayıt numarası alarak kapattır."
+    },
+    {
+      "i": "s11",
+      "t": "Senin bankan da haberin olmadan kredi kartı limitini yükselttiği veya hesabına KMH yani Ek Hesap açtığı oldu mu?"
+    },
+    {
+      "i": "s12",
+      "t": "Hangi bankada yaşadığını aşağıya yaz."
+    },
+    {
+      "i": "s13",
+      "t": "Dördüncü nokta, izinsiz açılan hesap veya faiz için yazılı iade istemek."
+    },
+    {
+      "i": "s14",
+      "t": "Onayın olmadan açılan KMH’dan kesilen faiz ve vergilerin ekstresini PDF indirip banka iletişim formundan yazılı iade talep et."
+    },
+    {
+      "i": "s15",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s16",
+      "t": "BDDK açık onay kuralını ve KMH kapatma yolunu unutmamak için ekrandaki kontrol kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s17",
+      "t": "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol."
+    },
+    {
+      "i": "s18",
+      "t": "Banka iade talebini reddederse hangi iki ücretsiz üst kuruma başvurup paranı zorla alacaksın?"
+    },
+    {
+      "i": "s19",
+      "t": "Son nokta, banka reddederse B planı."
+    },
+    {
+      "i": "s20",
+      "t": "Gelen ret cevabı ve ekstreyle e-Devlet’ten BDDK e-Şikayet ekranına ve Türkiye Bankalar Birliği Bireysel Müşteri Hakem Heyeti’ne ücretsiz başvurarak paranı geri alırsın."
+    },
+    {
+      "i": "s21",
+      "t": "Süreç takvimi hızlıdır: Otomatik limit izni mobil uygulamadan saniyeler içinde kapanır; haksız KMH faizi iadesi ise yazılı başvurudan sonra 15 iş gününde, ret gelirse TBB Hakem Heyeti’nden ortalama 60 günde alınır."
+    },
+    {
+      "i": "s22",
+      "t": "Bankanın onayın olmadan artırdığı kredi kartı limitini ve gizlice açtığı Ek Hesap yani KMH’yı kapatıp haksız faizden kurtuldun; kart ekstreni kontrol etmişken bankanın her yıl kestiği kart aidatlarını da son 10 yıla kadar nakit geri alabilirsin."
+    },
+    {
+      "i": "s23",
+      "t": "Ekrandaki videoda e-Devlet’ten aidat iadesini gösteriyorum, hemen oradan devam et."
+    }
+  ],
+  "hook": "Birçok banka müşterisi hesabına haber verilmeden Ek Hesap yani KMH açıldığını veya kart limitinin artırıldığını ancak aylar sonra yüksek günlük faiz kesildiğinde fark ediyor. Açık onayın olmadan yapılan bu tanımlamaları kapatıp kesilen faizi geri almanın yoluna hemen geçelim.",
+  "titleShort": "Birçok banka müşterisi hesabına haber verilmeden Ek"
+}

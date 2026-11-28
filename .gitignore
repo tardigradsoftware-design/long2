@@ -7,3 +7,5 @@ work/_setup
 audio/normalized
 audio/raw
 .env
+audio/*.mp3
+audio/*.wav

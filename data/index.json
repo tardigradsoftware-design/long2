@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "VID_001",
+    "title": "Şu an e-Devlet’te adına bekleyen ama haberin",
+    "endScreenId": null,
+    "words": 449,
+    "estSec": 198,
+    "sentences": 28
+  },
+  {
+    "id": "VID_002",
+    "title": "Sızdırılan tek bir kimlik görüntüsüyle, sen evinde",
+    "endScreenId": "VID_001",
+    "words": 441,
+    "estSec": 194,
+    "sentences": 29
+  },
+  {
+    "id": "VID_003",
+    "title": "Kredi çekerken kesilen yüksek hayat sigortası bankanın",
+    "endScreenId": "VID_001",
+    "words": 473,
+    "estSec": 208,
+    "sentences": 28
+  },
+  {
+    "id": "VID_004",
+    "title": "Gece yarısı özel hastanenin acil servisine girdin,",
+    "endScreenId": "VID_001",
+    "words": 495,
+    "estSec": 218,
+    "sentences": 28
+  },
+  {
+    "id": "VID_005",
+    "title": "İnternetini veya telefon hattını kapatmak istediğinde önüne",
+    "endScreenId": "VID_003",
+    "words": 445,
+    "estSec": 196,
+    "sentences": 26
+  },
+  {
+    "id": "VID_006",
+    "title": "Bankanın her yıl kredi kartından kestiği o",
+    "endScreenId": "VID_003",
+    "words": 423,
+    "estSec": 186,
+    "sentences": 27
+  },
+  {
+    "id": "VID_007",
+    "title": "İstifa eden işçi kıdem tazminatı alamaz sözü,",
+    "endScreenId": "VID_001",
+    "words": 427,
+    "estSec": 188,
+    "sentences": 25
+  },
+  {
+    "id": "VID_008",
+    "title": "Garantili cihazın bozuldu, yetkili servis önüne 'kullanıcı",
+    "endScreenId": "VID_006",
+    "words": 445,
+    "estSec": 196,
+    "sentences": 27
+  },
+  {
+    "id": "VID_009",
+    "title": "Kira yenileme ayın geldi, ev sahibin çevredeki",
+    "endScreenId": "VID_005",
+    "words": 434,
+    "estSec": 191,
+    "sentences": 27
+  },
+  {
+    "id": "VID_010",
+    "title": "Tapu senedin çekmecende dururken bile sahte bir",
+    "endScreenId": "VID_002",
+    "words": 392,
+    "estSec": 173,
+    "sentences": 27
+  },
+  {
+    "id": "VID_011",
+    "title": "Gün boyu susmayan reklam aramalarını ve izinsiz",
+    "endScreenId": "VID_002",
+    "words": 412,
+    "estSec": 181,
+    "sentences": 24
+  },
+  {
+    "id": "VID_012",
+    "title": "Market rafında ucuz görünen ürün kasada pahalı",
+    "endScreenId": "VID_008",
+    "words": 434,
+    "estSec": 191,
+    "sentences": 27
+  },
+  {
+    "id": "VID_013",
+    "title": "İnternetten aldığın ürüne 'kutusu açıldı, jelatini söküldü,",
+    "endScreenId": "VID_008",
+    "words": 429,
+    "estSec": 189,
+    "sentences": 26
+  },
+  {
+    "id": "VID_014",
+    "title": "Telefonuna bir bildirim düştü: Hiç girmediğin bir",
+    "endScreenId": "VID_006",
+    "words": 424,
+    "estSec": 187,
+    "sentences": 25
+  },
+  {
+    "id": "VID_015",
+    "title": "Sosyal medyadaki üç saniyelik tek bir videondan",
+    "endScreenId": "VID_010",
+    "words": 401,
+    "estSec": 177,
+    "sentences": 25
+  },
+  {
+    "id": "VID_016",
+    "title": "Eski adresinde muhtara bırakılan tek bir tebligat",
+    "endScreenId": "VID_002",
+    "words": 408,
+    "estSec": 180,
+    "sentences": 24
+  },
+  {
+    "id": "VID_017",
+    "title": "Ücretsiz deneme diye başlatıp sildiğin uygulamalar, her",
+    "endScreenId": "VID_014",
+    "words": 404,
+    "estSec": 178,
+    "sentences": 26
+  },
+  {
+    "id": "VID_018",
+    "title": "Sızdırılan kimlik bilgilerinle haberin olmadan adına açılan",
+    "endScreenId": "VID_010",
+    "words": 415,
+    "estSec": 183,
+    "sentences": 23
+  },
+  {
+    "id": "VID_019",
+    "title": "Uyarı levhasız radardan, fotoğrafsız tutanaktan veya hatalı",
+    "endScreenId": "VID_016",
+    "words": 439,
+    "estSec": 193,
+    "sentences": 27
+  },
+  {
+    "id": "VID_020",
+    "title": "Uçağın 3 saatten fazla rötar yaptı ya",
+    "endScreenId": "VID_013",
+    "words": 453,
+    "estSec": 200,
+    "sentences": 25
+  },
+  {
+    "id": "VID_021",
+    "title": "Ev sahibin 'kendim oturacağım' diyerek seni çıkardıktan",
+    "endScreenId": "VID_009",
+    "words": 428,
+    "estSec": 189,
+    "sentences": 25
+  },
+  {
+    "id": "VID_022",
+    "title": "Evi kiralarken önüne konulan boş tarihli tahliye",
+    "endScreenId": "VID_021",
+    "words": 435,
+    "estSec": 192,
+    "sentences": 26
+  },
+  {
+    "id": "VID_023",
+    "title": "Patronun maaşının asgari ücret kısmını bankaya yatırıp",
+    "endScreenId": "VID_007",
+    "words": 421,
+    "estSec": 185,
+    "sentences": 24
+  },
+  {
+    "id": "VID_024",
+    "title": "Kusursuz olduğun bir kazadan sonra sigorta arabanı",
+    "endScreenId": "VID_019",
+    "words": 442,
+    "estSec": 195,
+    "sentences": 26
+  },
+  {
+    "id": "VID_025",
+    "title": "Elektrik gidip geldiğinde kombin, buzdolabın veya televizyonun",
+    "endScreenId": "VID_008",
+    "words": 422,
+    "estSec": 186,
+    "sentences": 26
+  },
+  {
+    "id": "VID_026",
+    "title": "Kapına hiç tanımadığın bir borçtan icra ödeme",
+    "endScreenId": "VID_016",
+    "words": 428,
+    "estSec": 189,
+    "sentences": 25
+  },
+  {
+    "id": "VID_027",
+    "title": "İcra yüzünden maaş hesabının tamamına veya emekli",
+    "endScreenId": "VID_026",
+    "words": 430,
+    "estSec": 189,
+    "sentences": 25
+  },
+  {
+    "id": "VID_028",
+    "title": "Tek bir rakam hatasıyla yanlış IBAN’a para",
+    "endScreenId": "VID_014",
+    "words": 418,
+    "estSec": 184,
+    "sentences": 26
+  },
+  {
+    "id": "VID_029",
+    "title": "Sahte bir alışveriş sitesine, yatırım uygulamasına ya",
+    "endScreenId": "VID_015",
+    "words": 424,
+    "estSec": 187,
+    "sentences": 26
+  },
+  {
+    "id": "VID_030",
+    "title": "Haftada 45 saatin üstünde çalıştığın halde bordronda",
+    "endScreenId": "VID_023",
+    "words": 435,
+    "estSec": 192,
+    "sentences": 26
+  },
+  {
+    "id": "VID_031",
+    "title": "İşten çıkarıldığın halde işverenin SGK’ya bildirdiği tek",
+    "endScreenId": "VID_007",
+    "words": 434,
+    "estSec": 191,
+    "sentences": 25
+  },
+  {
+    "id": "VID_032",
+    "title": "İşten çıkarken insan kaynaklarının önüne koyduğu 'tüm",
+    "endScreenId": "VID_031",
+    "words": 401,
+    "estSec": 177,
+    "sentences": 25
+  },
+  {
+    "id": "VID_033",
+    "title": "Kiralık evden çıkarken ev sahibin 'duvarlar kirlenmiş,",
+    "endScreenId": "VID_021",
+    "words": 429,
+    "estSec": 189,
+    "sentences": 26
+  },
+  {
+    "id": "VID_034",
+    "title": "Oturduğun sitede aidatlar bir anda kirayla yarışmaya",
+    "endScreenId": "VID_009",
+    "words": 439,
+    "estSec": 193,
+    "sentences": 26
+  },
+  {
+    "id": "VID_035",
+    "title": "Kredi veya kart borcun yüzünden tahsilat şirketinin",
+    "endScreenId": "VID_027",
+    "words": 402,
+    "estSec": 177,
+    "sentences": 23
+  },
+  {
+    "id": "VID_036",
+    "title": "Emekli, ev hanımı, işsiz, engelli veya şehit-gazi",
+    "endScreenId": "VID_010",
+    "words": 438,
+    "estSec": 193,
+    "sentences": 26
+  },
+  {
+    "id": "VID_037",
+    "title": "İkinci el araba aldın, ekspertiz 'sorunsuz' dedi",
+    "endScreenId": "VID_024",
+    "words": 422,
+    "estSec": 186,
+    "sentences": 24
+  },
+  {
+    "id": "VID_038",
+    "title": "İnternet siparişin kırık veya eksik geldi, kargo",
+    "endScreenId": "VID_013",
+    "words": 424,
+    "estSec": 187,
+    "sentences": 26
+  },
+  {
+    "id": "VID_039",
+    "title": "İndirimde yakaladığın siparişi satıcı 'stok bitti' diyerek",
+    "endScreenId": "VID_012",
+    "words": 427,
+    "estSec": 188,
+    "sentences": 24
+  },
+  {
+    "id": "VID_040",
+    "title": "Kendi kusurun dışında işten çıkarıldığında en pahalı",
+    "endScreenId": "VID_031",
+    "words": 451,
+    "estSec": 199,
+    "sentences": 25
+  },
+  {
+    "id": "VID_041",
+    "title": "Patronun veya insan kaynakları 'yıllık iznini bu",
+    "endScreenId": "VID_030",
+    "words": 421,
+    "estSec": 185,
+    "sentences": 26
+  },
+  {
+    "id": "VID_042",
+    "title": "Spor salonu, dil kursu veya güzellik merkezi",
+    "endScreenId": "VID_005",
+    "words": 423,
+    "estSec": 186,
+    "sentences": 25
+  },
+  {
+    "id": "VID_043",
+    "title": "Instagram, WhatsApp veya X hesabın çalındığında dolandırıcılar",
+    "endScreenId": "VID_018",
+    "words": 416,
+    "estSec": 183,
+    "sentences": 26
+  },
+  {
+    "id": "VID_044",
+    "title": "SGK anlaşmalı özel hastanelerde ödediğin muayene, tahlil",
+    "endScreenId": "VID_004",
+    "words": 453,
+    "estSec": 200,
+    "sentences": 25
+  },
+  {
+    "id": "VID_045",
+    "title": "Yöneticin seni tazminatsız istifaya zorlamak için sürekli",
+    "endScreenId": "VID_007",
+    "words": 416,
+    "estSec": 183,
+    "sentences": 26
+  },
+  {
+    "id": "VID_046",
+    "title": "Oturduğun ev satıldı diye yeni ev sahibi",
+    "endScreenId": "VID_021",
+    "words": 453,
+    "estSec": 200,
+    "sentences": 24
+  },
+  {
+    "id": "VID_047",
+    "title": "İşten ayrıldığın veya okuldan mezun olduğun için",
+    "endScreenId": "VID_001",
+    "words": 406,
+    "estSec": 179,
+    "sentences": 23
+  },
+  {
+    "id": "VID_048",
+    "title": "Ücretli otoparkta, valede veya oto yıkamada aracın",
+    "endScreenId": "VID_024",
+    "words": 407,
+    "estSec": 179,
+    "sentences": 25
+  },
+  {
+    "id": "VID_049",
+    "title": "HGS bakiyen bittiği için ya da gişe",
+    "endScreenId": "VID_019",
+    "words": 441,
+    "estSec": 194,
+    "sentences": 26
+  },
+  {
+    "id": "VID_050",
+    "title": "Tehdit veya hakaret anında kendini kanıtlamak için",
+    "endScreenId": "VID_045",
+    "words": 409,
+    "estSec": 180,
+    "sentences": 23
+  },
+  {
+    "id": "VID_051",
+    "title": "Polis veya bekçi seni durdurup kimlik sorduğunda",
+    "endScreenId": "VID_050",
+    "words": 417,
+    "estSec": 184,
+    "sentences": 24
+  },
+  {
+    "id": "VID_052",
+    "title": "WhatsApp’taki bir borç itirafını, tehdidi veya anlaşmayı",
+    "endScreenId": "VID_050",
+    "words": 391,
+    "estSec": 172,
+    "sentences": 25
+  },
+  {
+    "id": "VID_053",
+    "title": "Otele girerken veya abonelik açarken üzerine tek",
+    "endScreenId": "VID_002",
+    "words": 404,
+    "estSec": 178,
+    "sentences": 24
+  },
+  {
+    "id": "VID_054",
+    "title": "Kredini vadesi dolmadan topluca kapatırken bankanın ekranda",
+    "endScreenId": "VID_003",
+    "words": 425,
+    "estSec": 187,
+    "sentences": 26
+  },
+  {
+    "id": "VID_055",
+    "title": "Tüm borçlarını eksiksiz ödediğin halde bankalardan ret",
+    "endScreenId": "VID_016",
+    "words": 413,
+    "estSec": 182,
+    "sentences": 22
+  },
+  {
+    "id": "VID_056",
+    "title": "Sosyal medyada sahte hesaptan hakaret, tehdit veya",
+    "endScreenId": "VID_052",
+    "words": 404,
+    "estSec": 178,
+    "sentences": 25
+  },
+  {
+    "id": "VID_057",
+    "title": "Kiralık evde kombi anakartı yandıysa veya duvar",
+    "endScreenId": "VID_034",
+    "words": 436,
+    "estSec": 192,
+    "sentences": 27
+  },
+  {
+    "id": "VID_058",
+    "title": "Yıllar önce taşındığın eski evlerde unuttuğun elektrik",
+    "endScreenId": "VID_001",
+    "words": 403,
+    "estSec": 178,
+    "sentences": 23
+  },
+  {
+    "id": "VID_059",
+    "title": "Resmi tatillerde ve bayramlarda işe çağrıldığın halde",
+    "endScreenId": "VID_030",
+    "words": 423,
+    "estSec": 186,
+    "sentences": 25
+  },
+  {
+    "id": "VID_060",
+    "title": "Yeni bebeği olan her Türk vatandaşı aileye",
+    "endScreenId": "VID_001",
+    "words": 409,
+    "estSec": 180,
+    "sentences": 23
+  },
+  {
+    "id": "VID_061",
+    "title": "Yeni anne veya baba olduysan İş Kanunu",
+    "endScreenId": "VID_060",
+    "words": 460,
+    "estSec": 203,
+    "sentences": 27
+  },
+  {
+    "id": "VID_062",
+    "title": "Çocuğunu özel okuldan, kreşten veya sınav kursundan",
+    "endScreenId": "VID_042",
+    "words": 435,
+    "estSec": 192,
+    "sentences": 25
+  },
+  {
+    "id": "VID_063",
+    "title": "Devlet okulunda kayıt döneminde müdür veya Okul",
+    "endScreenId": "VID_062",
+    "words": 423,
+    "estSec": 186,
+    "sentences": 26
+  },
+  {
+    "id": "VID_064",
+    "title": "Elektrik ve doğalgaz faturaların bütçeni zorluyorsa kaymakamlığa",
+    "endScreenId": "VID_058",
+    "words": 394,
+    "estSec": 174,
+    "sentences": 22
+  },
+  {
+    "id": "VID_065",
+    "title": "Yıllarca prim ödediğin sağlık sigortan tam ameliyat",
+    "endScreenId": "VID_044",
+    "words": 409,
+    "estSec": 180,
+    "sentences": 24
+  },
+  {
+    "id": "VID_066",
+    "title": "Borç yüzünden icra memuru kapıya gelip evdeki",
+    "endScreenId": "VID_027",
+    "words": 407,
+    "estSec": 179,
+    "sentences": 25
+  },
+  {
+    "id": "VID_067",
+    "title": "Üst komşun gece yarısı gürültü yapıyor, balkondan",
+    "endScreenId": "VID_034",
+    "words": 409,
+    "estSec": 180,
+    "sentences": 25
+  },
+  {
+    "id": "VID_068",
+    "title": "Araç kiralarken önüne uzatılan boş senede imza",
+    "endScreenId": "VID_048",
+    "words": 436,
+    "estSec": 192,
+    "sentences": 25
+  },
+  {
+    "id": "VID_069",
+    "title": "Şu an oturduğun evde senden habersiz eski",
+    "endScreenId": "VID_016",
+    "words": 420,
+    "estSec": 185,
+    "sentences": 22
+  },
+  {
+    "id": "VID_070",
+    "title": "Peşin ödediğin tatili iptal etmek istediğinde 'paran",
+    "endScreenId": "VID_020",
+    "words": 436,
+    "estSec": 192,
+    "sentences": 24
+  },
+  {
+    "id": "VID_071",
+    "title": "Kira, kurs, spor salonu ya da iş",
+    "endScreenId": "VID_022",
+    "words": 408,
+    "estSec": 180,
+    "sentences": 24
+  },
+  {
+    "id": "VID_072",
+    "title": "Doktor raporu aldığında işverenin maaşından kestiği günlerin",
+    "endScreenId": "VID_001",
+    "words": 396,
+    "estSec": 174,
+    "sentences": 25
+  },
+  {
+    "id": "VID_073",
+    "title": "Kimliğini veya cüzdanını kaybettiğinde gazeteye kayıp ilanı",
+    "endScreenId": "VID_018",
+    "words": 400,
+    "estSec": 176,
+    "sentences": 22
+  },
+  {
+    "id": "VID_074",
+    "title": "CİMER’e yazdığın şikayetler hep 'ilgili birime iletildi'",
+    "endScreenId": "VID_012",
+    "words": 408,
+    "estSec": 180,
+    "sentences": 25
+  },
+  {
+    "id": "VID_075",
+    "title": "Eski adresinde muhtara bırakılan tek bir mahkeme",
+    "endScreenId": "VID_026",
+    "words": 401,
+    "estSec": 177,
+    "sentences": 23
+  },
+  {
+    "id": "VID_076",
+    "title": "Haklı olduğun bir trafik kazasından sonra araban",
+    "endScreenId": "VID_024",
+    "words": 425,
+    "estSec": 187,
+    "sentences": 23
+  },
+  {
+    "id": "VID_077",
+    "title": "Aracın hatalı park gerekçesiyle çekiciye yüklenirken tam",
+    "endScreenId": "VID_048",
+    "words": 412,
+    "estSec": 181,
+    "sentences": 24
+  },
+  {
+    "id": "VID_078",
+    "title": "Uçaktan indin, valizin ya hiç çıkmadı ya",
+    "endScreenId": "VID_020",
+    "words": 423,
+    "estSec": 186,
+    "sentences": 25
+  },
+  {
+    "id": "VID_079",
+    "title": "e-Devlet SGK hizmet dökümündeki tek bir harf",
+    "endScreenId": "VID_023",
+    "words": 449,
+    "estSec": 198,
+    "sentences": 25
+  },
+  {
+    "id": "VID_080",
+    "title": "Burun estetiği, diş implantı, zirkonyum kaplama veya",
+    "endScreenId": "VID_044",
+    "words": 413,
+    "estSec": 182,
+    "sentences": 24
+  },
+  {
+    "id": "VID_081",
+    "title": "Boşanmada 'tapu veya araç ruhsatı benim üzerime,",
+    "endScreenId": "VID_071",
+    "words": 436,
+    "estSec": 192,
+    "sentences": 23
+  },
+  {
+    "id": "VID_082",
+    "title": "29 yaş altındaysan ve ilk kez kendi",
+    "endScreenId": "VID_002",
+    "words": 422,
+    "estSec": 186,
+    "sentences": 26
+  },
+  {
+    "id": "VID_083",
+    "title": "Müteahhitten aldığın daire sözleşmedeki teslim tarihini aylar",
+    "endScreenId": "VID_010",
+    "words": 428,
+    "estSec": 189,
+    "sentences": 25
+  },
+  {
+    "id": "VID_084",
+    "title": "Polis karakolu veya savcılık seni telefonla ifadeye",
+    "endScreenId": "VID_051",
+    "words": 401,
+    "estSec": 177,
+    "sentences": 26
+  },
+  {
+    "id": "VID_085",
+    "title": "Vefat eden bir yakınının geride mal değil",
+    "endScreenId": "VID_026",
+    "words": 457,
+    "estSec": 201,
+    "sentences": 25
+  },
+  {
+    "id": "VID_086",
+    "title": "Komşunun kapısına taktığı güvenlik kamerası senin daire",
+    "endScreenId": "VID_067",
+    "words": 414,
+    "estSec": 182,
+    "sentences": 24
+  },
+  {
+    "id": "VID_087",
+    "title": "Tansiyon, şeker, astım, tiroit veya kalp gibi",
+    "endScreenId": "VID_044",
+    "words": 409,
+    "estSec": 180,
+    "sentences": 25
+  },
+  {
+    "id": "VID_088",
+    "title": "Mezuniyetten 2 yıl sonra KYK borcun başlıyor",
+    "endScreenId": "VID_047",
+    "words": 398,
+    "estSec": 175,
+    "sentences": 24
+  },
+  {
+    "id": "VID_089",
+    "title": "Pasaport harcı, IMEI kaydı, MTV, tapu harcı",
+    "endScreenId": "VID_036",
+    "words": 383,
+    "estSec": 169,
+    "sentences": 25
+  },
+  {
+    "id": "VID_090",
+    "title": "Otobüs biletini iptal etmek istediğinde yazıhane 'promosyon",
+    "endScreenId": "VID_020",
+    "words": 414,
+    "estSec": 182,
+    "sentences": 25
+  },
+  {
+    "id": "VID_091",
+    "title": "Dönem ortasında özel öğrenci yurdundan çıkarken yönetim",
+    "endScreenId": "VID_062",
+    "words": 408,
+    "estSec": 180,
+    "sentences": 24
+  },
+  {
+    "id": "VID_092",
+    "title": "Üye olduğun bir site siber saldırıya uğradığında",
+    "endScreenId": "VID_002",
+    "words": 383,
+    "estSec": 169,
+    "sentences": 25
+  },
+  {
+    "id": "VID_093",
+    "title": "Ailende bakıma muhtaç ağır engelli bir yakının",
+    "endScreenId": "VID_047",
+    "words": 413,
+    "estSec": 182,
+    "sentences": 24
+  },
+  {
+    "id": "VID_094",
+    "title": "Engelli sağlık kurulu raporun yüzde 40 veya",
+    "endScreenId": "VID_093",
+    "words": 437,
+    "estSec": 193,
+    "sentences": 25
+  },
+  {
+    "id": "VID_095",
+    "title": "Hastanede doktorun veya sekreterin açık rızan olmadan",
+    "endScreenId": "VID_004",
+    "words": 387,
+    "estSec": 170,
+    "sentences": 23
+  },
+  {
+    "id": "VID_096",
+    "title": "KOSGEB’in geri ödemesiz iş kurma desteklerinden yararlanmak",
+    "endScreenId": "VID_082",
+    "words": 402,
+    "estSec": 177,
+    "sentences": 23
+  },
+  {
+    "id": "VID_097",
+    "title": "Evden el emeği örgü, takı, ev yemeği",
+    "endScreenId": "VID_082",
+    "words": 415,
+    "estSec": 183,
+    "sentences": 23
+  },
+  {
+    "id": "VID_098",
+    "title": "Apartmanda kedi veya köpek beslediğin için yönetici",
+    "endScreenId": "VID_067",
+    "words": 427,
+    "estSec": 188,
+    "sentences": 25
+  },
+  {
+    "id": "VID_099",
+    "title": "Üniversite sınavından beklediğinden çok düşük not aldın",
+    "endScreenId": "VID_091",
+    "words": 433,
+    "estSec": 191,
+    "sentences": 24
+  },
+  {
+    "id": "VID_100",
+    "title": "Tedavin yaşadığın şehirde yapılamadığı için başka ildeki",
+    "endScreenId": "VID_001",
+    "words": 433,
+    "estSec": 191,
+    "sentences": 24
+  },
+  {
+    "id": "VID_101",
+    "title": "Birçok banka müşterisi hesabına haber verilmeden Ek",
+    "endScreenId": "VID_006",
+    "words": 388,
+    "estSec": 171,
+    "sentences": 23
+  },
+  {
+    "id": "VID_102",
+    "title": "Haksız yere veya performans bahanesiyle işten çıkarıldığında",
+    "endScreenId": "VID_031",
+    "words": 417,
+    "estSec": 184,
+    "sentences": 23
+  },
+  {
+    "id": "VID_103",
+    "title": "Emeklilik için yaş dışındaki prim gününü ve",
+    "endScreenId": "VID_079",
+    "words": 436,
+    "estSec": 192,
+    "sentences": 23
+  },
+  {
+    "id": "VID_104",
+    "title": "Evlenen kadın çalışanlara 1475 sayılı İş Kanunu",
+    "endScreenId": "VID_032",
+    "words": 434,
+    "estSec": 191,
+    "sentences": 24
+  },
+  {
+    "id": "VID_105",
+    "title": "Askerlik nedeniyle işten ayrılan ve aynı işyerinde",
+    "endScreenId": "VID_041",
+    "words": 414,
+    "estSec": 182,
+    "sentences": 22
+  },
+  {
+    "id": "VID_106",
+    "title": "İnternetten veya mağazadan aldığın ürün haftalardır teslim",
+    "endScreenId": "VID_014",
+    "words": 413,
+    "estSec": 182,
+    "sentences": 23
+  },
+  {
+    "id": "VID_107",
+    "title": "Restoran ve kafelerde sipariş etmediğin ekmek-su için",
+    "endScreenId": "VID_012",
+    "words": 409,
+    "estSec": 180,
+    "sentences": 24
+  },
+  {
+    "id": "VID_108",
+    "title": "Büyük birikimle aldığın sıfır kilometre araçta fabrika",
+    "endScreenId": "VID_024",
+    "words": 424,
+    "estSec": 187,
+    "sentences": 23
+  },
+  {
+    "id": "VID_109",
+    "title": "Garanti kapsamındaki telefonunu, bilgisayarını veya beyaz eşyanı",
+    "endScreenId": "VID_008",
+    "words": 448,
+    "estSec": 197,
+    "sentences": 24
+  },
+  {
+    "id": "VID_110",
+    "title": "Bankalar kredi kullandırırken dosya masrafı, tahsis ücreti,",
+    "endScreenId": "VID_054",
+    "words": 413,
+    "estSec": 182,
+    "sentences": 24
+  },
+  {
+    "id": "VID_111",
+    "title": "Elektrik, su veya doğalgaz faturan kullanımın hiç",
+    "endScreenId": "VID_025",
+    "words": 402,
+    "estSec": 177,
+    "sentences": 25
+  },
+  {
+    "id": "VID_112",
+    "title": "Gençleri hedef alan 'IBAN kiralama' veya 'komisyonla",
+    "endScreenId": "VID_029",
+    "words": 401,
+    "estSec": 177,
+    "sentences": 23
+  },
+  {
+    "id": "VID_113",
+    "title": "Telefonuna 'IMEI numaranız klonlanmıştır, 30 gün içinde",
+    "endScreenId": "VID_013",
+    "words": 410,
+    "estSec": 181,
+    "sentences": 24
+  },
+  {
+    "id": "VID_114",
+    "title": "Ameliyat öncesi senden resmi vezne dışında elden",
+    "endScreenId": "VID_004",
+    "words": 407,
+    "estSec": 179,
+    "sentences": 25
+  },
+  {
+    "id": "VID_115",
+    "title": "Kira tutarı ne olursa olsun konut ve",
+    "endScreenId": "VID_009",
+    "words": 425,
+    "estSec": 187,
+    "sentences": 24
+  },
+  {
+    "id": "VID_116",
+    "title": "On yıl önce kapanmış sandığın eski bir",
+    "endScreenId": "VID_035",
+    "words": 427,
+    "estSec": 188,
+    "sentences": 24
+  },
+  {
+    "id": "VID_117",
+    "title": "Kapına Örnek No 10 yazan bir senet",
+    "endScreenId": "VID_026",
+    "words": 408,
+    "estSec": 180,
+    "sentences": 23
+  },
+  {
+    "id": "VID_118",
+    "title": "Özel görüntünle ya da yapay zeka montajıyla",
+    "endScreenId": "VID_056",
+    "words": 399,
+    "estSec": 176,
+    "sentences": 24
+  },
+  {
+    "id": "VID_119",
+    "title": "İşyerinde veya işveren servisinde kaza geçirdiğinde patronun",
+    "endScreenId": "VID_072",
+    "words": 437,
+    "estSec": 193,
+    "sentences": 24
+  },
+  {
+    "id": "VID_120",
+    "title": "Yeni işe girenleri hedef alan 'ilk iki",
+    "endScreenId": "VID_023",
+    "words": 400,
+    "estSec": 176,
+    "sentences": 23
+  },
+  {
+    "id": "VID_121",
+    "title": "Ev sahibin '10 yılın doldu, çık' diye",
+    "endScreenId": "VID_022",
+    "words": 424,
+    "estSec": 187,
+    "sentences": 25
+  },
+  {
+    "id": "VID_122",
+    "title": "Kullanmadığın kredi kartını kapatmak istediğinde çağrı merkezi",
+    "endScreenId": "VID_006",
+    "words": 399,
+    "estSec": 176,
+    "sentences": 24
+  },
+  {
+    "id": "VID_123",
+    "title": "Düğün salonu, organizasyon şirketi veya fotoğrafçı iptal",
+    "endScreenId": "VID_071",
+    "words": 398,
+    "estSec": 175,
+    "sentences": 24
+  },
+  {
+    "id": "VID_124",
+    "title": "Birçok platform ve lojistik şirketi SGK ve",
+    "endScreenId": "VID_119",
+    "words": 404,
+    "estSec": 178,
+    "sentences": 23
+  },
+  {
+    "id": "VID_125",
+    "title": "ATM’ye para yatırırken makine paranı yuttuysa ya",
+    "endScreenId": "VID_014",
+    "words": 422,
+    "estSec": 186,
+    "sentences": 25
+  },
+  {
+    "id": "VID_126",
+    "title": "Tadilat veya özel mobilya ustası peşinatı alıp",
+    "endScreenId": "VID_052",
+    "words": 421,
+    "estSec": 185,
+    "sentences": 25
+  },
+  {
+    "id": "VID_127",
+    "title": "Otomobilini özel servise veya sanayiye bıraktığında haberin",
+    "endScreenId": "VID_037",
+    "words": 431,
+    "estSec": 190,
+    "sentences": 24
+  },
+  {
+    "id": "VID_128",
+    "title": "İşveren haklı bir sebep olmadan seni önceden",
+    "endScreenId": "VID_102",
+    "words": 440,
+    "estSec": 194,
+    "sentences": 23
+  },
+  {
+    "id": "VID_129",
+    "title": "İşverenin seni çıkaracağını önceden bildirip 2 ila",
+    "endScreenId": "VID_128",
+    "words": 428,
+    "estSec": 189,
+    "sentences": 25
+  },
+  {
+    "id": "VID_130",
+    "title": "Patronun seni tazminatsız istifaya zorlamak için uzak",
+    "endScreenId": "VID_045",
+    "words": 425,
+    "estSec": 187,
+    "sentences": 24
+  },
+  {
+    "id": "VID_131",
+    "title": "Kapıda ödeme yaptığın paketten alakasız veya bozuk",
+    "endScreenId": "VID_038",
+    "words": 399,
+    "estSec": 176,
+    "sentences": 24
+  },
+  {
+    "id": "VID_132",
+    "title": "Biletin ve check-in kaydın olduğu halde uçak",
+    "endScreenId": "VID_078",
+    "words": 410,
+    "estSec": 181,
+    "sentences": 23
+  },
+  {
+    "id": "VID_133",
+    "title": "Eski bir borç yüzünden kara listede kaldığını",
+    "endScreenId": "VID_055",
+    "words": 426,
+    "estSec": 188,
+    "sentences": 24
+  },
+  {
+    "id": "VID_134",
+    "title": "Trafik kazası sonrası SBM komisyonu haklı olduğun",
+    "endScreenId": "VID_024",
+    "words": 427,
+    "estSec": 188,
+    "sentences": 24
+  },
+  {
+    "id": "VID_135",
+    "title": "Aracın pert olduğunda sigorta şirketleri ilk teklifte",
+    "endScreenId": "VID_076",
+    "words": 413,
+    "estSec": 182,
+    "sentences": 23
+  },
+  {
+    "id": "VID_136",
+    "title": "Kazada haklı taraf olmana rağmen karşı tarafın",
+    "endScreenId": "VID_135",
+    "words": 414,
+    "estSec": 182,
+    "sentences": 23
+  },
+  {
+    "id": "VID_137",
+    "title": "Belediye çukurunda, çökmüş rögar kapağında veya işaretsiz",
+    "endScreenId": "VID_048",
+    "words": 424,
+    "estSec": 187,
+    "sentences": 25
+  },
+  {
+    "id": "VID_138",
+    "title": "Boşanmada düğün takılarının kime ait olacağı konusunda",
+    "endScreenId": "VID_081",
+    "words": 394,
+    "estSec": 174,
+    "sentences": 24
+  },
+  {
+    "id": "VID_139",
+    "title": "Nafaka almak için mutlaka boşanma davası açmak",
+    "endScreenId": "VID_138",
+    "words": 399,
+    "estSec": 176,
+    "sentences": 23
+  },
+  {
+    "id": "VID_140",
+    "title": "Mahkemenin bağladığı nafakayı ödemeyen eski eşe karşı",
+    "endScreenId": "VID_139",
+    "words": 396,
+    "estSec": 174,
+    "sentences": 24
+  },
+  {
+    "id": "VID_141",
+    "title": "Şiddet, tehdit, hakaret veya ısrarlı takip görüyorsan",
+    "endScreenId": "VID_050",
+    "words": 420,
+    "estSec": 185,
+    "sentences": 22
+  },
+  {
+    "id": "VID_142",
+    "title": "Evden yani home office çalışıyorsun diye işverenin",
+    "endScreenId": "VID_030",
+    "words": 420,
+    "estSec": 185,
+    "sentences": 24
+  },
+  {
+    "id": "VID_143",
+    "title": "Zorunlu okul stajı yapan öğrencilere maaş ödenmesi",
+    "endScreenId": "VID_120",
+    "words": 426,
+    "estSec": 188,
+    "sentences": 23
+  },
+  {
+    "id": "VID_144",
+    "title": "Düğün, vefat, evlat edinme veya engelli çocuk",
+    "endScreenId": "VID_041",
+    "words": 396,
+    "estSec": 174,
+    "sentences": 23
+  },
+  {
+    "id": "VID_145",
+    "title": "Eski işyerlerinin maaş için açtırdığı ve içinde",
+    "endScreenId": "VID_001",
+    "words": 382,
+    "estSec": 168,
+    "sentences": 21
+  },
+  {
+    "id": "VID_146",
+    "title": "Yakınını kaybettikten sonra şube şube gezmek yerine",
+    "endScreenId": "VID_085",
+    "words": 384,
+    "estSec": 169,
+    "sentences": 21
+  },
+  {
+    "id": "VID_147",
+    "title": "Adını Google’da arattığında iş başvurularını veya özel",
+    "endScreenId": "VID_056",
+    "words": 415,
+    "estSec": 183,
+    "sentences": 24
+  },
+  {
+    "id": "VID_148",
+    "title": "İkinci el sitelerinde dolandırıcılar artık sadece alıcıları",
+    "endScreenId": "VID_029",
+    "words": 407,
+    "estSec": 179,
+    "sentences": 24
+  },
+  {
+    "id": "VID_149",
+    "title": "Apartmandaki ortak bahçeyi, otoparkı, terası veya merdiven",
+    "endScreenId": "VID_067",
+    "words": 417,
+    "estSec": 184,
+    "sentences": 23
+  },
+  {
+    "id": "VID_150",
+    "title": "Üst komşudan evine su akıyor, tavanın ve",
+    "endScreenId": "VID_149",
+    "words": 433,
+    "estSec": 191,
+    "sentences": 25
+  },
+  {
+    "id": "VID_151",
+    "title": "Yüksek Hızlı Tren veya TCDD biletini iptal",
+    "endScreenId": "VID_090",
+    "words": 430,
+    "estSec": 189,
+    "sentences": 23
+  },
+  {
+    "id": "VID_152",
+    "title": "Feribot veya deniz otobüsü seferin iptal edildiğinde",
+    "endScreenId": "VID_151",
+    "words": 424,
+    "estSec": 187,
+    "sentences": 23
+  },
+  {
+    "id": "VID_153",
+    "title": "Kira tartışması yüzünden ev sahibin elektriğini-suyunu kestirdiyse",
+    "endScreenId": "VID_009",
+    "words": 412,
+    "estSec": 181,
+    "sentences": 23
+  },
+  {
+    "id": "VID_154",
+    "title": "Elinde yazılı kira kontratı yok diye ev",
+    "endScreenId": "VID_115",
+    "words": 416,
+    "estSec": 183,
+    "sentences": 23
+  },
+  {
+    "id": "VID_155",
+    "title": "Ev kiralarken kırtasiye kağıtlarıyla uğraşıp sonradan sayfa",
+    "endScreenId": "VID_033",
+    "words": 395,
+    "estSec": 174,
+    "sentences": 21
+  },
+  {
+    "id": "VID_156",
+    "title": "Tapu harcından kaçmak için evin satış bedelini",
+    "endScreenId": "VID_010",
+    "words": 432,
+    "estSec": 190,
+    "sentences": 24
+  },
+  {
+    "id": "VID_157",
+    "title": "Hisseli tapu satın aldıysan ve satışı tapuda",
+    "endScreenId": "VID_156",
+    "words": 450,
+    "estSec": 198,
+    "sentences": 25
+  },
+  {
+    "id": "VID_158",
+    "title": "Banka hesabın aniden dondurulduysa ve e-Devlet’te icra",
+    "endScreenId": "VID_027",
+    "words": 421,
+    "estSec": 185,
+    "sentences": 23
+  },
+  {
+    "id": "VID_159",
+    "title": "Kredi kartı veya kredi taksitlerini ödeyemiyorsan başka",
+    "endScreenId": "VID_133",
+    "words": 432,
+    "estSec": 190,
+    "sentences": 24
+  },
+  {
+    "id": "VID_160",
+    "title": "İşe girdiğinde maaşından otomatik kesilen BES’ten ilk",
+    "endScreenId": "VID_001",
+    "words": 432,
+    "estSec": 190,
+    "sentences": 24
+  },
+  {
+    "id": "VID_161",
+    "title": "Yüzde 40 ve üzeri engelli raporun varsa",
+    "endScreenId": "VID_094",
+    "words": 419,
+    "estSec": 185,
+    "sentences": 23
+  },
+  {
+    "id": "VID_162",
+    "title": "ÖTV muafiyetli engelli araç alımında kurallar kökten",
+    "endScreenId": "VID_161",
+    "words": 432,
+    "estSec": 190,
+    "sentences": 24
+  },
+  {
+    "id": "VID_163",
+    "title": "Çocuğunun okul ve temel ihtiyaçlarını karşılamakta zorlanan",
+    "endScreenId": "VID_064",
+    "words": 396,
+    "estSec": 174,
+    "sentences": 23
+  },
+  {
+    "id": "VID_164",
+    "title": "Binlerce aile çocuklarının maaşını da hesaba katıp",
+    "endScreenId": "VID_093",
+    "words": 417,
+    "estSec": 184,
+    "sentences": 22
+  },
+  {
+    "id": "VID_165",
+    "title": "Eşini kaybettiğinde kendi maaşın veya emekliliğin olduğu",
+    "endScreenId": "VID_146",
+    "words": 427,
+    "estSec": 188,
+    "sentences": 23
+  },
+  {
+    "id": "VID_166",
+    "title": "Vefat eden sigortalı veya emeklinin yakınlarına SGK",
+    "endScreenId": "VID_165",
+    "words": 414,
+    "estSec": 182,
+    "sentences": 20
+  },
+  {
+    "id": "VID_167",
+    "title": "Yetim aylığı alan kız çocukları resmi nikah",
+    "endScreenId": "VID_104",
+    "words": 412,
+    "estSec": 181,
+    "sentences": 23
+  },
+  {
+    "id": "VID_168",
+    "title": "Ailesinden uzakta okuyan 25 yaş altı üniversite",
+    "endScreenId": "VID_088",
+    "words": 389,
+    "estSec": 171,
+    "sentences": 23
+  },
+  {
+    "id": "VID_169",
+    "title": "ÖSYM sınav sonucun beklediğinden çok düşük geldiyse",
+    "endScreenId": "VID_099",
+    "words": 403,
+    "estSec": 178,
+    "sentences": 23
+  },
+  {
+    "id": "VID_170",
+    "title": "Üniversitede hakkında disiplin soruşturması açıldığında panikle aynı",
+    "endScreenId": "VID_099",
+    "words": 424,
+    "estSec": 187,
+    "sentences": 24
+  },
+  {
+    "id": "VID_171",
+    "title": "Okul servisi yıl ortasında keyfi ara zam",
+    "endScreenId": "VID_062",
+    "words": 416,
+    "estSec": 183,
+    "sentences": 25
+  },
+  {
+    "id": "VID_172",
+    "title": "Lehine Tüketici Hakem Heyeti kararı çıktığı halde",
+    "endScreenId": "VID_008",
+    "words": 434,
+    "estSec": 191,
+    "sentences": 24
+  },
+  {
+    "id": "VID_173",
+    "title": "E-ticaret veya bilet sitesinde tam ödeme yaparken",
+    "endScreenId": "VID_039",
+    "words": 416,
+    "estSec": 183,
+    "sentences": 22
+  },
+  {
+    "id": "VID_174",
+    "title": "Bozuk çıkan beyaz eşya, klima veya mobilyayı",
+    "endScreenId": "VID_109",
+    "words": 423,
+    "estSec": 186,
+    "sentences": 23
+  },
+  {
+    "id": "VID_175",
+    "title": "Bozuk çıkan dijital oyun, yazılım aboneliği veya",
+    "endScreenId": "VID_017",
+    "words": 434,
+    "estSec": 191,
+    "sentences": 23
+  },
+  {
+    "id": "VID_176",
+    "title": "Cezanı yıllar önce ödeyip bitirdiğin halde e-Devlet’te",
+    "endScreenId": "VID_084",
+    "words": 445,
+    "estSec": 196,
+    "sentences": 24
+  },
+  {
+    "id": "VID_177",
+    "title": "Adını veya soyadını değiştirmek isteyenlerin en büyük",
+    "endScreenId": "VID_069",
+    "words": 405,
+    "estSec": 178,
+    "sentences": 23
+  },
+  {
+    "id": "VID_178",
+    "title": "Boşanma sonrası iş hayatın veya çocukların için",
+    "endScreenId": "VID_177",
+    "words": 422,
+    "estSec": 186,
+    "sentences": 23
+  },
+  {
+    "id": "VID_179",
+    "title": "Velayet kendisinde olmayan anne veya babanın icra",
+    "endScreenId": "VID_140",
+    "words": 407,
+    "estSec": 179,
+    "sentences": 23
+  },
+  {
+    "id": "VID_180",
+    "title": "Mühendis, yazılımcı veya tasarımcı olarak çalıştığın şirkette",
+    "endScreenId": "VID_007",
+    "words": 423,
+    "estSec": 186,
+    "sentences": 24
+  },
+  {
+    "id": "VID_181",
+    "title": "Çektiğin fotoğrafı, videoyu veya tasarımı bir marka",
+    "endScreenId": "VID_056",
+    "words": 426,
+    "estSec": 188,
+    "sentences": 24
+  },
+  {
+    "id": "VID_182",
+    "title": "İşletmenin Google Haritalar profiline hiç müşteri olmamış",
+    "endScreenId": "VID_147",
+    "words": 421,
+    "estSec": 185,
+    "sentences": 24
+  },
+  {
+    "id": "VID_183",
+    "title": "Bankalar yıl sonunda veya kartı kapatırken hiçbir",
+    "endScreenId": "VID_006",
+    "words": 394,
+    "estSec": 174,
+    "sentences": 23
+  },
+  {
+    "id": "VID_184",
+    "title": "Bankadaki kiralık kasandan altın, döviz veya evrak",
+    "endScreenId": "VID_145",
+    "words": 399,
+    "estSec": 176,
+    "sentences": 24
+  },
+  {
+    "id": "VID_185",
+    "title": "Araç muayenesinde mevzuatta hafif kusur geçen bir",
+    "endScreenId": "VID_019",
+    "words": 419,
+    "estSec": 185,
+    "sentences": 23
+  },
+  {
+    "id": "VID_186",
+    "title": "Yüz binlerce araç sahibi kasko değerinin yüzde",
+    "endScreenId": "VID_089",
+    "words": 416,
+    "estSec": 183,
+    "sentences": 22
+  },
+  {
+    "id": "VID_187",
+    "title": "Trafik kazasında yaralandıktan hemen sonra telefonunu bulup",
+    "endScreenId": "VID_024",
+    "words": 429,
+    "estSec": 189,
+    "sentences": 24
+  },
+  {
+    "id": "VID_188",
+    "title": "MHRS’de boş randevu göremeyince sayfayı kapatıp haftalarca",
+    "endScreenId": "VID_095",
+    "words": 412,
+    "estSec": 181,
+    "sentences": 24
+  },
+  {
+    "id": "VID_189",
+    "title": "Devlet veya üniversite hastanesinde yaşanan ağır tıbbi",
+    "endScreenId": "VID_080",
+    "words": 446,
+    "estSec": 196,
+    "sentences": 23
+  },
+  {
+    "id": "VID_190",
+    "title": "Özel hastaneler ameliyat veya doğum sonrası tek",
+    "endScreenId": "VID_044",
+    "words": 425,
+    "estSec": 187,
+    "sentences": 23
+  },
+  {
+    "id": "VID_191",
+    "title": "Diş tedavisi fiyatları uçarken birçok aile SGK’nın",
+    "endScreenId": "VID_087",
+    "words": 437,
+    "estSec": 193,
+    "sentences": 23
+  },
+  {
+    "id": "VID_192",
+    "title": "İlaç tavan fiyatları devlet tarafından sabitlendiği için",
+    "endScreenId": "VID_087",
+    "words": 405,
+    "estSec": 178,
+    "sentences": 23
+  },
+  {
+    "id": "VID_193",
+    "title": "Kentsel dönüşümde oturduğun bina riskli yapı çıkıp",
+    "endScreenId": "VID_069",
+    "words": 449,
+    "estSec": 198,
+    "sentences": 24
+  },
+  {
+    "id": "VID_194",
+    "title": "Apartmanındaki asansöre kırmızı etiket yapıştırıldığı halde yönetici",
+    "endScreenId": "VID_034",
+    "words": 416,
+    "estSec": 183,
+    "sentences": 23
+  },
+  {
+    "id": "VID_195",
+    "title": "Elektrik dağıtım şirketleri yalnızca voltajdan yanan cihazlardan",
+    "endScreenId": "VID_025",
+    "words": 399,
+    "estSec": 176,
+    "sentences": 24
+  },
+  {
+    "id": "VID_196",
+    "title": "Kargo kuryesi kapına hiç uğramadan telefonuna 'evde",
+    "endScreenId": "VID_038",
+    "words": 433,
+    "estSec": 191,
+    "sentences": 25
+  },
+  {
+    "id": "VID_197",
+    "title": "Kuru temizleme veya halı yıkama eşyanı yaktığında",
+    "endScreenId": "VID_172",
+    "words": 415,
+    "estSec": 183,
+    "sentences": 24
+  },
+  {
+    "id": "VID_198",
+    "title": "Sadece avukat ücreti ve mahkeme harcı ödeyemediğin",
+    "endScreenId": "VID_084",
+    "words": 423,
+    "estSec": 186,
+    "sentences": 23
+  },
+  {
+    "id": "VID_199",
+    "title": "Uçuşun iptal oldu ya da vizen reddedildi",
+    "endScreenId": "VID_089",
+    "words": 439,
+    "estSec": 193,
+    "sentences": 24
+  },
+  {
+    "id": "VID_200",
+    "title": "Resmi bir kuruma dilekçe verip ikinci nüshasına",
+    "endScreenId": "VID_074",
+    "words": 462,
+    "estSec": 204,
+    "sentences": 23
+  }
+]

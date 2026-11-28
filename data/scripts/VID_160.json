@@ -1,0 +1,105 @@
+{
+  "id": "VID_160",
+  "endScreenId": "VID_001",
+  "text": "İşe girdiğinde maaşından otomatik kesilen BES’ten ilk 2 ayda tek kuruş kayıpsız çıkabilirsin. Sistemde kalmayı seçenlerin çoğu ise yeni gelen çok kritik bir hakkı bilmiyor: Evlilik, ilk konut veya eğitimde sistemden çıkmadan birikiminin yarısını nakit çekebilirsin. İlk kural, ilk 2 ayda sıfır kesintiyle cayma hakkını bil. Sisteme girdiğine dair SMS sana ulaştığı günden itibaren tam 2 ay içinde cayma hakkını kullanırsan, maaşından kesilen paranın tamamı fon getirisiyle birlikte en geç 10 iş günü içinde hiçbir giriş aidatı kesilmeden hesabına iade edilir. İkinci kritik nokta, tek SMS veya mobil uygulama ile çıkış yap. Çıkmak istiyorsan ilgili emeklilik şirketinin sana gönderdiği SMS’e CAYMA yazıp yanıt ver ya da şirketin mobil uygulamasından Otomatik Katılım Cayma Talebi butonuna bas; müşteri hizmetlerinde ikna aramasına maruz kalmadan çıkabilirsin. BES çağrı merkezi sana şimdi çıkarsan devlet katkın yanar, cayma süren doldu gibi cümlelerle seni oyalarsa vereceğin net cevap şu: 2 aylık yasal cayma sürem içindeyim, tek kuruş kesinti olmadan ana paramın tamamını 10 iş günü içinde IBAN’ıma iade edin. Şimdi sistemde kalırsan devlet katkısı dilimlerine geçiyoruz. Üçüncü hamle, sistemde kalırsan devlet katkısı hak ediş oranlarını bil. Devlet yatırdığın tutara ek yüksek oranda devlet katkısı verir; ancak 3 yıldan önce çıkarsan devlet katkısından hiç alamazsın. 3 yılı doldurursan yüzde 15’ini, 6 yılda yüzde 35’ini, 10 yılda yüzde 60’ını, 10 yıl ve 56 yaşta ise yüzde 100’ünü alırsın. Sen otomatik BES kesintisinden 2 ay içinde çıkış mı yaptın, yoksa sistemde kalıp yüzde 50 kısmi çekim hakkı gibi avantajları mı takip ediyorsun? Aşağıya yaz. Dördüncü detay, yeni kısmen ödeme hakkını unutma. Güncel yönetmelikle BES’ten tamamen çıkmadan; ilk ev alımı, evlenme, doğal afet veya eğitim durumlarında birikiminin yüzde 50’sine kadarını sistemini bozmadan çekebilirsin. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. 2 ay cayma, devlet katkısı yılları ve %50 çekim kuralını unutmamak için ekrandaki BES kartının ekran görüntüsünü alabilirsin. Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol. Hangi emeklilik şirketlerinde unutulmuş fonların olduğunu ve fon dağılımını yılda kaç kez güncelleyebileceğini nasıl takip edeceksin? Son hamle, e-Devlet Takasbank kontrolü. Hangi şirketlerde birikimin olduğunu e-Devlet’te Takasbank BES Sorgulama ekranından kontrol edip fon dağılımını enflasyona yenilmeyecek şekilde yılda 12 kez ücretsiz güncelleyebilirsin. Süreç takvimi nettir: 2 aylık cayma süresinde çıkış talimatı verdiğinde tüm kesintilerin en geç 10 iş günü içinde kesintisiz olarak banka hesabına geri yatar. Otomatik BES kesintisinden 2 ayda sıfır kesintiyle çıkmayı, devlet katkısı hak edişini ve yüzde 50 kısmi çekim hakkını öğrendin; geçmişte çalıştığın şirketlerden adına kesilip unutulmuş eski BES fonların ve SGK ödemelerin de hala bekliyor olabilir. Ekrandaki videoda e-Devlet’ten unutulan tüm paralarını nasıl çekeceğini gösteriyorum, hemen kontrol et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "İşe girdiğinde maaşından otomatik kesilen BES’ten ilk 2 ayda tek kuruş kayıpsız çıkabilirsin."
+    },
+    {
+      "i": "s2",
+      "t": "Sistemde kalmayı seçenlerin çoğu ise yeni gelen çok kritik bir hakkı bilmiyor: Evlilik, ilk konut veya eğitimde sistemden çıkmadan birikiminin yarısını nakit çekebilirsin."
+    },
+    {
+      "i": "s3",
+      "t": "İlk kural, ilk 2 ayda sıfır kesintiyle cayma hakkını bil."
+    },
+    {
+      "i": "s4",
+      "t": "Sisteme girdiğine dair SMS sana ulaştığı günden itibaren tam 2 ay içinde cayma hakkını kullanırsan, maaşından kesilen paranın tamamı fon getirisiyle birlikte en geç 10 iş günü içinde hiçbir giriş aidatı kesilmeden hesabına iade edilir."
+    },
+    {
+      "i": "s5",
+      "t": "İkinci kritik nokta, tek SMS veya mobil uygulama ile çıkış yap."
+    },
+    {
+      "i": "s6",
+      "t": "Çıkmak istiyorsan ilgili emeklilik şirketinin sana gönderdiği SMS’e CAYMA yazıp yanıt ver ya da şirketin mobil uygulamasından Otomatik Katılım Cayma Talebi butonuna bas; müşteri hizmetlerinde ikna aramasına maruz kalmadan çıkabilirsin."
+    },
+    {
+      "i": "s7",
+      "t": "BES çağrı merkezi sana şimdi çıkarsan devlet katkın yanar, cayma süren doldu gibi cümlelerle seni oyalarsa vereceğin net cevap şu: 2 aylık yasal cayma sürem içindeyim, tek kuruş kesinti olmadan ana paramın tamamını 10 iş günü içinde IBAN’ıma iade edin."
+    },
+    {
+      "i": "s8",
+      "t": "Şimdi sistemde kalırsan devlet katkısı dilimlerine geçiyoruz."
+    },
+    {
+      "i": "s9",
+      "t": "Üçüncü hamle, sistemde kalırsan devlet katkısı hak ediş oranlarını bil."
+    },
+    {
+      "i": "s10",
+      "t": "Devlet yatırdığın tutara ek yüksek oranda devlet katkısı verir; ancak 3 yıldan önce çıkarsan devlet katkısından hiç alamazsın."
+    },
+    {
+      "i": "s11",
+      "t": "3 yılı doldurursan yüzde 15’ini, 6 yılda yüzde 35’ini, 10 yılda yüzde 60’ını, 10 yıl ve 56 yaşta ise yüzde 100’ünü alırsın."
+    },
+    {
+      "i": "s12",
+      "t": "Sen otomatik BES kesintisinden 2 ay içinde çıkış mı yaptın, yoksa sistemde kalıp yüzde 50 kısmi çekim hakkı gibi avantajları mı takip ediyorsun?"
+    },
+    {
+      "i": "s13",
+      "t": "Aşağıya yaz."
+    },
+    {
+      "i": "s14",
+      "t": "Dördüncü detay, yeni kısmen ödeme hakkını unutma."
+    },
+    {
+      "i": "s15",
+      "t": "Güncel yönetmelikle BES’ten tamamen çıkmadan; ilk ev alımı, evlenme, doğal afet veya eğitim durumlarında birikiminin yüzde 50’sine kadarını sistemini bozmadan çekebilirsin."
+    },
+    {
+      "i": "s16",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s17",
+      "t": "2 ay cayma, devlet katkısı yılları ve %50 çekim kuralını unutmamak için ekrandaki BES kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s18",
+      "t": "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol."
+    },
+    {
+      "i": "s19",
+      "t": "Hangi emeklilik şirketlerinde unutulmuş fonların olduğunu ve fon dağılımını yılda kaç kez güncelleyebileceğini nasıl takip edeceksin?"
+    },
+    {
+      "i": "s20",
+      "t": "Son hamle, e-Devlet Takasbank kontrolü."
+    },
+    {
+      "i": "s21",
+      "t": "Hangi şirketlerde birikimin olduğunu e-Devlet’te Takasbank BES Sorgulama ekranından kontrol edip fon dağılımını enflasyona yenilmeyecek şekilde yılda 12 kez ücretsiz güncelleyebilirsin."
+    },
+    {
+      "i": "s22",
+      "t": "Süreç takvimi nettir: 2 aylık cayma süresinde çıkış talimatı verdiğinde tüm kesintilerin en geç 10 iş günü içinde kesintisiz olarak banka hesabına geri yatar."
+    },
+    {
+      "i": "s23",
+      "t": "Otomatik BES kesintisinden 2 ayda sıfır kesintiyle çıkmayı, devlet katkısı hak edişini ve yüzde 50 kısmi çekim hakkını öğrendin; geçmişte çalıştığın şirketlerden adına kesilip unutulmuş eski BES fonların ve SGK ödemelerin de hala bekliyor olabilir."
+    },
+    {
+      "i": "s24",
+      "t": "Ekrandaki videoda e-Devlet’ten unutulan tüm paralarını nasıl çekeceğini gösteriyorum, hemen kontrol et."
+    }
+  ],
+  "hook": "İşe girdiğinde maaşından otomatik kesilen BES’ten ilk 2 ayda tek kuruş kayıpsız çıkabilirsin. Sistemde kalmayı seçenlerin çoğu ise yeni gelen çok kritik bir hakkı bilmiyor: Evlilik, ilk konut veya eğitimde sistemden çıkmadan birikiminin yarısını nakit çekebilirsin.",
+  "titleShort": "İşe girdiğinde maaşından otomatik kesilen BES’ten ilk"
+}

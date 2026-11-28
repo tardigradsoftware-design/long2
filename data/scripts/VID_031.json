@@ -1,0 +1,109 @@
+{
+  "id": "VID_031",
+  "endScreenId": "VID_007",
+  "text": "İşten çıkarıldığın halde işverenin SGK’ya bildirdiği tek bir hatalı çıkış kodu, hem kıdem-ihbar tazminatını hem de işsizlik maaşını tek hamlede yakabilir. Üstelik davayı sonradan kazansan bile ilk 30 gün içindeki İŞKUR hamlesini yapmazsan işsizlik maaşında gün kaybedersin. İlk hamle, e-Devlet’ten çıkış kodunu hemen sorgulamak. e-Devlet’e gir, arama çubuğuna SGK Tescil ve Hizmet Dökümü yaz, üst menüdeki İşten Ayrılış Bildirgesi sekmesine tıkla. Son işyerinin satırında İşten Ayrılış Nedeni karşısında yazan iki haneli kodu ve açıklamayı kontrol edip ekran görüntüsü al. Hemen ardından, kodunun sana ne hak verdiğini bilmek. Kod 04 belirsiz süreli iş sözleşmesinin işveren tarafından haklı sebep bildirilmeden feshidir; tazminat ve işsizlik maaşı haklarını tam korur. Eğer işveren seni çıkardığı halde Kod 03 istifa veya Kod 42 ile 50 arası ahlak ve iyi niyet kurallarına aykırılık girdiyse işsizlik maaşın kesilir ve tazminatın engellenir. İnsan kaynakları sana çıkış kodunu yanlışlıkla istifa girmişiz ama merak etme tazminatını yatıracağız derse vereceğin net cevap şu: Kod değişmeden işsizlik maaşım yanar ve hak kaybı yaşarım, ilk 10 günlük süre dolmadan SGK kodunu yazılı olarak düzeltin. Şimdi ilk 10 gün hamlesine geçiyoruz. Sıradaki hamle, ilk 10 gün içinde işverenden yazılı düzeltme istemek. İşveren yanlış bildirdiği kodu çıkış tarihinden itibaren 10 gün içinde SGK sisteminden kendisi tek tıkla düzeltebilir; hemen insan kaynaklarına yazılı e-posta gönderip kodun Kod 04 olarak düzeltilmesini iste. Sen işten ayrıldığında e-Devlet’ten SGK çıkış kodunu kontrol ettin mi? İşten çıkarıldığın halde istifa veya kusur kodu girilen oldu mu, aşağıya yaz. Atlamaman gereken detay, 30 gün dolmadan İŞKUR başvurusu yapıp hakkını kilitlemek. Kodun şu an yanlış olsa bile işten ayrıldıktan sonraki 30 gün içinde e-Devlet’ten İŞKUR İşsizlik Ödeneği Başvurusu yap; sistem reddetse bile başvuru tarihin kayda geçer. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. Kritik çıkış kodlarını ve 10-30 gün sürelerini unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin. Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol. Peki işveren kodu kendi rızasıyla düzeltmezse SGK kayıtlarını resmen nasıl değiştireceksin? Son aşamada, arabuluculuk ve dava ile kodu resmen değiştirmek. İşveren düzeltmezse adliyedeki Arabuluculuk Bürosu’na başvur. Arabuluculuk anlaşma tutanağı veya iş mahkemesi kesinleşmiş kararıyla SGK müdürlüğüne gittiğinde kodun düzeltilir ve İŞKUR tüm işsizlik maaşlarını geriye dönük topluca öder. Süreç takvimi nettir: İşveren ilk 10 gün içinde kodu sistemden anında düzeltebilir; düzeltmezse 30 gün içinde açtığın İŞKUR kaydı seni korur ve mahkeme kararıyla geçmiş tüm işsizlik maaşların toplu ödenir. SGK çıkış kodunu kontrol edip hatalıysa nasıl düzelttireceğini öğrendin; eğer işten henüz çıkmadıysan ama işveren haklarını ihlal ediyorsa kendi çıkışını haklı fesihle verip kıdem tazminatını alabilirsin. Ekrandaki videoda noter ihtarnamesi ve haklı fesih adımlarını anlattım, hemen oradan devam et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "İşten çıkarıldığın halde işverenin SGK’ya bildirdiği tek bir hatalı çıkış kodu, hem kıdem-ihbar tazminatını hem de işsizlik maaşını tek hamlede yakabilir."
+    },
+    {
+      "i": "s2",
+      "t": "Üstelik davayı sonradan kazansan bile ilk 30 gün içindeki İŞKUR hamlesini yapmazsan işsizlik maaşında gün kaybedersin."
+    },
+    {
+      "i": "s3",
+      "t": "İlk hamle, e-Devlet’ten çıkış kodunu hemen sorgulamak. e-Devlet’e gir, arama çubuğuna SGK Tescil ve Hizmet Dökümü yaz, üst menüdeki İşten Ayrılış Bildirgesi sekmesine tıkla."
+    },
+    {
+      "i": "s4",
+      "t": "Son işyerinin satırında İşten Ayrılış Nedeni karşısında yazan iki haneli kodu ve açıklamayı kontrol edip ekran görüntüsü al."
+    },
+    {
+      "i": "s5",
+      "t": "Hemen ardından, kodunun sana ne hak verdiğini bilmek."
+    },
+    {
+      "i": "s6",
+      "t": "Kod 04 belirsiz süreli iş sözleşmesinin işveren tarafından haklı sebep bildirilmeden feshidir; tazminat ve işsizlik maaşı haklarını tam korur."
+    },
+    {
+      "i": "s7",
+      "t": "Eğer işveren seni çıkardığı halde Kod 03 istifa veya Kod 42 ile 50 arası ahlak ve iyi niyet kurallarına aykırılık girdiyse işsizlik maaşın kesilir ve tazminatın engellenir."
+    },
+    {
+      "i": "s8",
+      "t": "İnsan kaynakları sana çıkış kodunu yanlışlıkla istifa girmişiz ama merak etme tazminatını yatıracağız derse vereceğin net cevap şu: Kod değişmeden işsizlik maaşım yanar ve hak kaybı yaşarım, ilk 10 günlük süre dolmadan SGK kodunu yazılı olarak düzeltin."
+    },
+    {
+      "i": "s9",
+      "t": "Şimdi ilk 10 gün hamlesine geçiyoruz."
+    },
+    {
+      "i": "s10",
+      "t": "Sıradaki hamle, ilk 10 gün içinde işverenden yazılı düzeltme istemek."
+    },
+    {
+      "i": "s11",
+      "t": "İşveren yanlış bildirdiği kodu çıkış tarihinden itibaren 10 gün içinde SGK sisteminden kendisi tek tıkla düzeltebilir; hemen insan kaynaklarına yazılı e-posta gönderip kodun Kod 04 olarak düzeltilmesini iste."
+    },
+    {
+      "i": "s12",
+      "t": "Sen işten ayrıldığında e-Devlet’ten SGK çıkış kodunu kontrol ettin mi?"
+    },
+    {
+      "i": "s13",
+      "t": "İşten çıkarıldığın halde istifa veya kusur kodu girilen oldu mu, aşağıya yaz."
+    },
+    {
+      "i": "s14",
+      "t": "Atlamaman gereken detay, 30 gün dolmadan İŞKUR başvurusu yapıp hakkını kilitlemek."
+    },
+    {
+      "i": "s15",
+      "t": "Kodun şu an yanlış olsa bile işten ayrıldıktan sonraki 30 gün içinde e-Devlet’ten İŞKUR İşsizlik Ödeneği Başvurusu yap; sistem reddetse bile başvuru tarihin kayda geçer."
+    },
+    {
+      "i": "s16",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s17",
+      "t": "Kritik çıkış kodlarını ve 10-30 gün sürelerini unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s18",
+      "t": "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol."
+    },
+    {
+      "i": "s19",
+      "t": "Peki işveren kodu kendi rızasıyla düzeltmezse SGK kayıtlarını resmen nasıl değiştireceksin?"
+    },
+    {
+      "i": "s20",
+      "t": "Son aşamada, arabuluculuk ve dava ile kodu resmen değiştirmek."
+    },
+    {
+      "i": "s21",
+      "t": "İşveren düzeltmezse adliyedeki Arabuluculuk Bürosu’na başvur."
+    },
+    {
+      "i": "s22",
+      "t": "Arabuluculuk anlaşma tutanağı veya iş mahkemesi kesinleşmiş kararıyla SGK müdürlüğüne gittiğinde kodun düzeltilir ve İŞKUR tüm işsizlik maaşlarını geriye dönük topluca öder."
+    },
+    {
+      "i": "s23",
+      "t": "Süreç takvimi nettir: İşveren ilk 10 gün içinde kodu sistemden anında düzeltebilir; düzeltmezse 30 gün içinde açtığın İŞKUR kaydı seni korur ve mahkeme kararıyla geçmiş tüm işsizlik maaşların toplu ödenir."
+    },
+    {
+      "i": "s24",
+      "t": "SGK çıkış kodunu kontrol edip hatalıysa nasıl düzelttireceğini öğrendin; eğer işten henüz çıkmadıysan ama işveren haklarını ihlal ediyorsa kendi çıkışını haklı fesihle verip kıdem tazminatını alabilirsin."
+    },
+    {
+      "i": "s25",
+      "t": "Ekrandaki videoda noter ihtarnamesi ve haklı fesih adımlarını anlattım, hemen oradan devam et."
+    }
+  ],
+  "hook": "İşten çıkarıldığın halde işverenin SGK’ya bildirdiği tek bir hatalı çıkış kodu, hem kıdem-ihbar tazminatını hem de işsizlik maaşını tek hamlede yakabilir. Üstelik davayı sonradan kazansan bile ilk 30 gün içindeki İŞKUR hamlesini yapmazsan işsizlik maaşında gün kaybedersin.",
+  "titleShort": "İşten çıkarıldığın halde işverenin SGK’ya bildirdiği tek"
+}

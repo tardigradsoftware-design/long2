@@ -1,0 +1,105 @@
+{
+  "id": "VID_156",
+  "endScreenId": "VID_010",
+  "text": "Tapu harcından kaçmak için evin satış bedelini tapuda düşük göstermek, artık Maliye’nin kredi kayıtlarıyla çapraz çalışan yapay zeka taramalarında anında yakalanıyor ve iki tarafa da ağır ceza kesiliyor. Ama Maliye tebligatı kapına gelmeden tek bir hamle yaparsan vergi ziyaı cezası sıfırlanır. İlk aşamada, düşük beyanın üç büyük tehlikesini bil. İlk tehlike: Vergi dairesi 5 yıl geriye dönük tarama yaptığında eksik harç farkına ek olarak vergi ziyaı cezası ve yüksek gecikme faizi keser. İkinci tehlike: 5 yıl içinde evi gerçek bedelden satarsan kağıt üstünde dev bir kar çıkmış görünür ve çok ağır Değer Artış Kazancı Gelir Vergisi ödersin. Üçüncü tehlike: Hisseli bir mülkse diğer hissedar Şufa davası açıp evini tapuda gösterdiğin düşük fiyattan elinden alabilir. Ardından, satın alırken gerçek bedeli beyan et. Tapu devrinde banka transfer tutarınla tapu satış bedeli birebir aynı olsun ki 5 yıl boyunca kafan rahat olsun. Emlakçı veya satıcı sana herkes tapuda bedeli düşük gösteriyor, boşuna fazla tapu harcı ödeme, Maliye kimseyi bulamaz derse vereceğin net cevap şu: Banka kredisi ve rayiç taramaları 5 yıl geriye dönük yakalıyor, düşük gösterirsek iki tarafa da ağır vergi ziyaı cezası çıkar. Şimdi geçmişte düşük gösterdiysen pişmanlık adımına geçiyoruz. Hemen peşinden, geçmişte düşük gösterdiysen Maliye çağırmadan pişmanlıkla başvur. Vergi Usul Kanunu madde 371 Pişmanlık ve Islah hükmüne göre vergi dairesinden henüz sana tebligat veya inceleme yazısı gelmeden önce kendin başvurursan vergi ziyaı cezası tamamen sıfırlanır. Tapuda satış bedelini düşük göstermenin 5 yıl geriye dönük tarandığını ve Maliye çağırmadan pişmanlık dilekçesiyle vergi cezasının sıfırlanabildiğini biliyor muydun? Aşağıya yaz. Kritik kontrol, Dijital Vergi Dairesi’nden dilekçe ver. dijital.gib.gov.tr adresine e-Devlet şifrenle gir, Dilekçelerim bölümünden VUK 371 Pişmanlık Talepli Tapu Harcı Düzeltme Dilekçesi oluştur ve gerçek satış bedelini bildir. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. VUK 371 pişmanlık ve 15 gün ödeme kuralını unutmamak için ekrandaki tapu vergisi kartının ekran görüntüsünü alabilirsin. Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol. Pişmanlık dilekçen onaylandıktan sonra çıkan harç farkını en geç kaç gün içinde ödemezsen hakkın yanar? Ve son olarak, 15 gün içinde ödeme şartı. Pişmanlık dilekçen onaylandıktan sonra çıkan eksik harç farkını ve düşük pişmanlık zammını 15 gün içinde ödediğin an dosya tamamen temizlenir. Süreç takvimi kesindir: Maliye tebligatı gelmeden VUK 371 pişmanlık dilekçesini verip 15 gün içinde harç farkını ödediğinde vergi ziyaı cezası tamamen sıfırlanır. Tapuda satış bedelini düşük göstermenin 5 yıllık vergi riskini ve VUK 371 pişmanlık dilekçesiyle sıfır cezayla düzeltme yolunu öğrendin; tapu işlemin temizlendikten sonra mülkünü sahte vekaletle habersiz satışa karşı kilitlemen de şart. Ekrandaki videoda Web Tapu güvenlik kilidini 1 dakikada nasıl açacağını gösteriyorum, hemen kontrol et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Tapu harcından kaçmak için evin satış bedelini tapuda düşük göstermek, artık Maliye’nin kredi kayıtlarıyla çapraz çalışan yapay zeka taramalarında anında yakalanıyor ve iki tarafa da ağır ceza kesiliyor."
+    },
+    {
+      "i": "s2",
+      "t": "Ama Maliye tebligatı kapına gelmeden tek bir hamle yaparsan vergi ziyaı cezası sıfırlanır."
+    },
+    {
+      "i": "s3",
+      "t": "İlk aşamada, düşük beyanın üç büyük tehlikesini bil."
+    },
+    {
+      "i": "s4",
+      "t": "İlk tehlike: Vergi dairesi 5 yıl geriye dönük tarama yaptığında eksik harç farkına ek olarak vergi ziyaı cezası ve yüksek gecikme faizi keser."
+    },
+    {
+      "i": "s5",
+      "t": "İkinci tehlike: 5 yıl içinde evi gerçek bedelden satarsan kağıt üstünde dev bir kar çıkmış görünür ve çok ağır Değer Artış Kazancı Gelir Vergisi ödersin."
+    },
+    {
+      "i": "s6",
+      "t": "Üçüncü tehlike: Hisseli bir mülkse diğer hissedar Şufa davası açıp evini tapuda gösterdiğin düşük fiyattan elinden alabilir."
+    },
+    {
+      "i": "s7",
+      "t": "Ardından, satın alırken gerçek bedeli beyan et."
+    },
+    {
+      "i": "s8",
+      "t": "Tapu devrinde banka transfer tutarınla tapu satış bedeli birebir aynı olsun ki 5 yıl boyunca kafan rahat olsun."
+    },
+    {
+      "i": "s9",
+      "t": "Emlakçı veya satıcı sana herkes tapuda bedeli düşük gösteriyor, boşuna fazla tapu harcı ödeme, Maliye kimseyi bulamaz derse vereceğin net cevap şu: Banka kredisi ve rayiç taramaları 5 yıl geriye dönük yakalıyor, düşük gösterirsek iki tarafa da ağır vergi ziyaı cezası çıkar."
+    },
+    {
+      "i": "s10",
+      "t": "Şimdi geçmişte düşük gösterdiysen pişmanlık adımına geçiyoruz."
+    },
+    {
+      "i": "s11",
+      "t": "Hemen peşinden, geçmişte düşük gösterdiysen Maliye çağırmadan pişmanlıkla başvur."
+    },
+    {
+      "i": "s12",
+      "t": "Vergi Usul Kanunu madde 371 Pişmanlık ve Islah hükmüne göre vergi dairesinden henüz sana tebligat veya inceleme yazısı gelmeden önce kendin başvurursan vergi ziyaı cezası tamamen sıfırlanır."
+    },
+    {
+      "i": "s13",
+      "t": "Tapuda satış bedelini düşük göstermenin 5 yıl geriye dönük tarandığını ve Maliye çağırmadan pişmanlık dilekçesiyle vergi cezasının sıfırlanabildiğini biliyor muydun?"
+    },
+    {
+      "i": "s14",
+      "t": "Aşağıya yaz."
+    },
+    {
+      "i": "s15",
+      "t": "Kritik kontrol, Dijital Vergi Dairesi’nden dilekçe ver. dijital.gib.gov.tr adresine e-Devlet şifrenle gir, Dilekçelerim bölümünden VUK 371 Pişmanlık Talepli Tapu Harcı Düzeltme Dilekçesi oluştur ve gerçek satış bedelini bildir."
+    },
+    {
+      "i": "s16",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s17",
+      "t": "VUK 371 pişmanlık ve 15 gün ödeme kuralını unutmamak için ekrandaki tapu vergisi kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s18",
+      "t": "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol."
+    },
+    {
+      "i": "s19",
+      "t": "Pişmanlık dilekçen onaylandıktan sonra çıkan harç farkını en geç kaç gün içinde ödemezsen hakkın yanar?"
+    },
+    {
+      "i": "s20",
+      "t": "Ve son olarak, 15 gün içinde ödeme şartı."
+    },
+    {
+      "i": "s21",
+      "t": "Pişmanlık dilekçen onaylandıktan sonra çıkan eksik harç farkını ve düşük pişmanlık zammını 15 gün içinde ödediğin an dosya tamamen temizlenir."
+    },
+    {
+      "i": "s22",
+      "t": "Süreç takvimi kesindir: Maliye tebligatı gelmeden VUK 371 pişmanlık dilekçesini verip 15 gün içinde harç farkını ödediğinde vergi ziyaı cezası tamamen sıfırlanır."
+    },
+    {
+      "i": "s23",
+      "t": "Tapuda satış bedelini düşük göstermenin 5 yıllık vergi riskini ve VUK 371 pişmanlık dilekçesiyle sıfır cezayla düzeltme yolunu öğrendin; tapu işlemin temizlendikten sonra mülkünü sahte vekaletle habersiz satışa karşı kilitlemen de şart."
+    },
+    {
+      "i": "s24",
+      "t": "Ekrandaki videoda Web Tapu güvenlik kilidini 1 dakikada nasıl açacağını gösteriyorum, hemen kontrol et."
+    }
+  ],
+  "hook": "Tapu harcından kaçmak için evin satış bedelini tapuda düşük göstermek, artık Maliye’nin kredi kayıtlarıyla çapraz çalışan yapay zeka taramalarında anında yakalanıyor ve iki tarafa da ağır ceza kesiliyor. Ama Maliye tebligatı kapına gelmeden tek bir hamle yaparsan vergi ziyaı cezası sıfırlanır.",
+  "titleShort": "Tapu harcından kaçmak için evin satış bedelini"
+}

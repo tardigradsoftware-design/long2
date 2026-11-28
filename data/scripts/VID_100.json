@@ -1,0 +1,105 @@
+{
+  "id": "VID_100",
+  "endScreenId": "VID_001",
+  "text": "Tedavin yaşadığın şehirde yapılamadığı için başka ildeki hastaneye sevk edildiğinde otobüs-tren biletlerini ve refakatçinin gündelik parasını SGK öder. Ama tedaviden sonra hastaneden o tek kaşeyi almadan şehrine dönersen tüm biletlerin elinde olsa bile ödeme alamazsın. İlk kural, hastaneden resmi Hasta Sevk Formu almadan yola çıkma. Kendi isteğinle başka şehre tedaviye gitmek bu kapsama girmez; ilk muayene olduğun devlet veya üniversite hastanesinin düzenlediği resmi sevk belgesi şarttır. Tıbben tek başına yolculuk edemeyecek durumdaysan veya 18 yaş altı çocuk hastaysa, doktorun sevk kağıdına mutlaka Refakatçi ile gitmesi tıbben gereklidir ibaresini yazıp imzalamasını sağla. İkinci kritik nokta, gittiğin hastanede sevk formunun arkasını kaşelet. Sevk edildiğin diğer şehirdeki hastanede muayene veya yatışın bittiğinde, hastaneden ayrılmadan önce sevk formunun arka yüzündeki tedavi başlangıç ve bitiş tarihlerini ilgili polikliniğe ya da başhekimliğe mutlaka kaşeletip imzalat. Çoğu hasta şehir dışına sevk edilince otobüs bileti ve yemek parasını kendi cebinden ödeyip faturayı atıyor; oysa sevk kağıdının arkasını mühürletip saklarsan hem kendi hem refakatçinin yol ve gündelik parasını SGK öder. Şimdi gidiş-dönüş biletlerini ve evraklarını saklama adımına geçiyoruz. Üçüncü hamle, gidiş-dönüş biletlerini ve evraklarını sakla. Şehirlerarası otobüs, tren veya doktor raporunda özellikle belirtildiyse uçak biletlerini kendi ve refakatçinin adına kestirip sakla; biletin yoksa bile SGK en düşük mutad taşıt tarifesi üzerinden ödeme yapar. Şehir dışına devlet hastanesi sevkinde yol ve refakatçi gündelik parasını SGK’nın ödediğini daha önce biliyor muydun? Aşağıya yaz, tedavi için şehir değiştiren hastalar da öğrensin. Dördüncü detay, e-Devlet’ten IBAN numaranı sisteme tanımla. Paranın PTT şubesinde beklememesi için e-Devlet arama çubuğuna Şahıs Ödemeleri Banka Hesabı Tanımlama yaz, Yeni Hesap Ekle butonuna bas ve kendi adına kayıtlı TL IBAN’ını kaydet. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. Sevk kaşesi, bilet ve IBAN adımını unutmamak için ekrandaki SGK yol parası kartının ekran görüntüsünü alabilirsin. Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol. Evraklarını SGK ilçe müdürlüğüne teslim ettikten sonra hesabına yatan tutarı nereden takip edeceksin? Son hamle, şehrine döndüğünde belgeleri SGK’ya teslim et. Kaşeli sevk belgeni, epikriz örneğini ve biletlerini ikametgahındaki SGK il veya ilçe müdürlüğü şahıs ödemeleri servisine teslim et; yol giderin ve gündelik tutarın doğrudan banka hesabına yatırılır, ödemeni e-Devlet Şahıs Ödemeleri Sorgulama ekranından takip edebilirsin. Süreç takvimi nettir: Kaşeli sevk belgen ve biletlerinle SGK ilçe müdürlüğüne teslim ettiğin başvuru genellikle 15 ila 30 gün içinde onaylanır ve tutar tanımladığın IBAN hesabına yatar. Şehir dışına devlet hastanesi sevkinde yol ve refakatçi gündelik paranı SGK’dan nakit geri almayı öğrendin; aynı e-Devlet SGK Şahıs Ödemeleri ekranında geçmişten kalan başka rapor paraların veya sağlık iadelerin de bekliyor olabilir. Ekrandaki videoda unutulmuş tüm paralarını hesabına çekmeyi gösteriyorum, hemen kontrol et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Tedavin yaşadığın şehirde yapılamadığı için başka ildeki hastaneye sevk edildiğinde otobüs-tren biletlerini ve refakatçinin gündelik parasını SGK öder."
+    },
+    {
+      "i": "s2",
+      "t": "Ama tedaviden sonra hastaneden o tek kaşeyi almadan şehrine dönersen tüm biletlerin elinde olsa bile ödeme alamazsın."
+    },
+    {
+      "i": "s3",
+      "t": "İlk kural, hastaneden resmi Hasta Sevk Formu almadan yola çıkma."
+    },
+    {
+      "i": "s4",
+      "t": "Kendi isteğinle başka şehre tedaviye gitmek bu kapsama girmez; ilk muayene olduğun devlet veya üniversite hastanesinin düzenlediği resmi sevk belgesi şarttır."
+    },
+    {
+      "i": "s5",
+      "t": "Tıbben tek başına yolculuk edemeyecek durumdaysan veya 18 yaş altı çocuk hastaysa, doktorun sevk kağıdına mutlaka Refakatçi ile gitmesi tıbben gereklidir ibaresini yazıp imzalamasını sağla."
+    },
+    {
+      "i": "s6",
+      "t": "İkinci kritik nokta, gittiğin hastanede sevk formunun arkasını kaşelet."
+    },
+    {
+      "i": "s7",
+      "t": "Sevk edildiğin diğer şehirdeki hastanede muayene veya yatışın bittiğinde, hastaneden ayrılmadan önce sevk formunun arka yüzündeki tedavi başlangıç ve bitiş tarihlerini ilgili polikliniğe ya da başhekimliğe mutlaka kaşeletip imzalat."
+    },
+    {
+      "i": "s8",
+      "t": "Çoğu hasta şehir dışına sevk edilince otobüs bileti ve yemek parasını kendi cebinden ödeyip faturayı atıyor; oysa sevk kağıdının arkasını mühürletip saklarsan hem kendi hem refakatçinin yol ve gündelik parasını SGK öder."
+    },
+    {
+      "i": "s9",
+      "t": "Şimdi gidiş-dönüş biletlerini ve evraklarını saklama adımına geçiyoruz."
+    },
+    {
+      "i": "s10",
+      "t": "Üçüncü hamle, gidiş-dönüş biletlerini ve evraklarını sakla."
+    },
+    {
+      "i": "s11",
+      "t": "Şehirlerarası otobüs, tren veya doktor raporunda özellikle belirtildiyse uçak biletlerini kendi ve refakatçinin adına kestirip sakla; biletin yoksa bile SGK en düşük mutad taşıt tarifesi üzerinden ödeme yapar."
+    },
+    {
+      "i": "s12",
+      "t": "Şehir dışına devlet hastanesi sevkinde yol ve refakatçi gündelik parasını SGK’nın ödediğini daha önce biliyor muydun?"
+    },
+    {
+      "i": "s13",
+      "t": "Aşağıya yaz, tedavi için şehir değiştiren hastalar da öğrensin."
+    },
+    {
+      "i": "s14",
+      "t": "Dördüncü detay, e-Devlet’ten IBAN numaranı sisteme tanımla."
+    },
+    {
+      "i": "s15",
+      "t": "Paranın PTT şubesinde beklememesi için e-Devlet arama çubuğuna Şahıs Ödemeleri Banka Hesabı Tanımlama yaz, Yeni Hesap Ekle butonuna bas ve kendi adına kayıtlı TL IBAN’ını kaydet."
+    },
+    {
+      "i": "s16",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s17",
+      "t": "Sevk kaşesi, bilet ve IBAN adımını unutmamak için ekrandaki SGK yol parası kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s18",
+      "t": "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol."
+    },
+    {
+      "i": "s19",
+      "t": "Evraklarını SGK ilçe müdürlüğüne teslim ettikten sonra hesabına yatan tutarı nereden takip edeceksin?"
+    },
+    {
+      "i": "s20",
+      "t": "Son hamle, şehrine döndüğünde belgeleri SGK’ya teslim et."
+    },
+    {
+      "i": "s21",
+      "t": "Kaşeli sevk belgeni, epikriz örneğini ve biletlerini ikametgahındaki SGK il veya ilçe müdürlüğü şahıs ödemeleri servisine teslim et; yol giderin ve gündelik tutarın doğrudan banka hesabına yatırılır, ödemeni e-Devlet Şahıs Ödemeleri Sorgulama ekranından takip edebilirsin."
+    },
+    {
+      "i": "s22",
+      "t": "Süreç takvimi nettir: Kaşeli sevk belgen ve biletlerinle SGK ilçe müdürlüğüne teslim ettiğin başvuru genellikle 15 ila 30 gün içinde onaylanır ve tutar tanımladığın IBAN hesabına yatar."
+    },
+    {
+      "i": "s23",
+      "t": "Şehir dışına devlet hastanesi sevkinde yol ve refakatçi gündelik paranı SGK’dan nakit geri almayı öğrendin; aynı e-Devlet SGK Şahıs Ödemeleri ekranında geçmişten kalan başka rapor paraların veya sağlık iadelerin de bekliyor olabilir."
+    },
+    {
+      "i": "s24",
+      "t": "Ekrandaki videoda unutulmuş tüm paralarını hesabına çekmeyi gösteriyorum, hemen kontrol et."
+    }
+  ],
+  "hook": "Tedavin yaşadığın şehirde yapılamadığı için başka ildeki hastaneye sevk edildiğinde otobüs-tren biletlerini ve refakatçinin gündelik parasını SGK öder. Ama tedaviden sonra hastaneden o tek kaşeyi almadan şehrine dönersen tüm biletlerin elinde olsa bile ödeme alamazsın.",
+  "titleShort": "Tedavin yaşadığın şehirde yapılamadığı için başka ildeki"
+}

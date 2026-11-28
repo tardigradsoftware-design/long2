@@ -1,0 +1,113 @@
+{
+  "id": "VID_036",
+  "endScreenId": "VID_010",
+  "text": "Emekli, ev hanımı, işsiz, engelli veya şehit-gazi yakınıysan ve Türkiye’de tek bir evin varsa her yıl belediyeye boşuna emlak vergisi ödüyor olabilirsin. Üstelik sadece gelecek yılları sıfırlamakla kalmayıp, geriye dönük son 5 yılda ödediğin vergileri de hesabına nakit geri çekebilirsin. İlk aşamada, muafiyet şartlarının tamamını kontrol etmek. Hiç geliri olmayanlar, sadece SGK’dan emekli, dul veya yetim aylığı alanlar, engelliler, gaziler ve şehit yakınları; Türkiye sınırları içinde brüt 200 metrekareyi geçmeyen tek bir konutları varsa emlak vergisinden tamamen muaftır. Tek evini kiraya verip kendin başka bir evde kirada oturuyorsan muafiyetin devam eder; ancak yazlık olarak kullanılan ikinci bir evin veya belirli sınırı aşan faiz gelirin varsa muafiyet düşer. Ardından, belediyeye muafiyet bildirim formu vermek. Evinin bağlı olduğu ilçe belediyesinin e-Belediye portalından veya emlak servisinden Tek Mesken İndirimli Bina Vergisi Bildirim Formu’nu doldur. Yanına tapu fotokopini, kimliğini ve emekliysen e-Devlet’ten alacağın Emekli Aylık Bilgisi çıktısını ekleyip teslim et. Belediye veznesi sana bugüne kadar bilmeden ödemişsin, geçmiş yılların emlak vergisi geri verilmez derse vereceğin net cevap şu: Vergi Usul Kanunu kapsamında 5 yıllık düzeltme ve iade hakkım vardır, yazılı dilekçemi evrak kayıttan geçirin. Şimdi 5 yıllık geriye dönük nakit iade adımına geçiyoruz. Hemen peşinden, geçmiş 5 yılın vergilerini geri istemek. Muafiyet şartlarını önceki yıllarda da sağladığın halde bilmeden vergi ödediysen, aynı gün belediyeye Vergi Usul Kanunu madde 122 kapsamında Düzeltme ve İade Dilekçesi ver. Dilekçeye son 5 takvim yılına ait ödeme makbuzlarını, muafiyet başlangıç tarihini ve kendi IBAN numaranı ekle. Senin ailende tek evi olup emekli veya gelirsiz olduğu halde yıllarca boşuna emlak vergisi ödeyen var mı? Bu hakkı ilk kez duyuyorsan aşağıya yaz. Kritik kontrol, 30 gün takip süresi. Belediye incelemeyi tamamlayıp son 5 yılda fazladan ödediğin tüm emlak vergilerini banka hesabına iade etmek zorundadır. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. 200 metrekare şartını ve 5 yıllık iade dilekçesini unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin. Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol. Peki belediye iade talebine olumsuz yanıt verirse 30 gün içinde hangi üst mercie itiraz edeceksin? Ve son olarak, belediye reddederse B planı. Belediye ret cevabı verirse 30 gün içinde Gelir İdaresi Başkanlığı’na şikayet yoluyla başvurup hakkını kesin olarak alırsın. Süreç takvimi nettir: Muafiyet dilekçesi verildiği yıl vergiyi sıfırlar; geçmiş 5 yılın iade dilekçesine belediye 30 gün içinde yanıt vermek ve fazla vergiyi IBAN’ına iade etmek zorundadır. Tek konutun için emlak vergisini sıfırlayıp son 5 yılın parasını geri almayı öğrendin; o evin tapusunu sahte vekaletle habersiz satışa karşı korumak ise en az vergi iadesi kadar hayati. Ekrandaki videoda Web Tapu güvenlik kilidini 1 dakikada nasıl açacağını gösteriyorum, hemen kontrol et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Emekli, ev hanımı, işsiz, engelli veya şehit-gazi yakınıysan ve Türkiye’de tek bir evin varsa her yıl belediyeye boşuna emlak vergisi ödüyor olabilirsin."
+    },
+    {
+      "i": "s2",
+      "t": "Üstelik sadece gelecek yılları sıfırlamakla kalmayıp, geriye dönük son 5 yılda ödediğin vergileri de hesabına nakit geri çekebilirsin."
+    },
+    {
+      "i": "s3",
+      "t": "İlk aşamada, muafiyet şartlarının tamamını kontrol etmek."
+    },
+    {
+      "i": "s4",
+      "t": "Hiç geliri olmayanlar, sadece SGK’dan emekli, dul veya yetim aylığı alanlar, engelliler, gaziler ve şehit yakınları; Türkiye sınırları içinde brüt 200 metrekareyi geçmeyen tek bir konutları varsa emlak vergisinden tamamen muaftır."
+    },
+    {
+      "i": "s5",
+      "t": "Tek evini kiraya verip kendin başka bir evde kirada oturuyorsan muafiyetin devam eder; ancak yazlık olarak kullanılan ikinci bir evin veya belirli sınırı aşan faiz gelirin varsa muafiyet düşer."
+    },
+    {
+      "i": "s6",
+      "t": "Ardından, belediyeye muafiyet bildirim formu vermek."
+    },
+    {
+      "i": "s7",
+      "t": "Evinin bağlı olduğu ilçe belediyesinin e-Belediye portalından veya emlak servisinden Tek Mesken İndirimli Bina Vergisi Bildirim Formu’nu doldur."
+    },
+    {
+      "i": "s8",
+      "t": "Yanına tapu fotokopini, kimliğini ve emekliysen e-Devlet’ten alacağın Emekli Aylık Bilgisi çıktısını ekleyip teslim et."
+    },
+    {
+      "i": "s9",
+      "t": "Belediye veznesi sana bugüne kadar bilmeden ödemişsin, geçmiş yılların emlak vergisi geri verilmez derse vereceğin net cevap şu: Vergi Usul Kanunu kapsamında 5 yıllık düzeltme ve iade hakkım vardır, yazılı dilekçemi evrak kayıttan geçirin."
+    },
+    {
+      "i": "s10",
+      "t": "Şimdi 5 yıllık geriye dönük nakit iade adımına geçiyoruz."
+    },
+    {
+      "i": "s11",
+      "t": "Hemen peşinden, geçmiş 5 yılın vergilerini geri istemek."
+    },
+    {
+      "i": "s12",
+      "t": "Muafiyet şartlarını önceki yıllarda da sağladığın halde bilmeden vergi ödediysen, aynı gün belediyeye Vergi Usul Kanunu madde 122 kapsamında Düzeltme ve İade Dilekçesi ver."
+    },
+    {
+      "i": "s13",
+      "t": "Dilekçeye son 5 takvim yılına ait ödeme makbuzlarını, muafiyet başlangıç tarihini ve kendi IBAN numaranı ekle."
+    },
+    {
+      "i": "s14",
+      "t": "Senin ailende tek evi olup emekli veya gelirsiz olduğu halde yıllarca boşuna emlak vergisi ödeyen var mı?"
+    },
+    {
+      "i": "s15",
+      "t": "Bu hakkı ilk kez duyuyorsan aşağıya yaz."
+    },
+    {
+      "i": "s16",
+      "t": "Kritik kontrol, 30 gün takip süresi."
+    },
+    {
+      "i": "s17",
+      "t": "Belediye incelemeyi tamamlayıp son 5 yılda fazladan ödediğin tüm emlak vergilerini banka hesabına iade etmek zorundadır."
+    },
+    {
+      "i": "s18",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s19",
+      "t": "200 metrekare şartını ve 5 yıllık iade dilekçesini unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s20",
+      "t": "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol."
+    },
+    {
+      "i": "s21",
+      "t": "Peki belediye iade talebine olumsuz yanıt verirse 30 gün içinde hangi üst mercie itiraz edeceksin?"
+    },
+    {
+      "i": "s22",
+      "t": "Ve son olarak, belediye reddederse B planı."
+    },
+    {
+      "i": "s23",
+      "t": "Belediye ret cevabı verirse 30 gün içinde Gelir İdaresi Başkanlığı’na şikayet yoluyla başvurup hakkını kesin olarak alırsın."
+    },
+    {
+      "i": "s24",
+      "t": "Süreç takvimi nettir: Muafiyet dilekçesi verildiği yıl vergiyi sıfırlar; geçmiş 5 yılın iade dilekçesine belediye 30 gün içinde yanıt vermek ve fazla vergiyi IBAN’ına iade etmek zorundadır."
+    },
+    {
+      "i": "s25",
+      "t": "Tek konutun için emlak vergisini sıfırlayıp son 5 yılın parasını geri almayı öğrendin; o evin tapusunu sahte vekaletle habersiz satışa karşı korumak ise en az vergi iadesi kadar hayati."
+    },
+    {
+      "i": "s26",
+      "t": "Ekrandaki videoda Web Tapu güvenlik kilidini 1 dakikada nasıl açacağını gösteriyorum, hemen kontrol et."
+    }
+  ],
+  "hook": "Emekli, ev hanımı, işsiz, engelli veya şehit-gazi yakınıysan ve Türkiye’de tek bir evin varsa her yıl belediyeye boşuna emlak vergisi ödüyor olabilirsin. Üstelik sadece gelecek yılları sıfırlamakla kalmayıp, geriye dönük son 5 yılda ödediğin vergileri de hesabına nakit geri çekebilirsin.",
+  "titleShort": "Emekli, ev hanımı, işsiz, engelli veya şehit-gazi"
+}

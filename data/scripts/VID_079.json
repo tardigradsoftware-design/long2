@@ -1,0 +1,109 @@
+{
+  "id": "VID_079",
+  "endScreenId": "VID_023",
+  "text": "e-Devlet SGK hizmet dökümündeki tek bir harf kodu, yıllar sonra emeklilik dilekçesi verdiğin gün tüm prim günlerinin silinmesine yol açabilir. K, Ş ve S kodlarını nasıl okuyacağını ve emeklilik tarihini şimdiden nasıl güvenceye alacağını hemen kontrol edelim. İlk hamle, Çalışma Hayatım ekranından net emeklilik hesabını görmek. e-Devlet’e giriş yap, arama çubuğuna Çalışma Hayatım yaz ve Sosyal Güvenlik Kurumu hizmetini aç. Üst menüdeki Emeklilik sekmesine tıkla; ilk sigorta giriş tarihin, toplam prim günün ve emekliliğine kalan kesin yıl ile gün sayısı otomatik hesaplanır. Hemen ardından, SGK dökümündeki K, Ş ve S harf kodlarını mutlaka taramak. Arama çubuğuna SGK Tescil ve Hizmet Dökümü yaz, Tüm Döküm seçeneğiyle tüm çalışma geçmişini aç ve her satırın en soluna bak. Eğer bir satırın yanında K yazıyorsa kontrollü işyeri, Ş yazıyorsa şüpheli işyeri, S yazıyorsa sahte sigortalılık tespit edilmiştir. Bu harfler varsa o dönemdeki günlerin emeklilikte silinir; vakit kaybetmeden SGK il müdürlüğüne başvurup fiilen çalıştığını maaş dekontu ve belgelerle ispatla. Çoğu çalışan her ay sigortam yatıyor nasılsa deyip SGK hizmet dökümündeki harf kodlarına hiç bakmıyor; oysa K, Ş veya S kodlu tek bir dönem emeklilik dilekçesi verdiğin gün tüm planını yıllarca erteleyebilir. Şimdi 18 yaş öncesi çalışma ve staj-çıraklık farkına geçiyoruz. Sıradaki hamle, 18 yaş öncesi çalışma ve çıraklık-staj farkını bilmek. Lise ve üniversitede yapılan staj sigortası kısa vadeli prim olduğu için emeklilik başlangıcı sayılmaz; ancak 18 yaş öncesi normal uzun vadeli 4A primlerin toplam prim gün sayına eksiksiz eklenir. Sen e-Devlet’ten SGK Tescil ve Hizmet Dökümü’nü incelediğinde K, Ş veya S harfi ya da eksik günle karşılaştın mı? Kontrol edip sonucunu aşağıya yaz. Atlamaman gereken detay, eksik prim günlerini e-Devlet’ten borçlanarak tamamlamak. Erkekler için Askerlik Borçlanması, kadınlar için sigorta girişinden sonra doğan çocuk başına 720 güne kadar toplam 3 çocukta 2160 gün Doğum Borçlanması başvurusunu e-Devlet üzerinden şubeye gitmeden doğrudan yapabilirsin. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. K, Ş, S kodlarını ve borçlanma haklarını unutmamak için ekrandaki emeklilik kontrol kartının ekran görüntüsünü alabilirsin. Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol. Farklı sigorta kollarında çalıştıysan emeklilik günü aylarca beklememek için son hangi kontrolü yapmalısın? Son aşamada, çakışan gün ve hizmet birleştirme kontrolü. Hem 4A hem 4B hem 4C çalışman varsa emeklilikten önce e-Devlet’ten Hizmet Birleştirme kontrolünü yaparak başvuru sürecinde aylarca beklemekten kurtul. Kontrol 2 dakika sürer; eksik gün veya kod hatası tespit edersen SGK ilçe müdürlüğüne yazılı düzeltme ve borçlanma başvurusuyla emeklilik hakkını şimdiden güvenceye alırsın. SGK hizmet dökümündeki K, Ş ve S kodlarını tarayıp emeklilik tarihini güvenceye aldın; eğer mevcut işyerinde maaşın elden ödenip sigortan düşük gösteriliyorsa bu da emekli aylığını yarı yarıya düşürür. Ekrandaki videoda elden maaşı nasıl ispatlayıp primlerini düzelttireceğini anlattım, hemen kontrol et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "e-Devlet SGK hizmet dökümündeki tek bir harf kodu, yıllar sonra emeklilik dilekçesi verdiğin gün tüm prim günlerinin silinmesine yol açabilir."
+    },
+    {
+      "i": "s2",
+      "t": "K, Ş ve S kodlarını nasıl okuyacağını ve emeklilik tarihini şimdiden nasıl güvenceye alacağını hemen kontrol edelim."
+    },
+    {
+      "i": "s3",
+      "t": "İlk hamle, Çalışma Hayatım ekranından net emeklilik hesabını görmek. e-Devlet’e giriş yap, arama çubuğuna Çalışma Hayatım yaz ve Sosyal Güvenlik Kurumu hizmetini aç."
+    },
+    {
+      "i": "s4",
+      "t": "Üst menüdeki Emeklilik sekmesine tıkla; ilk sigorta giriş tarihin, toplam prim günün ve emekliliğine kalan kesin yıl ile gün sayısı otomatik hesaplanır."
+    },
+    {
+      "i": "s5",
+      "t": "Hemen ardından, SGK dökümündeki K, Ş ve S harf kodlarını mutlaka taramak."
+    },
+    {
+      "i": "s6",
+      "t": "Arama çubuğuna SGK Tescil ve Hizmet Dökümü yaz, Tüm Döküm seçeneğiyle tüm çalışma geçmişini aç ve her satırın en soluna bak."
+    },
+    {
+      "i": "s7",
+      "t": "Eğer bir satırın yanında K yazıyorsa kontrollü işyeri, Ş yazıyorsa şüpheli işyeri, S yazıyorsa sahte sigortalılık tespit edilmiştir."
+    },
+    {
+      "i": "s8",
+      "t": "Bu harfler varsa o dönemdeki günlerin emeklilikte silinir; vakit kaybetmeden SGK il müdürlüğüne başvurup fiilen çalıştığını maaş dekontu ve belgelerle ispatla."
+    },
+    {
+      "i": "s9",
+      "t": "Çoğu çalışan her ay sigortam yatıyor nasılsa deyip SGK hizmet dökümündeki harf kodlarına hiç bakmıyor; oysa K, Ş veya S kodlu tek bir dönem emeklilik dilekçesi verdiğin gün tüm planını yıllarca erteleyebilir."
+    },
+    {
+      "i": "s10",
+      "t": "Şimdi 18 yaş öncesi çalışma ve staj-çıraklık farkına geçiyoruz."
+    },
+    {
+      "i": "s11",
+      "t": "Sıradaki hamle, 18 yaş öncesi çalışma ve çıraklık-staj farkını bilmek."
+    },
+    {
+      "i": "s12",
+      "t": "Lise ve üniversitede yapılan staj sigortası kısa vadeli prim olduğu için emeklilik başlangıcı sayılmaz; ancak 18 yaş öncesi normal uzun vadeli 4A primlerin toplam prim gün sayına eksiksiz eklenir."
+    },
+    {
+      "i": "s13",
+      "t": "Sen e-Devlet’ten SGK Tescil ve Hizmet Dökümü’nü incelediğinde K, Ş veya S harfi ya da eksik günle karşılaştın mı?"
+    },
+    {
+      "i": "s14",
+      "t": "Kontrol edip sonucunu aşağıya yaz."
+    },
+    {
+      "i": "s15",
+      "t": "Atlamaman gereken detay, eksik prim günlerini e-Devlet’ten borçlanarak tamamlamak."
+    },
+    {
+      "i": "s16",
+      "t": "Erkekler için Askerlik Borçlanması, kadınlar için sigorta girişinden sonra doğan çocuk başına 720 güne kadar toplam 3 çocukta 2160 gün Doğum Borçlanması başvurusunu e-Devlet üzerinden şubeye gitmeden doğrudan yapabilirsin."
+    },
+    {
+      "i": "s17",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s18",
+      "t": "K, Ş, S kodlarını ve borçlanma haklarını unutmamak için ekrandaki emeklilik kontrol kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s19",
+      "t": "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol."
+    },
+    {
+      "i": "s20",
+      "t": "Farklı sigorta kollarında çalıştıysan emeklilik günü aylarca beklememek için son hangi kontrolü yapmalısın?"
+    },
+    {
+      "i": "s21",
+      "t": "Son aşamada, çakışan gün ve hizmet birleştirme kontrolü."
+    },
+    {
+      "i": "s22",
+      "t": "Hem 4A hem 4B hem 4C çalışman varsa emeklilikten önce e-Devlet’ten Hizmet Birleştirme kontrolünü yaparak başvuru sürecinde aylarca beklemekten kurtul."
+    },
+    {
+      "i": "s23",
+      "t": "Kontrol 2 dakika sürer; eksik gün veya kod hatası tespit edersen SGK ilçe müdürlüğüne yazılı düzeltme ve borçlanma başvurusuyla emeklilik hakkını şimdiden güvenceye alırsın."
+    },
+    {
+      "i": "s24",
+      "t": "SGK hizmet dökümündeki K, Ş ve S kodlarını tarayıp emeklilik tarihini güvenceye aldın; eğer mevcut işyerinde maaşın elden ödenip sigortan düşük gösteriliyorsa bu da emekli aylığını yarı yarıya düşürür."
+    },
+    {
+      "i": "s25",
+      "t": "Ekrandaki videoda elden maaşı nasıl ispatlayıp primlerini düzelttireceğini anlattım, hemen kontrol et."
+    }
+  ],
+  "hook": "e-Devlet SGK hizmet dökümündeki tek bir harf kodu, yıllar sonra emeklilik dilekçesi verdiğin gün tüm prim günlerinin silinmesine yol açabilir. K, Ş ve S kodlarını nasıl okuyacağını ve emeklilik tarihini şimdiden nasıl güvenceye alacağını hemen kontrol edelim.",
+  "titleShort": "e-Devlet SGK hizmet dökümündeki tek bir harf"
+}

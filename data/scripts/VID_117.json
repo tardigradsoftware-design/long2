@@ -1,0 +1,101 @@
+{
+  "id": "VID_117",
+  "endScreenId": "VID_026",
+  "text": "Kapına Örnek No 10 yazan bir senet veya çek icrası geldiyse yapılan en ölümcül hata, normal icra sanıp icra dairesine dilekçe vermektir. İcra dairesine verilen dilekçe geçersiz sayılır ve 5 gün dolduğu saniye haciz başlar; sahte senedi doğru yerde durdurma yoluna hemen geçelim. Başlangıçta, evrakın sağ üstündeki Örnek Numarasını kontrol et. Örnek No 7 değil de Örnek No 10 yazıyorsa bu kambiyo takibidir ve tebligatı aldığın günden itibaren itiraz süren tam 5 gündür. Devamında, icra dairesine değil doğrudan İcra Hukuk Mahkemesi’ne başvur. Süre içinde mutlaka takibin açıldığı yerdeki İcra Hukuk Mahkemesi’ne yazılı dava dilekçesi vermen gerekir; başka şehirdeysen nöbetçi İcra Hukuk Mahkemesi’nden muhabereyle gönderebilirsin. Çoğu mağdur gelen zarfı normal icra sanıp 7 günüm var diyerek rahat davranıyor ve icra dairesine dilekçe veriyor; oysa Örnek No 10 senet icrasında 5. gün dolduğu saniye haciz kesinleşir. Şimdi mahkemeye vereceğin dilekçede imzaya nasıl itiraz edeceğine geçiyoruz. Bundan sonra, imzaya açık ve net itiraz et. Dilekçende senedin altındaki imzanın sana ait olmadığını açıkça yaz, imza incelemesi yani Adli Tıp grafoloji incelemesi talep et ve özellikle takibin tedbiren geçici olarak durdurulmasını iste; çünkü kambiyo itirazı tek başına satışı durdurur ama haczi kendiliğinden durdurmaz, hakimden geçici durdurma kararı alman şarttır. Senin veya bir yakınının karşısına hiç Örnek No 10 kambiyo senedi icrası çıktı mı? 5 gün ve doğrudan mahkeme kuralını biliyor muydun, aşağıya yaz. Unutmaman gereken nokta, aynı gün Cumhuriyet Başsavcılığı’na sahtecilik şikayeti yap. Sahte senet düzenlemek TCK 204 Resmi Belgede Sahtecilik suçudur; senedin aslının icra kasasından alınıp incelenmesi için savcılığa suç duyurusunda bulun. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. Örnek No 10 ve 5 gün İcra Mahkemesi kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin. Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol. 5 günlük süreyi kaçırdıysan ama imza sahte veya borç zaten ödendiyse paranı hangi davayla kurtaracaksın? Kapanışta, senedi ödediysen veya sahte tarih eklendiyse Menfi Tespit davası. 5 günü kaçırdıysan bile genel mahkemede Menfi Tespit davası açarak borçlu olmadığını ispatlayıp parayı geri alabilirsin. Süreç takvimi çok sıkıdır: Tebliğden itibaren 5 gün içinde doğrudan İcra Hukuk Mahkemesi’ne geçici durdurma talepli itiraz dilekçesi verildiğinde takip durur ve imza kriminal incelemeye gider. Örnek No 10 sahte senet icrasında 5 gün içinde doğrudan İcra Hukuk Mahkemesi’ne itiraz etmeyi öğrendin; eğer gelen icra ödeme emri senet değil de Örnek No 7 ilamsız icra ise prosedür tamamen farklıdır ve 7 gün içinde icra dairesine verilir. Ekrandaki videoda normal icra itirazını gösteriyorum, oradan devam et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Kapına Örnek No 10 yazan bir senet veya çek icrası geldiyse yapılan en ölümcül hata, normal icra sanıp icra dairesine dilekçe vermektir."
+    },
+    {
+      "i": "s2",
+      "t": "İcra dairesine verilen dilekçe geçersiz sayılır ve 5 gün dolduğu saniye haciz başlar; sahte senedi doğru yerde durdurma yoluna hemen geçelim."
+    },
+    {
+      "i": "s3",
+      "t": "Başlangıçta, evrakın sağ üstündeki Örnek Numarasını kontrol et."
+    },
+    {
+      "i": "s4",
+      "t": "Örnek No 7 değil de Örnek No 10 yazıyorsa bu kambiyo takibidir ve tebligatı aldığın günden itibaren itiraz süren tam 5 gündür."
+    },
+    {
+      "i": "s5",
+      "t": "Devamında, icra dairesine değil doğrudan İcra Hukuk Mahkemesi’ne başvur."
+    },
+    {
+      "i": "s6",
+      "t": "Süre içinde mutlaka takibin açıldığı yerdeki İcra Hukuk Mahkemesi’ne yazılı dava dilekçesi vermen gerekir; başka şehirdeysen nöbetçi İcra Hukuk Mahkemesi’nden muhabereyle gönderebilirsin."
+    },
+    {
+      "i": "s7",
+      "t": "Çoğu mağdur gelen zarfı normal icra sanıp 7 günüm var diyerek rahat davranıyor ve icra dairesine dilekçe veriyor; oysa Örnek No 10 senet icrasında 5. gün dolduğu saniye haciz kesinleşir."
+    },
+    {
+      "i": "s8",
+      "t": "Şimdi mahkemeye vereceğin dilekçede imzaya nasıl itiraz edeceğine geçiyoruz."
+    },
+    {
+      "i": "s9",
+      "t": "Bundan sonra, imzaya açık ve net itiraz et."
+    },
+    {
+      "i": "s10",
+      "t": "Dilekçende senedin altındaki imzanın sana ait olmadığını açıkça yaz, imza incelemesi yani Adli Tıp grafoloji incelemesi talep et ve özellikle takibin tedbiren geçici olarak durdurulmasını iste; çünkü kambiyo itirazı tek başına satışı durdurur ama haczi kendiliğinden durdurmaz, hakimden geçici durdurma kararı alman şarttır."
+    },
+    {
+      "i": "s11",
+      "t": "Senin veya bir yakınının karşısına hiç Örnek No 10 kambiyo senedi icrası çıktı mı?"
+    },
+    {
+      "i": "s12",
+      "t": "5 gün ve doğrudan mahkeme kuralını biliyor muydun, aşağıya yaz."
+    },
+    {
+      "i": "s13",
+      "t": "Unutmaman gereken nokta, aynı gün Cumhuriyet Başsavcılığı’na sahtecilik şikayeti yap."
+    },
+    {
+      "i": "s14",
+      "t": "Sahte senet düzenlemek TCK 204 Resmi Belgede Sahtecilik suçudur; senedin aslının icra kasasından alınıp incelenmesi için savcılığa suç duyurusunda bulun."
+    },
+    {
+      "i": "s15",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s16",
+      "t": "Örnek No 10 ve 5 gün İcra Mahkemesi kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s17",
+      "t": "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol."
+    },
+    {
+      "i": "s18",
+      "t": "5 günlük süreyi kaçırdıysan ama imza sahte veya borç zaten ödendiyse paranı hangi davayla kurtaracaksın?"
+    },
+    {
+      "i": "s19",
+      "t": "Kapanışta, senedi ödediysen veya sahte tarih eklendiyse Menfi Tespit davası."
+    },
+    {
+      "i": "s20",
+      "t": "5 günü kaçırdıysan bile genel mahkemede Menfi Tespit davası açarak borçlu olmadığını ispatlayıp parayı geri alabilirsin."
+    },
+    {
+      "i": "s21",
+      "t": "Süreç takvimi çok sıkıdır: Tebliğden itibaren 5 gün içinde doğrudan İcra Hukuk Mahkemesi’ne geçici durdurma talepli itiraz dilekçesi verildiğinde takip durur ve imza kriminal incelemeye gider."
+    },
+    {
+      "i": "s22",
+      "t": "Örnek No 10 sahte senet icrasında 5 gün içinde doğrudan İcra Hukuk Mahkemesi’ne itiraz etmeyi öğrendin; eğer gelen icra ödeme emri senet değil de Örnek No 7 ilamsız icra ise prosedür tamamen farklıdır ve 7 gün içinde icra dairesine verilir."
+    },
+    {
+      "i": "s23",
+      "t": "Ekrandaki videoda normal icra itirazını gösteriyorum, oradan devam et."
+    }
+  ],
+  "hook": "Kapına Örnek No 10 yazan bir senet veya çek icrası geldiyse yapılan en ölümcül hata, normal icra sanıp icra dairesine dilekçe vermektir. İcra dairesine verilen dilekçe geçersiz sayılır ve 5 gün dolduğu saniye haciz başlar; sahte senedi doğru yerde durdurma yoluna hemen geçelim.",
+  "titleShort": "Kapına Örnek No 10 yazan bir senet"
+}

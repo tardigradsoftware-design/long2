@@ -1,0 +1,109 @@
+{
+  "id": "VID_094",
+  "endScreenId": "VID_093",
+  "text": "Engelli sağlık kurulu raporun yüzde 40 veya yüzde 90 sınırının hemen altında kaldıysa bu karar son söz değildir. Rapor e-Nabız’a düştüğü gün 30 günlük itiraz sayacı başlar; ayrıca 60 yaş artı yüzde 10 kuralını kontrol etmeyenler ciddi puan kaybediyor. İlk kural, 30 günlük itiraz süresini kaçırma. Raporun e-Nabız’a yüklendiği ve sana tebliğ edildiği tarihten itibaren 30 gün içinde itiraz etme hakkın vardır. Rapor çıktını ve kimliğini yanına alıp yaşadığın ildeki İl Sağlık Müdürlüğü’ne bizzat başvur. İkinci kritik nokta, itiraz dilekçesini verip ikinci hastaneye sevk al. İl Sağlık Müdürlüğü’nde Engelli Sağlık Kurulu Raporuna İtiraz Formu’nu doldur; müdürlük seni ilk raporu veren hastaneden farklı, en yakın yetkili başka bir devlet hastanesine resmi yazıyla sevk eder. Hastane sekreterliği sana heyet kararı çıktı, oran değişmez, yeniden uğraşma derse vereceğin net cevap şu: Rapor tebliğinden itibaren 30 gün içinde İl Sağlık Müdürlüğü üzerinden yasal itiraz ve Hakem Hastane hakkımı kullanıyorum. Şimdi ikinci hastane ve Hakem Hastane kuralına geçiyoruz. Üçüncü hamle, ikinci hastane ve Hakem Hastane kuralını bil. Sevk edildiğin ikinci hastanenin belirlediği engel oranı ilk raporla birebir aynı çıkarsa rapor kesinleşir. Ancak oran farklı çıkarsa sistem seni bu kez nihai kararı verecek olan Hakem Hastane’ye sevk eder ve hakem hastanenin belirlediği oran kesin hüküm taşır. Senin veya bir yakınının engelli sağlık kurulu rapor oranı itiraz sonrası Hakem Hastane’de yükseldi mi? Kaç puandan kaça çıktığını aşağıya yaz. Dördüncü detay, Balthazard formülü ve 60 yaş artı yüzde 10 kuralını kontrol et. Heyete girerken tek bir branşa değil mevcut tüm kronik rahatsızlıkların için ilgili tüm polikliniklere ayrı ayrı muayene ol ve epikrizlerini doktora mutlaka göster; ayrıca 60 yaş üstü bireylerde Balthazard hesaplamasına otomatik olarak yüzde 10 ek puan ilave edildiğini kontrol et. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. 30 gün süresi ve Hakem Hastane sürecini unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin. Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol. Rapor kesinleştikten sonra ileride yeni bir rahatsızlık çıkarsa tekrar başvuru için 30 gün engeli var mı? Son hamle, yeni hastalık çıkarsa süre sınırı yoktur. Rapor kesinleştikten sonra ileride yeni bir rahatsızlık veya ilerleme ortaya çıkarsa, yeni doktor tanılarıyla 30 gün kuralına takılmadan her zaman yeniden sağlık kuruluna başvurabilirsin. Süreç takvimi şöyledir: 30 gün içinde yapılan İl Sağlık Müdürlüğü başvurusuyla sevk genellikle 15 ila 30 gün içinde açılır ve Hakem Hastane’nin verdiği yeni oran kesinleşir. Düşük çıkan engelli sağlık kurulu raporuna 30 günde itiraz edip hakem hastaneye gitmeyi öğrendin; raporun Tam Bağımlı veya ÖKGV ibaresiyle güncellendiğinde ailenin her ay düzenli Evde Bakım Yardımı alma hakkı doğar. Ekrandaki videoda evde bakım maaşı başvurusunu adım adım anlattım, oradan devam et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Engelli sağlık kurulu raporun yüzde 40 veya yüzde 90 sınırının hemen altında kaldıysa bu karar son söz değildir."
+    },
+    {
+      "i": "s2",
+      "t": "Rapor e-Nabız’a düştüğü gün 30 günlük itiraz sayacı başlar; ayrıca 60 yaş artı yüzde 10 kuralını kontrol etmeyenler ciddi puan kaybediyor."
+    },
+    {
+      "i": "s3",
+      "t": "İlk kural, 30 günlük itiraz süresini kaçırma."
+    },
+    {
+      "i": "s4",
+      "t": "Raporun e-Nabız’a yüklendiği ve sana tebliğ edildiği tarihten itibaren 30 gün içinde itiraz etme hakkın vardır."
+    },
+    {
+      "i": "s5",
+      "t": "Rapor çıktını ve kimliğini yanına alıp yaşadığın ildeki İl Sağlık Müdürlüğü’ne bizzat başvur."
+    },
+    {
+      "i": "s6",
+      "t": "İkinci kritik nokta, itiraz dilekçesini verip ikinci hastaneye sevk al."
+    },
+    {
+      "i": "s7",
+      "t": "İl Sağlık Müdürlüğü’nde Engelli Sağlık Kurulu Raporuna İtiraz Formu’nu doldur; müdürlük seni ilk raporu veren hastaneden farklı, en yakın yetkili başka bir devlet hastanesine resmi yazıyla sevk eder."
+    },
+    {
+      "i": "s8",
+      "t": "Hastane sekreterliği sana heyet kararı çıktı, oran değişmez, yeniden uğraşma derse vereceğin net cevap şu: Rapor tebliğinden itibaren 30 gün içinde İl Sağlık Müdürlüğü üzerinden yasal itiraz ve Hakem Hastane hakkımı kullanıyorum."
+    },
+    {
+      "i": "s9",
+      "t": "Şimdi ikinci hastane ve Hakem Hastane kuralına geçiyoruz."
+    },
+    {
+      "i": "s10",
+      "t": "Üçüncü hamle, ikinci hastane ve Hakem Hastane kuralını bil."
+    },
+    {
+      "i": "s11",
+      "t": "Sevk edildiğin ikinci hastanenin belirlediği engel oranı ilk raporla birebir aynı çıkarsa rapor kesinleşir."
+    },
+    {
+      "i": "s12",
+      "t": "Ancak oran farklı çıkarsa sistem seni bu kez nihai kararı verecek olan Hakem Hastane’ye sevk eder ve hakem hastanenin belirlediği oran kesin hüküm taşır."
+    },
+    {
+      "i": "s13",
+      "t": "Senin veya bir yakınının engelli sağlık kurulu rapor oranı itiraz sonrası Hakem Hastane’de yükseldi mi?"
+    },
+    {
+      "i": "s14",
+      "t": "Kaç puandan kaça çıktığını aşağıya yaz."
+    },
+    {
+      "i": "s15",
+      "t": "Dördüncü detay, Balthazard formülü ve 60 yaş artı yüzde 10 kuralını kontrol et."
+    },
+    {
+      "i": "s16",
+      "t": "Heyete girerken tek bir branşa değil mevcut tüm kronik rahatsızlıkların için ilgili tüm polikliniklere ayrı ayrı muayene ol ve epikrizlerini doktora mutlaka göster; ayrıca 60 yaş üstü bireylerde Balthazard hesaplamasına otomatik olarak yüzde 10 ek puan ilave edildiğini kontrol et."
+    },
+    {
+      "i": "s17",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s18",
+      "t": "30 gün süresi ve Hakem Hastane sürecini unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s19",
+      "t": "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol."
+    },
+    {
+      "i": "s20",
+      "t": "Rapor kesinleştikten sonra ileride yeni bir rahatsızlık çıkarsa tekrar başvuru için 30 gün engeli var mı?"
+    },
+    {
+      "i": "s21",
+      "t": "Son hamle, yeni hastalık çıkarsa süre sınırı yoktur."
+    },
+    {
+      "i": "s22",
+      "t": "Rapor kesinleştikten sonra ileride yeni bir rahatsızlık veya ilerleme ortaya çıkarsa, yeni doktor tanılarıyla 30 gün kuralına takılmadan her zaman yeniden sağlık kuruluna başvurabilirsin."
+    },
+    {
+      "i": "s23",
+      "t": "Süreç takvimi şöyledir: 30 gün içinde yapılan İl Sağlık Müdürlüğü başvurusuyla sevk genellikle 15 ila 30 gün içinde açılır ve Hakem Hastane’nin verdiği yeni oran kesinleşir."
+    },
+    {
+      "i": "s24",
+      "t": "Düşük çıkan engelli sağlık kurulu raporuna 30 günde itiraz edip hakem hastaneye gitmeyi öğrendin; raporun Tam Bağımlı veya ÖKGV ibaresiyle güncellendiğinde ailenin her ay düzenli Evde Bakım Yardımı alma hakkı doğar."
+    },
+    {
+      "i": "s25",
+      "t": "Ekrandaki videoda evde bakım maaşı başvurusunu adım adım anlattım, oradan devam et."
+    }
+  ],
+  "hook": "Engelli sağlık kurulu raporun yüzde 40 veya yüzde 90 sınırının hemen altında kaldıysa bu karar son söz değildir. Rapor e-Nabız’a düştüğü gün 30 günlük itiraz sayacı başlar; ayrıca 60 yaş artı yüzde 10 kuralını kontrol etmeyenler ciddi puan kaybediyor.",
+  "titleShort": "Engelli sağlık kurulu raporun yüzde 40 veya"
+}

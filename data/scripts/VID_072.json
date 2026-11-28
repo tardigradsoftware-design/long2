@@ -1,0 +1,109 @@
+{
+  "id": "VID_072",
+  "endScreenId": "VID_001",
+  "text": "Doktor raporu aldığında işverenin maaşından kestiği günlerin ücretini SGK sana rapor parası olarak nakit öder. Ama çoğu çalışan paranın otomatik yatacağını sanıp bekler; oysa işveren onayı yapılmadan SGK tek kuruş ödeme çıkarmaz ve yatan para PTT’de unutulursa geri döner. İlk aşamada, iki gün kuralını ve ödeme oranını bilmek. Normal hastalık raporlarında SGK ödemesi üçüncü günden itibaren başlar; yani 1 veya 2 günlük raporlara SGK ödeme yapmaz. Ancak iş kazası, meslek hastalığı ve doğum raporlarında ilk günden itibaren ödeme yapılır. Raporlu olduğun günler için ayakta tedavide günlük brüt kazancının üçte ikisi, yatarak tedavide ise yarısı ödenir; bunun için son bir yılda en az 90 gün primin yatmış olmalıdır. Ardından, doktorun raporu e-Rapor sistemine işlediğinden emin ol. Hastaneden çıkarken raporunun e-Rapor olarak SGK’ya düştüğünü e-Nabız Raporlarım sekmesinden kontrol et ve rapor bitiş tarihini işyerinin muhasebe birimine hemen bildir. İşyeri muhasebesi sana biz senin raporunu sisteme girdik, SGK’nın yatırmasını bekleyeceksin derse güvenip bekleme; e-Devlet’te işveren onayı görünmediği sürece ödeme çıkmaz. Şimdi işveren onayını nasıl takip edeceğine geçiyoruz. Hemen peşinden, işveren onayını takip et. Raporun bittikten sonra işverenin SGK sisteminden Çalışmadı onayı vermesi şarttır; bu onay yapılmazsa SGK ödeme çıkarmaz. Senin de daha önce doktor rapor paran aylarca PTT’de beklediği veya işveren onayı yapılmadığı için geciktiği oldu mu? Kaç günde yatmıştı, aşağıya yaz. Kritik kontrol, e-Devlet’ten kendi IBAN’ını tanımla. e-Devlet arama çubuğuna Şahıs Ödemeleri Banka Hesabı Tanımlama yaz, Yeni Hesap Ekle butonuna bas ve kendi adına açılmış vadesiz IBAN’ını kaydet. Böylece para PTT’de beklemeden doğrudan hesabına yatar. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. 2 gün kuralını ve IBAN tanımlama ekranını unutmamak için ekrandaki rapor parası kartının ekran görüntüsünü alabilirsin. Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol. 15 gün geçtiği halde e-Devlet ekranında rapor paran hala görünmüyorsa hangi hattı arayıp sorgulatacaksın? Ve son olarak, yatan tutarı ve tarihi e-Devlet’ten izle. Arama çubuğuna 4A İşgöremezlik Ödemesi Görme yaz, onay durumunu ve hesabına yatacak net rakamı anında gör; 15 gün geçtiği halde ödeme görünmüyorsa ALO 170’i arayıp işveren onayını sorgulat. Süreç takvimi düzenlidir: İşveren raporu onaylayıp e-Devlet’ten IBAN’ını tanımladıktan sonra rapor paran genellikle 7 ila 15 gün içinde doğrudan banka hesabına yatırılır. Doktor istirahat raporunun parasını PTT’de bekletmeden doğrudan banka hesabına almayı öğrendin; aynı SGK şahıs ödemeleri ve Takasbank ekranında adına birikmiş başka unutulmuş ödemelerin de olabilir. Ekrandaki videoda e-Devlet’teki tüm unutulmuş paralarını tarama yolunu gösteriyorum, hemen kontrol et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Doktor raporu aldığında işverenin maaşından kestiği günlerin ücretini SGK sana rapor parası olarak nakit öder."
+    },
+    {
+      "i": "s2",
+      "t": "Ama çoğu çalışan paranın otomatik yatacağını sanıp bekler; oysa işveren onayı yapılmadan SGK tek kuruş ödeme çıkarmaz ve yatan para PTT’de unutulursa geri döner."
+    },
+    {
+      "i": "s3",
+      "t": "İlk aşamada, iki gün kuralını ve ödeme oranını bilmek."
+    },
+    {
+      "i": "s4",
+      "t": "Normal hastalık raporlarında SGK ödemesi üçüncü günden itibaren başlar; yani 1 veya 2 günlük raporlara SGK ödeme yapmaz."
+    },
+    {
+      "i": "s5",
+      "t": "Ancak iş kazası, meslek hastalığı ve doğum raporlarında ilk günden itibaren ödeme yapılır."
+    },
+    {
+      "i": "s6",
+      "t": "Raporlu olduğun günler için ayakta tedavide günlük brüt kazancının üçte ikisi, yatarak tedavide ise yarısı ödenir; bunun için son bir yılda en az 90 gün primin yatmış olmalıdır."
+    },
+    {
+      "i": "s7",
+      "t": "Ardından, doktorun raporu e-Rapor sistemine işlediğinden emin ol."
+    },
+    {
+      "i": "s8",
+      "t": "Hastaneden çıkarken raporunun e-Rapor olarak SGK’ya düştüğünü e-Nabız Raporlarım sekmesinden kontrol et ve rapor bitiş tarihini işyerinin muhasebe birimine hemen bildir."
+    },
+    {
+      "i": "s9",
+      "t": "İşyeri muhasebesi sana biz senin raporunu sisteme girdik, SGK’nın yatırmasını bekleyeceksin derse güvenip bekleme; e-Devlet’te işveren onayı görünmediği sürece ödeme çıkmaz."
+    },
+    {
+      "i": "s10",
+      "t": "Şimdi işveren onayını nasıl takip edeceğine geçiyoruz."
+    },
+    {
+      "i": "s11",
+      "t": "Hemen peşinden, işveren onayını takip et."
+    },
+    {
+      "i": "s12",
+      "t": "Raporun bittikten sonra işverenin SGK sisteminden Çalışmadı onayı vermesi şarttır; bu onay yapılmazsa SGK ödeme çıkarmaz."
+    },
+    {
+      "i": "s13",
+      "t": "Senin de daha önce doktor rapor paran aylarca PTT’de beklediği veya işveren onayı yapılmadığı için geciktiği oldu mu?"
+    },
+    {
+      "i": "s14",
+      "t": "Kaç günde yatmıştı, aşağıya yaz."
+    },
+    {
+      "i": "s15",
+      "t": "Kritik kontrol, e-Devlet’ten kendi IBAN’ını tanımla. e-Devlet arama çubuğuna Şahıs Ödemeleri Banka Hesabı Tanımlama yaz, Yeni Hesap Ekle butonuna bas ve kendi adına açılmış vadesiz IBAN’ını kaydet."
+    },
+    {
+      "i": "s16",
+      "t": "Böylece para PTT’de beklemeden doğrudan hesabına yatar."
+    },
+    {
+      "i": "s17",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s18",
+      "t": "2 gün kuralını ve IBAN tanımlama ekranını unutmamak için ekrandaki rapor parası kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s19",
+      "t": "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol."
+    },
+    {
+      "i": "s20",
+      "t": "15 gün geçtiği halde e-Devlet ekranında rapor paran hala görünmüyorsa hangi hattı arayıp sorgulatacaksın?"
+    },
+    {
+      "i": "s21",
+      "t": "Ve son olarak, yatan tutarı ve tarihi e-Devlet’ten izle."
+    },
+    {
+      "i": "s22",
+      "t": "Arama çubuğuna 4A İşgöremezlik Ödemesi Görme yaz, onay durumunu ve hesabına yatacak net rakamı anında gör; 15 gün geçtiği halde ödeme görünmüyorsa ALO 170’i arayıp işveren onayını sorgulat."
+    },
+    {
+      "i": "s23",
+      "t": "Süreç takvimi düzenlidir: İşveren raporu onaylayıp e-Devlet’ten IBAN’ını tanımladıktan sonra rapor paran genellikle 7 ila 15 gün içinde doğrudan banka hesabına yatırılır."
+    },
+    {
+      "i": "s24",
+      "t": "Doktor istirahat raporunun parasını PTT’de bekletmeden doğrudan banka hesabına almayı öğrendin; aynı SGK şahıs ödemeleri ve Takasbank ekranında adına birikmiş başka unutulmuş ödemelerin de olabilir."
+    },
+    {
+      "i": "s25",
+      "t": "Ekrandaki videoda e-Devlet’teki tüm unutulmuş paralarını tarama yolunu gösteriyorum, hemen kontrol et."
+    }
+  ],
+  "hook": "Doktor raporu aldığında işverenin maaşından kestiği günlerin ücretini SGK sana rapor parası olarak nakit öder. Ama çoğu çalışan paranın otomatik yatacağını sanıp bekler; oysa işveren onayı yapılmadan SGK tek kuruş ödeme çıkarmaz ve yatan para PTT’de unutulursa geri döner.",
+  "titleShort": "Doktor raporu aldığında işverenin maaşından kestiği günlerin"
+}

@@ -1,0 +1,117 @@
+{
+  "id": "VID_061",
+  "endScreenId": "VID_060",
+  "text": "Yeni anne veya baba olduysan İş Kanunu madde 74 sana işverenin hiçbir bahaneyle engelleyemeyeceği ücretli izin ve nakit ödenek hakları tanır. Özellikle en çok ihlal edilen günlük süt izninde saati bizzat anne belirler ve kullandırılmazsa zamlı mesaiye dönüşür. İlk hamle, analık ve babalık izin sürelerini bilmek. Çalışan annenin doğumdan önce 8, doğumdan sonra 8 olmak üzere toplam 16 hafta ücretli analık izni vardır; çoğul gebelikte doğum öncesine 2 hafta eklenir. Doktor onayıyla doğuma 3 hafta kalana kadar çalışıp kalan 5 haftayı doğum sonrasına aktarabilirsin. Eşi doğum yapan özel sektör çalışanı babanın ise doğum gününden itibaren 5 gün ücretli babalık izni vardır. Hemen ardından, günlük süt izninde saati bizzat anne belirler. Bebek bir yaşına gelene kadar annenin her çalışma günü 1 buçuk saat ücretli süt izni vardır. Bu saati sabah geç gelerek, akşam erken çıkarak veya gün ortasında nasıl kullanacağına işveren değil anne karar verir. İşveren süt iznini kullandırmazsa Yargıtay kararlarına göre o saatlerin ücretini yüzde 50 zamlı fazla mesai olarak ödemek zorundadır. Yöneticin sana işler çok yoğun, süt iznini her gün kullanma, sadece bizim uygun gördüğümüz saatte çıkabilirsin derse vereceğin net cevap şu: İş Kanunu madde 74’e göre süt izninin saatini ve nasıl bölüneceğini bizzat anne belirler, kullandırılmayan süre yüzde 50 zamlı mesai sayılır. Şimdi 6 ay ücretsiz izin ve yarım çalışma hakkına geçiyoruz. Sıradaki hamle, 6 aya kadar ücretsiz izin veya İŞKUR yarım çalışma ödeneği. 16 haftalık izin bitince anne yazılı dilekçeyle 6 aya kadar ücretsiz izin alabilir ya da birinci doğumda 60, ikincide 120, üçüncüde 180 gün yarım gün çalışıp kalan maaşını İŞKUR’dan yarım çalışma ödeneği olarak alabilir. Senin veya eşinin işyerinde doğum, babalık ya da günlük süt izni konusunda zorluk çıkarıldığı oldu mu? Nasıl aştığınızı aşağıya yaz. Atlamaman gereken detay, İŞKUR yarım çalışma başvurusu. Analık raporu bittikten sonraki 30 gün içinde e-Devlet’te Doğum ve Evlat Edinme Sonrası Yarım Çalışma Ödeneği Başvurusu ekranından IBAN’ını girip başvur. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. Tüm izin sürelerini ve 30 gün İŞKUR kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin. Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol. 16 haftalık analık rapor paranın PTT’de beklemeden doğrudan hesabına yatması için son olarak ne yapmalısın? Son aşamada, analık rapor parasını hesabına bağla. 16 haftalık rapor parası SGK tarafından ödenir; e-Devlet Şahıs Ödemeleri Banka Hesabı Tanımlama ekranından IBAN’ını kaydet. Süreç takvimi nettir: Doğum sonrası 16 haftalık analık izni bittiği tarihten itibaren 30 gün içinde İŞKUR’a başvurduğunda yarım çalışma ödeneğin aylık olarak hesabına yatar. Doğum izni, babalık izni, süt izni ve İŞKUR yarım çalışma haklarını eksiksiz öğrendin; bebeğin kimliği çıktığı gün devletin tüm ailelere verdiği Doğum Yardımı ile SGK süt parasını da e-Devlet’ten 2 dakikada almayı unutma. Ekrandaki videoda iki nakit desteğin başvurusunu gösteriyorum, hemen oradan devam et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Yeni anne veya baba olduysan İş Kanunu madde 74 sana işverenin hiçbir bahaneyle engelleyemeyeceği ücretli izin ve nakit ödenek hakları tanır."
+    },
+    {
+      "i": "s2",
+      "t": "Özellikle en çok ihlal edilen günlük süt izninde saati bizzat anne belirler ve kullandırılmazsa zamlı mesaiye dönüşür."
+    },
+    {
+      "i": "s3",
+      "t": "İlk hamle, analık ve babalık izin sürelerini bilmek."
+    },
+    {
+      "i": "s4",
+      "t": "Çalışan annenin doğumdan önce 8, doğumdan sonra 8 olmak üzere toplam 16 hafta ücretli analık izni vardır; çoğul gebelikte doğum öncesine 2 hafta eklenir."
+    },
+    {
+      "i": "s5",
+      "t": "Doktor onayıyla doğuma 3 hafta kalana kadar çalışıp kalan 5 haftayı doğum sonrasına aktarabilirsin."
+    },
+    {
+      "i": "s6",
+      "t": "Eşi doğum yapan özel sektör çalışanı babanın ise doğum gününden itibaren 5 gün ücretli babalık izni vardır."
+    },
+    {
+      "i": "s7",
+      "t": "Hemen ardından, günlük süt izninde saati bizzat anne belirler."
+    },
+    {
+      "i": "s8",
+      "t": "Bebek bir yaşına gelene kadar annenin her çalışma günü 1 buçuk saat ücretli süt izni vardır."
+    },
+    {
+      "i": "s9",
+      "t": "Bu saati sabah geç gelerek, akşam erken çıkarak veya gün ortasında nasıl kullanacağına işveren değil anne karar verir."
+    },
+    {
+      "i": "s10",
+      "t": "İşveren süt iznini kullandırmazsa Yargıtay kararlarına göre o saatlerin ücretini yüzde 50 zamlı fazla mesai olarak ödemek zorundadır."
+    },
+    {
+      "i": "s11",
+      "t": "Yöneticin sana işler çok yoğun, süt iznini her gün kullanma, sadece bizim uygun gördüğümüz saatte çıkabilirsin derse vereceğin net cevap şu: İş Kanunu madde 74’e göre süt izninin saatini ve nasıl bölüneceğini bizzat anne belirler, kullandırılmayan süre yüzde 50 zamlı mesai sayılır."
+    },
+    {
+      "i": "s12",
+      "t": "Şimdi 6 ay ücretsiz izin ve yarım çalışma hakkına geçiyoruz."
+    },
+    {
+      "i": "s13",
+      "t": "Sıradaki hamle, 6 aya kadar ücretsiz izin veya İŞKUR yarım çalışma ödeneği."
+    },
+    {
+      "i": "s14",
+      "t": "16 haftalık izin bitince anne yazılı dilekçeyle 6 aya kadar ücretsiz izin alabilir ya da birinci doğumda 60, ikincide 120, üçüncüde 180 gün yarım gün çalışıp kalan maaşını İŞKUR’dan yarım çalışma ödeneği olarak alabilir."
+    },
+    {
+      "i": "s15",
+      "t": "Senin veya eşinin işyerinde doğum, babalık ya da günlük süt izni konusunda zorluk çıkarıldığı oldu mu?"
+    },
+    {
+      "i": "s16",
+      "t": "Nasıl aştığınızı aşağıya yaz."
+    },
+    {
+      "i": "s17",
+      "t": "Atlamaman gereken detay, İŞKUR yarım çalışma başvurusu."
+    },
+    {
+      "i": "s18",
+      "t": "Analık raporu bittikten sonraki 30 gün içinde e-Devlet’te Doğum ve Evlat Edinme Sonrası Yarım Çalışma Ödeneği Başvurusu ekranından IBAN’ını girip başvur."
+    },
+    {
+      "i": "s19",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s20",
+      "t": "Tüm izin sürelerini ve 30 gün İŞKUR kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s21",
+      "t": "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol."
+    },
+    {
+      "i": "s22",
+      "t": "16 haftalık analık rapor paranın PTT’de beklemeden doğrudan hesabına yatması için son olarak ne yapmalısın?"
+    },
+    {
+      "i": "s23",
+      "t": "Son aşamada, analık rapor parasını hesabına bağla."
+    },
+    {
+      "i": "s24",
+      "t": "16 haftalık rapor parası SGK tarafından ödenir; e-Devlet Şahıs Ödemeleri Banka Hesabı Tanımlama ekranından IBAN’ını kaydet."
+    },
+    {
+      "i": "s25",
+      "t": "Süreç takvimi nettir: Doğum sonrası 16 haftalık analık izni bittiği tarihten itibaren 30 gün içinde İŞKUR’a başvurduğunda yarım çalışma ödeneğin aylık olarak hesabına yatar."
+    },
+    {
+      "i": "s26",
+      "t": "Doğum izni, babalık izni, süt izni ve İŞKUR yarım çalışma haklarını eksiksiz öğrendin; bebeğin kimliği çıktığı gün devletin tüm ailelere verdiği Doğum Yardımı ile SGK süt parasını da e-Devlet’ten 2 dakikada almayı unutma."
+    },
+    {
+      "i": "s27",
+      "t": "Ekrandaki videoda iki nakit desteğin başvurusunu gösteriyorum, hemen oradan devam et."
+    }
+  ],
+  "hook": "Yeni anne veya baba olduysan İş Kanunu madde 74 sana işverenin hiçbir bahaneyle engelleyemeyeceği ücretli izin ve nakit ödenek hakları tanır. Özellikle en çok ihlal edilen günlük süt izninde saati bizzat anne belirler ve kullandırılmazsa zamlı mesaiye dönüşür.",
+  "titleShort": "Yeni anne veya baba olduysan İş Kanunu"
+}

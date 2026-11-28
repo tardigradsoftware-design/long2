@@ -1,0 +1,105 @@
+{
+  "id": "VID_123",
+  "endScreenId": "VID_071",
+  "text": "Düğün salonu, organizasyon şirketi veya fotoğrafçı iptal anında 'sözleşmede iade yok yazıyor, kaporan yandı' diyorsa hemen vazgeçme. İşletme o günü başkasına satamayıp somut zarar ettiğini ispatlayamazsa kaporanı geri vermek zorundadır. Başlangıçta, 'kapora yanar' maddesinin hukuken geçersiz olduğunu bil. 6502 sayılı Tüketici Kanunu’na göre tüketiciyle pazarlık edilmeden matbu sözleşmeye yazılan 'iptal halinde kapora iade edilmez' maddesi haksız şarttır. Türk Borçlar Kanunu madde 177 gereği verilen ön ödeme bağlanma parasıdır; işletme iptal nedeniyle gerçekten zarara uğradığını örneğin o tarihi başkasına satamadığını ispatlayamazsa paranın tamamını iade etmek zorundadır. Devamında, iptali mümkün olan en erken tarihte yazılı bildir. Düğün tarihine aylar varken iptal ediyorsan işletmeye noterden, iadeli taahhütlü postayla veya resmi e-postadan yazılı fesih bildirimi yap ki o günü başkasına kiralama şansı olduğunu kanıtla. Düğün salonu veya fotoğrafçı sana sözleşmede kapora iade edilmez yazıyor, iptal edersen tüm paran yanar derse vereceğin net cevap şu: Türk Borçlar Kanunu madde 177 gereği o tarihi başkasına satamayıp somut zarar ettiğinizi ispatlamadan kaporamı yakamazsınız, yazılı iade talebimi teslim alın. Şimdi düğün günü kusurlu hizmet kanıtına geçiyoruz. Bundan sonra, düğün günü kusurlu hizmet varsa anında kanıtla. Yemekler soğuk çıktıysa, salon klimaları çalışmadıysa, vaat edilen video teslim edilmediyse o an fotoğraf, video ve misafir tanıklığı topla. Senin veya bir yakınının düğün salonu, organizasyon ya da fotoğrafçıya verdiği kapora iade edilmeyip yakılmaya çalışıldı mı? Geri alabildiniz mi, aşağıya yaz. Unutmaman gereken nokta, ödeme dekontlarını ve sözleşmeyi dosyala. Elden para verme; IBAN’a gönderirken açıklamaya mutlaka tarih ve düğün organizasyon ön ödemesi yaz. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. TBK 177 bağlanma parası ve dekont kurallarını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin. Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol. Salon veya fotoğrafçı kaporanı iade etmeyi reddederse tutara göre hangi iki yoldan paranı faiziyle alacaksın? Kapanışta, e-Devlet TÜBİS veya tüketici arabuluculuğu. İşletme kaporanı veya kusurlu hizmet indirimi bedelini ödemezse tutar sınırına göre e-Devlet Tüketici Hakem Heyeti’ne veya zorunlu tüketici arabuluculuğuna başvurup paranı yasal faiziyle geri alırsın. Süreç takvimi nettir: Erken yazılı iptal ve ödeme dekontlarıyla yapılan e-Devlet TÜBİS veya arabuluculuk başvurusu ortalama 2 ila 4 ay içinde haksız tutulan kaporayı faiziyle geri aldırır. Düğün salonu, organizasyon ve fotoğrafçı sözleşmelerinde 'kapora yanar' maddesinin geçersizliğini ve paranı geri almayı öğrendin; yüksek tutarlı hizmet sözleşmelerine kalemi değdirmeden önce gizli cezai şartları baştan ayıklaman çok daha güvenlidir. Ekrandaki videoda her sözleşmedeki 5 tuzağı anlattım, hemen izle.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Düğün salonu, organizasyon şirketi veya fotoğrafçı iptal anında 'sözleşmede iade yok yazıyor, kaporan yandı' diyorsa hemen vazgeçme."
+    },
+    {
+      "i": "s2",
+      "t": "İşletme o günü başkasına satamayıp somut zarar ettiğini ispatlayamazsa kaporanı geri vermek zorundadır."
+    },
+    {
+      "i": "s3",
+      "t": "Başlangıçta, 'kapora yanar' maddesinin hukuken geçersiz olduğunu bil."
+    },
+    {
+      "i": "s4",
+      "t": "6502 sayılı Tüketici Kanunu’na göre tüketiciyle pazarlık edilmeden matbu sözleşmeye yazılan 'iptal halinde kapora iade edilmez' maddesi haksız şarttır."
+    },
+    {
+      "i": "s5",
+      "t": "Türk Borçlar Kanunu madde 177 gereği verilen ön ödeme bağlanma parasıdır; işletme iptal nedeniyle gerçekten zarara uğradığını örneğin o tarihi başkasına satamadığını ispatlayamazsa paranın tamamını iade etmek zorundadır."
+    },
+    {
+      "i": "s6",
+      "t": "Devamında, iptali mümkün olan en erken tarihte yazılı bildir."
+    },
+    {
+      "i": "s7",
+      "t": "Düğün tarihine aylar varken iptal ediyorsan işletmeye noterden, iadeli taahhütlü postayla veya resmi e-postadan yazılı fesih bildirimi yap ki o günü başkasına kiralama şansı olduğunu kanıtla."
+    },
+    {
+      "i": "s8",
+      "t": "Düğün salonu veya fotoğrafçı sana sözleşmede kapora iade edilmez yazıyor, iptal edersen tüm paran yanar derse vereceğin net cevap şu: Türk Borçlar Kanunu madde 177 gereği o tarihi başkasına satamayıp somut zarar ettiğinizi ispatlamadan kaporamı yakamazsınız, yazılı iade talebimi teslim alın."
+    },
+    {
+      "i": "s9",
+      "t": "Şimdi düğün günü kusurlu hizmet kanıtına geçiyoruz."
+    },
+    {
+      "i": "s10",
+      "t": "Bundan sonra, düğün günü kusurlu hizmet varsa anında kanıtla."
+    },
+    {
+      "i": "s11",
+      "t": "Yemekler soğuk çıktıysa, salon klimaları çalışmadıysa, vaat edilen video teslim edilmediyse o an fotoğraf, video ve misafir tanıklığı topla."
+    },
+    {
+      "i": "s12",
+      "t": "Senin veya bir yakınının düğün salonu, organizasyon ya da fotoğrafçıya verdiği kapora iade edilmeyip yakılmaya çalışıldı mı?"
+    },
+    {
+      "i": "s13",
+      "t": "Geri alabildiniz mi, aşağıya yaz."
+    },
+    {
+      "i": "s14",
+      "t": "Unutmaman gereken nokta, ödeme dekontlarını ve sözleşmeyi dosyala."
+    },
+    {
+      "i": "s15",
+      "t": "Elden para verme; IBAN’a gönderirken açıklamaya mutlaka tarih ve düğün organizasyon ön ödemesi yaz."
+    },
+    {
+      "i": "s16",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s17",
+      "t": "TBK 177 bağlanma parası ve dekont kurallarını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s18",
+      "t": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol."
+    },
+    {
+      "i": "s19",
+      "t": "Salon veya fotoğrafçı kaporanı iade etmeyi reddederse tutara göre hangi iki yoldan paranı faiziyle alacaksın?"
+    },
+    {
+      "i": "s20",
+      "t": "Kapanışta, e-Devlet TÜBİS veya tüketici arabuluculuğu."
+    },
+    {
+      "i": "s21",
+      "t": "İşletme kaporanı veya kusurlu hizmet indirimi bedelini ödemezse tutar sınırına göre e-Devlet Tüketici Hakem Heyeti’ne veya zorunlu tüketici arabuluculuğuna başvurup paranı yasal faiziyle geri alırsın."
+    },
+    {
+      "i": "s22",
+      "t": "Süreç takvimi nettir: Erken yazılı iptal ve ödeme dekontlarıyla yapılan e-Devlet TÜBİS veya arabuluculuk başvurusu ortalama 2 ila 4 ay içinde haksız tutulan kaporayı faiziyle geri aldırır."
+    },
+    {
+      "i": "s23",
+      "t": "Düğün salonu, organizasyon ve fotoğrafçı sözleşmelerinde 'kapora yanar' maddesinin geçersizliğini ve paranı geri almayı öğrendin; yüksek tutarlı hizmet sözleşmelerine kalemi değdirmeden önce gizli cezai şartları baştan ayıklaman çok daha güvenlidir."
+    },
+    {
+      "i": "s24",
+      "t": "Ekrandaki videoda her sözleşmedeki 5 tuzağı anlattım, hemen izle."
+    }
+  ],
+  "hook": "Düğün salonu, organizasyon şirketi veya fotoğrafçı iptal anında 'sözleşmede iade yok yazıyor, kaporan yandı' diyorsa hemen vazgeçme. İşletme o günü başkasına satamayıp somut zarar ettiğini ispatlayamazsa kaporanı geri vermek zorundadır.",
+  "titleShort": "Düğün salonu, organizasyon şirketi veya fotoğrafçı iptal"
+}

@@ -1,0 +1,101 @@
+{
+  "id": "VID_075",
+  "endScreenId": "VID_026",
+  "text": "Eski adresinde muhtara bırakılan tek bir mahkeme veya icra tebligatı yüzünden itiraz süreni kaçırıp bir sabah hesaplarına bloke geldiğini görebilirsin. Tüm resmi evrakları cebine ücretsiz SMS düşüren PTT UETS sistemini kuralım; ama SMS ayarını açmazsan 5 gün kuralı tam tersine aleyhine işler. Başlangıçta, e-Devlet’ten UETS başvuru ekranına girmek. e-Devlet’e giriş yap, arama çubuğuna PTT Ulusal Elektronik Tebligat Sistemi yaz, çıkan hizmette Uygulamaya Git butonuna bas. Devamında, ücretsiz bireysel elektronik tebligat adresi açmak. Açılan PTT UETS ekranında Bireysel Başvuru sekmesine tıkla, e-Devlet’ten çekilen kimlik ve adres bilgilerini doğrula, kullanıcı sözleşmesini onaylayıp kişisel UETS adresini tamamen ücretsiz oluştur. Birçok kişi UETS sadece avukatlar ve şirketler içindir sanıp bu ücretsiz ekranı hiç açmıyor; oysa bireysel açmadığında muhtara bırakılan tek bir tebligat yüzünden haberin olmadan icra ve dava sürelerini kaçırabilirsin. Şimdi en kritik adım olan SMS bildirimini açmaya geçiyoruz. Bundan sonra, SMS ve e-posta bildirimlerini mutlaka aktif etmek. Sistemi kurup bırakmak yetmez; sağ üstten Hesap Ayarları ve Bildirim Tercihleri menüsüne gir. Cep telefonu numaranı ve aktif e-posta adresini tek kullanımlık kodla doğrula, ardından Yeni tebligat geldiğinde ücretsiz SMS ve e-posta gönder kutucuklarının ikisini de mutlaka açıp kaydet. Sen daha önce ücretsiz PTT UETS elektronik tebligat adresini açtın mı? Hiç haberin olmadan muhtara bırakılan bir tebligat yüzünden süre kaçırdığın oldu mu, aşağıya yaz. Unutmaman gereken nokta, hayati beş gün kuralını kesinlikle unutma. Tebligat Kanunu’na göre UETS hesabına düşen bir resmi evrakı sen sisteme girip açmasan bile, hesabına ulaştığı günü izleyen beşinci günün sonunda hukuken okunmuş ve tebliğ edilmiş sayılır. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. UETS kurulumu ve 5 gün kuralını unutmamak için ekrandaki kontrol kartının ekran görüntüsünü alabilirsin. Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol. Cebine UETS SMS’i düştüğü gün itiraz sürelerini yakmamak için hemen ne yapmalısın? Kapanışta, SMS geldiği gün evrakı indir. Telefonuna PTT UETS bildirimi geldiği gün e-Devlet’ten hesabına girip PDF evrakı indir ki 7 günlük icra veya 15 günlük ceza itiraz süreni tek gün kaybetmeden kullanabilesin. Kurulum 2 dakikada tamamlanır: SMS bildirimi aktif olduğu günden itibaren adına kesilen her resmi tebligat anında cebine düşer ve 5 gün kuralıyla hiçbir itiraz süresini kaçırmazsın. Ücretsiz PTT UETS sistemiyle tüm resmi tebligatları anında SMS olarak almayı kurdun; peki bir gün cebine haksız bir icra ödeme emri SMS’i düşerse ilk 7 günde ne yapacağını şimdiden bilmen şart. Ekrandaki videoda haksız icrayı tek dilekçeyle durdurma yolunu gösteriyorum, hemen oradan devam et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Eski adresinde muhtara bırakılan tek bir mahkeme veya icra tebligatı yüzünden itiraz süreni kaçırıp bir sabah hesaplarına bloke geldiğini görebilirsin."
+    },
+    {
+      "i": "s2",
+      "t": "Tüm resmi evrakları cebine ücretsiz SMS düşüren PTT UETS sistemini kuralım; ama SMS ayarını açmazsan 5 gün kuralı tam tersine aleyhine işler."
+    },
+    {
+      "i": "s3",
+      "t": "Başlangıçta, e-Devlet’ten UETS başvuru ekranına girmek. e-Devlet’e giriş yap, arama çubuğuna PTT Ulusal Elektronik Tebligat Sistemi yaz, çıkan hizmette Uygulamaya Git butonuna bas."
+    },
+    {
+      "i": "s4",
+      "t": "Devamında, ücretsiz bireysel elektronik tebligat adresi açmak."
+    },
+    {
+      "i": "s5",
+      "t": "Açılan PTT UETS ekranında Bireysel Başvuru sekmesine tıkla, e-Devlet’ten çekilen kimlik ve adres bilgilerini doğrula, kullanıcı sözleşmesini onaylayıp kişisel UETS adresini tamamen ücretsiz oluştur."
+    },
+    {
+      "i": "s6",
+      "t": "Birçok kişi UETS sadece avukatlar ve şirketler içindir sanıp bu ücretsiz ekranı hiç açmıyor; oysa bireysel açmadığında muhtara bırakılan tek bir tebligat yüzünden haberin olmadan icra ve dava sürelerini kaçırabilirsin."
+    },
+    {
+      "i": "s7",
+      "t": "Şimdi en kritik adım olan SMS bildirimini açmaya geçiyoruz."
+    },
+    {
+      "i": "s8",
+      "t": "Bundan sonra, SMS ve e-posta bildirimlerini mutlaka aktif etmek."
+    },
+    {
+      "i": "s9",
+      "t": "Sistemi kurup bırakmak yetmez; sağ üstten Hesap Ayarları ve Bildirim Tercihleri menüsüne gir."
+    },
+    {
+      "i": "s10",
+      "t": "Cep telefonu numaranı ve aktif e-posta adresini tek kullanımlık kodla doğrula, ardından Yeni tebligat geldiğinde ücretsiz SMS ve e-posta gönder kutucuklarının ikisini de mutlaka açıp kaydet."
+    },
+    {
+      "i": "s11",
+      "t": "Sen daha önce ücretsiz PTT UETS elektronik tebligat adresini açtın mı?"
+    },
+    {
+      "i": "s12",
+      "t": "Hiç haberin olmadan muhtara bırakılan bir tebligat yüzünden süre kaçırdığın oldu mu, aşağıya yaz."
+    },
+    {
+      "i": "s13",
+      "t": "Unutmaman gereken nokta, hayati beş gün kuralını kesinlikle unutma."
+    },
+    {
+      "i": "s14",
+      "t": "Tebligat Kanunu’na göre UETS hesabına düşen bir resmi evrakı sen sisteme girip açmasan bile, hesabına ulaştığı günü izleyen beşinci günün sonunda hukuken okunmuş ve tebliğ edilmiş sayılır."
+    },
+    {
+      "i": "s15",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s16",
+      "t": "UETS kurulumu ve 5 gün kuralını unutmamak için ekrandaki kontrol kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s17",
+      "t": "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol."
+    },
+    {
+      "i": "s18",
+      "t": "Cebine UETS SMS’i düştüğü gün itiraz sürelerini yakmamak için hemen ne yapmalısın?"
+    },
+    {
+      "i": "s19",
+      "t": "Kapanışta, SMS geldiği gün evrakı indir."
+    },
+    {
+      "i": "s20",
+      "t": "Telefonuna PTT UETS bildirimi geldiği gün e-Devlet’ten hesabına girip PDF evrakı indir ki 7 günlük icra veya 15 günlük ceza itiraz süreni tek gün kaybetmeden kullanabilesin."
+    },
+    {
+      "i": "s21",
+      "t": "Kurulum 2 dakikada tamamlanır: SMS bildirimi aktif olduğu günden itibaren adına kesilen her resmi tebligat anında cebine düşer ve 5 gün kuralıyla hiçbir itiraz süresini kaçırmazsın."
+    },
+    {
+      "i": "s22",
+      "t": "Ücretsiz PTT UETS sistemiyle tüm resmi tebligatları anında SMS olarak almayı kurdun; peki bir gün cebine haksız bir icra ödeme emri SMS’i düşerse ilk 7 günde ne yapacağını şimdiden bilmen şart."
+    },
+    {
+      "i": "s23",
+      "t": "Ekrandaki videoda haksız icrayı tek dilekçeyle durdurma yolunu gösteriyorum, hemen oradan devam et."
+    }
+  ],
+  "hook": "Eski adresinde muhtara bırakılan tek bir mahkeme veya icra tebligatı yüzünden itiraz süreni kaçırıp bir sabah hesaplarına bloke geldiğini görebilirsin. Tüm resmi evrakları cebine ücretsiz SMS düşüren PTT UETS sistemini kuralım; ama SMS ayarını açmazsan 5 gün kuralı tam tersine aleyhine işler.",
+  "titleShort": "Eski adresinde muhtara bırakılan tek bir mahkeme"
+}

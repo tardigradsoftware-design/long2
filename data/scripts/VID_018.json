@@ -1,0 +1,101 @@
+{
+  "id": "VID_018",
+  "endScreenId": "VID_010",
+  "text": "Sızdırılan kimlik bilgilerinle haberin olmadan adına açılan tek bir telefon hattı, seni bir sabah dolandırıcılık ya da yasa dışı bahis dosyasında şüpheli yapabilir. Üstelik tanımadığın hattı sadece bayiden kapattırmak yetmez; kendini geçmiş suçlamalardan aklayacak hukuki hamleyi de yapman şart. İlk aşamada, e-Devlet’ten tüm mobil hatlarını listelemek. e-Devlet’e giriş yap, arama çubuğuna Mobil Hat Sorgulama yaz ve Bilgi Teknolojileri ve İletişim Kurumu yani BTK hizmetine tıkla. Türkiye’deki tüm GSM operatörlerinde T.C. kimlik numarana kayıtlı aktif faturalı ve faturasız hatlar tek ekranda listelenir. Ardından, sabit hat ve internet aboneliklerini de kontrol etmek. Arama çubuğuna Sabit Hat Sorgulama yazarak bilgin dışında açılmış ev telefonu veya internet aboneliği olup olmadığına mutlaka bak. Bayi görevlisi sana bu hat yıllar önce açılmış, borcu ödenmeden buradan kapatamayız derse vereceğin net cevap şu: İmza bana ait değil, ıslak imzalı sözleşme örneğini çıkarın ve kapatma talebimi yazılı kayda alın. Şimdi aynı gün bayide atacağın kesin adıma geçiyoruz. Hemen peşinden, tanımadığın hat varsa aynı gün bayiye gidip kapattırmak. Listede kullanmadığın veya hiç bilmediğin bir numara çıkarsa hemen ekran görüntüsünü al. Aynı gün nüfus cüzdanınla ilgili operatörün yetkili ana bayisine git, hattın bilgin dışında açıldığını belirterek derhal iptal ettir ve üzerinde tarih, saat ile imza bulunan iptal belgesini mutlaka teslim al. Sen e-Devlet mobil hat sorgulamaya baktığında adını bilmediğin eski bir numara veya internet aboneliğiyle karşılaştın mı? Kontrol edip sonucunu aşağıya yaz. Kritik kontrol, BTK resmi şikayet kaydı açmak. e-Devlet’te BTK Tüketici Şikayet Bildirim Sistemi ekranına gir, izinsiz hat açılışı yapan operatör ve bayi hakkında inceleme başlatılması için ekran görüntünü ve iptal belgeni yükleyip şikayet oluştur. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. Kontrol ve iptal sırasını unutmamak için ekrandaki BTK hat güvenliği kartının ekran görüntüsünü alabilirsin. Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol. Peki o hat kapatılmadan önce bir dolandırıcılıkta kullanıldıysa kendini soruşturmadan nasıl aklayacaksın? Ve son olarak, kendini suçlamalardan aklamak için savcılık bildirimi. O hat kapatılmadan önce bir suçta kullanıldıysa başının yanmaması için elindeki belgelerle en yakın Cumhuriyet Başsavcılığı’na gidip hattın senin imzan olmadan açıldığına dair suç duyurusunda bulun ve dosya numaranı sakla. Süreç takvimi hızlıdır: Bayideki yazılı itiraz ve BTK şikayetiyle hat birkaç gün içinde kapatılır; savcılık tutanağın ise o hattan yapılan her işlemden seni ömür boyu hukuken aklar. Adına kayıtlı gizli telefon hatlarını kontrol edip güvenceye aldın; kimlik bilgilerinin izinsiz kullanılmasına karşı bir diğer kritik kalkan ise tapulu mülkünü kilitlemektir. Ekrandaki videoda Web Tapu işlem yapılmaz beyanını 1 dakikada nasıl koyacağını gösteriyorum, oradan devam et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Sızdırılan kimlik bilgilerinle haberin olmadan adına açılan tek bir telefon hattı, seni bir sabah dolandırıcılık ya da yasa dışı bahis dosyasında şüpheli yapabilir."
+    },
+    {
+      "i": "s2",
+      "t": "Üstelik tanımadığın hattı sadece bayiden kapattırmak yetmez; kendini geçmiş suçlamalardan aklayacak hukuki hamleyi de yapman şart."
+    },
+    {
+      "i": "s3",
+      "t": "İlk aşamada, e-Devlet’ten tüm mobil hatlarını listelemek. e-Devlet’e giriş yap, arama çubuğuna Mobil Hat Sorgulama yaz ve Bilgi Teknolojileri ve İletişim Kurumu yani BTK hizmetine tıkla."
+    },
+    {
+      "i": "s4",
+      "t": "Türkiye’deki tüm GSM operatörlerinde T.C. kimlik numarana kayıtlı aktif faturalı ve faturasız hatlar tek ekranda listelenir."
+    },
+    {
+      "i": "s5",
+      "t": "Ardından, sabit hat ve internet aboneliklerini de kontrol etmek."
+    },
+    {
+      "i": "s6",
+      "t": "Arama çubuğuna Sabit Hat Sorgulama yazarak bilgin dışında açılmış ev telefonu veya internet aboneliği olup olmadığına mutlaka bak."
+    },
+    {
+      "i": "s7",
+      "t": "Bayi görevlisi sana bu hat yıllar önce açılmış, borcu ödenmeden buradan kapatamayız derse vereceğin net cevap şu: İmza bana ait değil, ıslak imzalı sözleşme örneğini çıkarın ve kapatma talebimi yazılı kayda alın."
+    },
+    {
+      "i": "s8",
+      "t": "Şimdi aynı gün bayide atacağın kesin adıma geçiyoruz."
+    },
+    {
+      "i": "s9",
+      "t": "Hemen peşinden, tanımadığın hat varsa aynı gün bayiye gidip kapattırmak."
+    },
+    {
+      "i": "s10",
+      "t": "Listede kullanmadığın veya hiç bilmediğin bir numara çıkarsa hemen ekran görüntüsünü al."
+    },
+    {
+      "i": "s11",
+      "t": "Aynı gün nüfus cüzdanınla ilgili operatörün yetkili ana bayisine git, hattın bilgin dışında açıldığını belirterek derhal iptal ettir ve üzerinde tarih, saat ile imza bulunan iptal belgesini mutlaka teslim al."
+    },
+    {
+      "i": "s12",
+      "t": "Sen e-Devlet mobil hat sorgulamaya baktığında adını bilmediğin eski bir numara veya internet aboneliğiyle karşılaştın mı?"
+    },
+    {
+      "i": "s13",
+      "t": "Kontrol edip sonucunu aşağıya yaz."
+    },
+    {
+      "i": "s14",
+      "t": "Kritik kontrol, BTK resmi şikayet kaydı açmak. e-Devlet’te BTK Tüketici Şikayet Bildirim Sistemi ekranına gir, izinsiz hat açılışı yapan operatör ve bayi hakkında inceleme başlatılması için ekran görüntünü ve iptal belgeni yükleyip şikayet oluştur."
+    },
+    {
+      "i": "s15",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s16",
+      "t": "Kontrol ve iptal sırasını unutmamak için ekrandaki BTK hat güvenliği kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s17",
+      "t": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol."
+    },
+    {
+      "i": "s18",
+      "t": "Peki o hat kapatılmadan önce bir dolandırıcılıkta kullanıldıysa kendini soruşturmadan nasıl aklayacaksın?"
+    },
+    {
+      "i": "s19",
+      "t": "Ve son olarak, kendini suçlamalardan aklamak için savcılık bildirimi."
+    },
+    {
+      "i": "s20",
+      "t": "O hat kapatılmadan önce bir suçta kullanıldıysa başının yanmaması için elindeki belgelerle en yakın Cumhuriyet Başsavcılığı’na gidip hattın senin imzan olmadan açıldığına dair suç duyurusunda bulun ve dosya numaranı sakla."
+    },
+    {
+      "i": "s21",
+      "t": "Süreç takvimi hızlıdır: Bayideki yazılı itiraz ve BTK şikayetiyle hat birkaç gün içinde kapatılır; savcılık tutanağın ise o hattan yapılan her işlemden seni ömür boyu hukuken aklar."
+    },
+    {
+      "i": "s22",
+      "t": "Adına kayıtlı gizli telefon hatlarını kontrol edip güvenceye aldın; kimlik bilgilerinin izinsiz kullanılmasına karşı bir diğer kritik kalkan ise tapulu mülkünü kilitlemektir."
+    },
+    {
+      "i": "s23",
+      "t": "Ekrandaki videoda Web Tapu işlem yapılmaz beyanını 1 dakikada nasıl koyacağını gösteriyorum, oradan devam et."
+    }
+  ],
+  "hook": "Sızdırılan kimlik bilgilerinle haberin olmadan adına açılan tek bir telefon hattı, seni bir sabah dolandırıcılık ya da yasa dışı bahis dosyasında şüpheli yapabilir. Üstelik tanımadığın hattı sadece bayiden kapattırmak yetmez; kendini geçmiş suçlamalardan aklayacak hukuki hamleyi de yapman şart.",
+  "titleShort": "Sızdırılan kimlik bilgilerinle haberin olmadan adına açılan"
+}

@@ -1,0 +1,109 @@
+{
+  "id": "VID_196",
+  "endScreenId": "VID_038",
+  "text": "Kargo kuryesi kapına hiç uğramadan telefonuna 'evde yoktunuz, 3 gün içinde şubeden alın' mesajı attıysa bu en yaygın tüketici ihlalidir. Kuryenin kapına gerçekten gelip gelmediğini ispatlayan resmi haber kağıdı zorunluluğuyla hem kargonu getirt hem firmaya ceza kestir. İlk kural, adrese teslimat zorunluluğunu ve 3 gün kuralını bil. BTK Posta Gönderilerine İlişkin Yönetmelik gereği adrese teslim ücretli gönderiler mutlaka alıcının kapısına götürülmek zorundadır; alıcı evde yoksa kapıya resmi haber kağıdı bırakılması şarttır. Kapına haber kağıdı bırakılmadıysa kuryenin hiç gelmediğinin en somut kanıtı budur. İkinci kritik nokta, aynı saatte çağrı merkezinden yeniden dağıtım kaydı aç. Evde yoktunuz SMS’i geldiği dakika kargo şirketini ara; tüm gün evde olduğunu, kapı zilinin çalmadığını ve haber kağıdı bırakılmadığını söyleyerek Tekrar Dağıtıma Çıkarılma Talebi oluştur ve takip numarasını al. Kargo şubesi sana kuryemiz zile basmış, evde yokmuşsunuz, 3 gün içinde şubeden gelip almazsanız satıcıya geri döner derse vereceğin net cevap şu: Tüm gün evdeydim ve kapımda resmi haber kağıdı yok, aynı saatte yeniden dağıtım kaydı ve e-Devlet BTK şikayeti açıyorum. Şimdi e-Devlet BTK şikayet ekranına geçiyoruz. Üçüncü hamle, e-Devlet BTK Tüketici Şikayet ekranından resmi şikayet oluştur. Bu adım firmaları en hızlı harekete geçiren kanaldır. e-Devlet arama çubuğuna BTK Tüketici Şikayet Bildirim Sistemi yaz, Posta ve Kargo Hizmetleri kategorisini seç. Kargo takip numaranı, SMS ekran görüntünü ve kapına gelinmediğini yazıp gönder; BTK firmadan 10 gün içinde savunma ister ve ihlalde idari para cezası keser. Sana da kurye kapıya hiç gelmediği halde evde yoktunuz, şubeden alın mesajı geldi mi? Hangi kargo firmasında en çok yaşıyorsun, aşağıya yaz. Dördüncü detay, ağır kargoda 'aşağı inip alın' dayatmasını reddet. Standart 30 kilogram veya 30 desi altındaki kargoları kurye bina girişinde değil doğrudan daire kapına kadar çıkarmak zorundadır. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. BTK kargo şikayet ekranını ve 30 desi kapıya teslim kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin. Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol. Kargo hatalı iade yüzünden satıcıya geri dönerse kargo ücretini kaybetmemek için BTK kaydınla ne yapacaksın? Son hamle, kargo şubeden geri dönerse satıcıya ücretsiz tekrar gönderim. Hatalı iade yüzünden kargo ücreti yanarsa BTK şikayet kaydınla e-ticaret platformundan ücret iadesi veya ücretsiz yeniden gönderim talep et. Süreç takvimi etkilidir: e-Devlet BTK şikayeti açıldığında kargo şirketi 10 gün içinde resmi savunma vermek ve ihlal tekrarında ağır idari yaptırımla karşılaşmak zorundadır. Kuryenin kapına gelmeden 'evde yoktunuz, şubeden alın' mesajı atmasına karşı e-Devlet BTK şikayetiyle yaptırım uygulatmayı öğrendin; kargo kapına geldiğinde ama içinden kırık veya eksik ürün çıktığında kurye tutanak tutmadan gitse bile paranı satıcıdan eksiksiz alabilirsin. Ekrandaki videoda hasarlı kargo iadesini anlattım, hemen bak.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Kargo kuryesi kapına hiç uğramadan telefonuna 'evde yoktunuz, 3 gün içinde şubeden alın' mesajı attıysa bu en yaygın tüketici ihlalidir."
+    },
+    {
+      "i": "s2",
+      "t": "Kuryenin kapına gerçekten gelip gelmediğini ispatlayan resmi haber kağıdı zorunluluğuyla hem kargonu getirt hem firmaya ceza kestir."
+    },
+    {
+      "i": "s3",
+      "t": "İlk kural, adrese teslimat zorunluluğunu ve 3 gün kuralını bil."
+    },
+    {
+      "i": "s4",
+      "t": "BTK Posta Gönderilerine İlişkin Yönetmelik gereği adrese teslim ücretli gönderiler mutlaka alıcının kapısına götürülmek zorundadır; alıcı evde yoksa kapıya resmi haber kağıdı bırakılması şarttır."
+    },
+    {
+      "i": "s5",
+      "t": "Kapına haber kağıdı bırakılmadıysa kuryenin hiç gelmediğinin en somut kanıtı budur."
+    },
+    {
+      "i": "s6",
+      "t": "İkinci kritik nokta, aynı saatte çağrı merkezinden yeniden dağıtım kaydı aç."
+    },
+    {
+      "i": "s7",
+      "t": "Evde yoktunuz SMS’i geldiği dakika kargo şirketini ara; tüm gün evde olduğunu, kapı zilinin çalmadığını ve haber kağıdı bırakılmadığını söyleyerek Tekrar Dağıtıma Çıkarılma Talebi oluştur ve takip numarasını al."
+    },
+    {
+      "i": "s8",
+      "t": "Kargo şubesi sana kuryemiz zile basmış, evde yokmuşsunuz, 3 gün içinde şubeden gelip almazsanız satıcıya geri döner derse vereceğin net cevap şu: Tüm gün evdeydim ve kapımda resmi haber kağıdı yok, aynı saatte yeniden dağıtım kaydı ve e-Devlet BTK şikayeti açıyorum."
+    },
+    {
+      "i": "s9",
+      "t": "Şimdi e-Devlet BTK şikayet ekranına geçiyoruz."
+    },
+    {
+      "i": "s10",
+      "t": "Üçüncü hamle, e-Devlet BTK Tüketici Şikayet ekranından resmi şikayet oluştur."
+    },
+    {
+      "i": "s11",
+      "t": "Bu adım firmaları en hızlı harekete geçiren kanaldır. e-Devlet arama çubuğuna BTK Tüketici Şikayet Bildirim Sistemi yaz, Posta ve Kargo Hizmetleri kategorisini seç."
+    },
+    {
+      "i": "s12",
+      "t": "Kargo takip numaranı, SMS ekran görüntünü ve kapına gelinmediğini yazıp gönder; BTK firmadan 10 gün içinde savunma ister ve ihlalde idari para cezası keser."
+    },
+    {
+      "i": "s13",
+      "t": "Sana da kurye kapıya hiç gelmediği halde evde yoktunuz, şubeden alın mesajı geldi mi?"
+    },
+    {
+      "i": "s14",
+      "t": "Hangi kargo firmasında en çok yaşıyorsun, aşağıya yaz."
+    },
+    {
+      "i": "s15",
+      "t": "Dördüncü detay, ağır kargoda 'aşağı inip alın' dayatmasını reddet."
+    },
+    {
+      "i": "s16",
+      "t": "Standart 30 kilogram veya 30 desi altındaki kargoları kurye bina girişinde değil doğrudan daire kapına kadar çıkarmak zorundadır."
+    },
+    {
+      "i": "s17",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s18",
+      "t": "BTK kargo şikayet ekranını ve 30 desi kapıya teslim kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s19",
+      "t": "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol."
+    },
+    {
+      "i": "s20",
+      "t": "Kargo hatalı iade yüzünden satıcıya geri dönerse kargo ücretini kaybetmemek için BTK kaydınla ne yapacaksın?"
+    },
+    {
+      "i": "s21",
+      "t": "Son hamle, kargo şubeden geri dönerse satıcıya ücretsiz tekrar gönderim."
+    },
+    {
+      "i": "s22",
+      "t": "Hatalı iade yüzünden kargo ücreti yanarsa BTK şikayet kaydınla e-ticaret platformundan ücret iadesi veya ücretsiz yeniden gönderim talep et."
+    },
+    {
+      "i": "s23",
+      "t": "Süreç takvimi etkilidir: e-Devlet BTK şikayeti açıldığında kargo şirketi 10 gün içinde resmi savunma vermek ve ihlal tekrarında ağır idari yaptırımla karşılaşmak zorundadır."
+    },
+    {
+      "i": "s24",
+      "t": "Kuryenin kapına gelmeden 'evde yoktunuz, şubeden alın' mesajı atmasına karşı e-Devlet BTK şikayetiyle yaptırım uygulatmayı öğrendin; kargo kapına geldiğinde ama içinden kırık veya eksik ürün çıktığında kurye tutanak tutmadan gitse bile paranı satıcıdan eksiksiz alabilirsin."
+    },
+    {
+      "i": "s25",
+      "t": "Ekrandaki videoda hasarlı kargo iadesini anlattım, hemen bak."
+    }
+  ],
+  "hook": "Kargo kuryesi kapına hiç uğramadan telefonuna 'evde yoktunuz, 3 gün içinde şubeden alın' mesajı attıysa bu en yaygın tüketici ihlalidir. Kuryenin kapına gerçekten gelip gelmediğini ispatlayan resmi haber kağıdı zorunluluğuyla hem kargonu getirt hem firmaya ceza kestir.",
+  "titleShort": "Kargo kuryesi kapına hiç uğramadan telefonuna 'evde"
+}

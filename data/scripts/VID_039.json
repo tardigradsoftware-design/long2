@@ -1,0 +1,105 @@
+{
+  "id": "VID_039",
+  "endScreenId": "VID_012",
+  "text": "İndirimde yakaladığın siparişi satıcı 'stok bitti' diyerek iptal edip ertesi gün aynı ürünü zamlı fiyattan tekrar satışa koyduysa buna sessiz kalma. Ancak açık yazım hatası istisnasını bilmeden başvuru yaparsan reddedilebilirsin; sınırları hemen netleştirelim. Başlangıçta, iptal anında üç kritik ekran görüntüsünü kaydetmek. Sipariş onay e-postanı, kartından paranın çekildiğini gösteren dekontu, satıcının iptal bildirimini ve en önemlisi aynı satıcının o ürünü daha yüksek fiyattan hala satışta tuttuğunu gösteren tarihli ürün sayfası görüntüsünü hemen kaydet. Devamında, fahiş yazım hatası istisnasını kontrol etmek. Piyasa değeri 60 bin lira olan bir telefon sistem hatasıyla 600 liraya satıldıysa bu açık yazım hatası sayılabilir. Ancak yüzde 20 ila yüzde 50 arası kampanya indirimlerinde veya stok bitti bahanesinde satıcı satış sözleşmesiyle kesin olarak bağlıdır ve tek taraflı cayamaz. E-ticaret satıcısı sana indirimli siparişte stok tükendi, paranı iade ettik konu kapandı derse vereceğin net cevap şu: Aynı ürünü şu an daha yüksek fiyattan sattığınızın kanıtı elimde, para iadesi değil ürünü aldığım fiyattan teslim edilmesini talep ediyorum. Şimdi yazılı ihtar adımına geçiyoruz. Bundan sonra, satıcıya ve platforma yazılı ihtar bırakmak. Platformun müşteri hizmetleri sohbetinden siparişin kurulmuş satış sözleşmesi olduğunu, tek taraflı iptali kabul etmediğini ve ürünün satın aldığın fiyattan teslimini talep ettiğini yazılı bildirip kayıt numarası al. Senin de büyük indirim günlerinde aldığın sipariş stok bitti bahanesiyle iptal edilip ertesi gün zamlı fiyattan satışa konuldu mu? Hangi sitede yaşadığını aşağıya yaz. Unutmaman gereken nokta, e-Devlet Tüketici Hakem Heyeti başvurusu yapmak. e-Devlet’te Tüketici Hakem Heyetlerine Başvuru ekranına gir, satıcının vergi numarasını yaz. Talep kısmına sadece para iadesi değil, Sözleşmenin Aynen İfası yani ürünün satın alınan bedelden teslimini, bu mümkün değilse güncel satış fiyatı ile aradaki farkın tazminini istediğini yazıp tüm kanıtları yükle. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. Aynen ifa talebini ve kanıt listesini unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin. Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol. Satıcıya bir daha aynı kampanya oyununu yapamaması için hangi kuruldan ağır idari ceza kestireceksin? Kapanışta, Ticaret Bakanlığı Reklam Kurulu’na ceza bildirimi. Aynı belgelerle e-Devlet’ten Ticaret Bakanlığı Reklam Kurulu’na aldatıcı indirim kampanyası şikayeti açarak satıcıya ağır idari para cezası kesilmesini sağlayabilirsin. Süreç takvimi şöyledir: e-Devlet TÜBİS ortalama 2 ila 4 ayda ürünün eski fiyattan teslimine karar verirken, Ticaret Bakanlığı Reklam Kurulu aldatıcı kampanya yapan firmaya ayrıca ağır idari para cezası uygular. İndirimli siparişini tek taraflı iptal eden e-ticaret satıcısına karşı haklarını öğrendin; fiziki marketlerde de rafta ucuz gösterip kasada yüksek fiyat çıkaran mağazalara karşı aynı güçte bir yasal kalkanın var. Ekrandaki videoda market raf-kasa farkı şikayetini ve iade yolunu anlattım, hemen izle.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "İndirimde yakaladığın siparişi satıcı 'stok bitti' diyerek iptal edip ertesi gün aynı ürünü zamlı fiyattan tekrar satışa koyduysa buna sessiz kalma."
+    },
+    {
+      "i": "s2",
+      "t": "Ancak açık yazım hatası istisnasını bilmeden başvuru yaparsan reddedilebilirsin; sınırları hemen netleştirelim."
+    },
+    {
+      "i": "s3",
+      "t": "Başlangıçta, iptal anında üç kritik ekran görüntüsünü kaydetmek."
+    },
+    {
+      "i": "s4",
+      "t": "Sipariş onay e-postanı, kartından paranın çekildiğini gösteren dekontu, satıcının iptal bildirimini ve en önemlisi aynı satıcının o ürünü daha yüksek fiyattan hala satışta tuttuğunu gösteren tarihli ürün sayfası görüntüsünü hemen kaydet."
+    },
+    {
+      "i": "s5",
+      "t": "Devamında, fahiş yazım hatası istisnasını kontrol etmek."
+    },
+    {
+      "i": "s6",
+      "t": "Piyasa değeri 60 bin lira olan bir telefon sistem hatasıyla 600 liraya satıldıysa bu açık yazım hatası sayılabilir."
+    },
+    {
+      "i": "s7",
+      "t": "Ancak yüzde 20 ila yüzde 50 arası kampanya indirimlerinde veya stok bitti bahanesinde satıcı satış sözleşmesiyle kesin olarak bağlıdır ve tek taraflı cayamaz."
+    },
+    {
+      "i": "s8",
+      "t": "E-ticaret satıcısı sana indirimli siparişte stok tükendi, paranı iade ettik konu kapandı derse vereceğin net cevap şu: Aynı ürünü şu an daha yüksek fiyattan sattığınızın kanıtı elimde, para iadesi değil ürünü aldığım fiyattan teslim edilmesini talep ediyorum."
+    },
+    {
+      "i": "s9",
+      "t": "Şimdi yazılı ihtar adımına geçiyoruz."
+    },
+    {
+      "i": "s10",
+      "t": "Bundan sonra, satıcıya ve platforma yazılı ihtar bırakmak."
+    },
+    {
+      "i": "s11",
+      "t": "Platformun müşteri hizmetleri sohbetinden siparişin kurulmuş satış sözleşmesi olduğunu, tek taraflı iptali kabul etmediğini ve ürünün satın aldığın fiyattan teslimini talep ettiğini yazılı bildirip kayıt numarası al."
+    },
+    {
+      "i": "s12",
+      "t": "Senin de büyük indirim günlerinde aldığın sipariş stok bitti bahanesiyle iptal edilip ertesi gün zamlı fiyattan satışa konuldu mu?"
+    },
+    {
+      "i": "s13",
+      "t": "Hangi sitede yaşadığını aşağıya yaz."
+    },
+    {
+      "i": "s14",
+      "t": "Unutmaman gereken nokta, e-Devlet Tüketici Hakem Heyeti başvurusu yapmak. e-Devlet’te Tüketici Hakem Heyetlerine Başvuru ekranına gir, satıcının vergi numarasını yaz."
+    },
+    {
+      "i": "s15",
+      "t": "Talep kısmına sadece para iadesi değil, Sözleşmenin Aynen İfası yani ürünün satın alınan bedelden teslimini, bu mümkün değilse güncel satış fiyatı ile aradaki farkın tazminini istediğini yazıp tüm kanıtları yükle."
+    },
+    {
+      "i": "s16",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s17",
+      "t": "Aynen ifa talebini ve kanıt listesini unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s18",
+      "t": "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol."
+    },
+    {
+      "i": "s19",
+      "t": "Satıcıya bir daha aynı kampanya oyununu yapamaması için hangi kuruldan ağır idari ceza kestireceksin?"
+    },
+    {
+      "i": "s20",
+      "t": "Kapanışta, Ticaret Bakanlığı Reklam Kurulu’na ceza bildirimi."
+    },
+    {
+      "i": "s21",
+      "t": "Aynı belgelerle e-Devlet’ten Ticaret Bakanlığı Reklam Kurulu’na aldatıcı indirim kampanyası şikayeti açarak satıcıya ağır idari para cezası kesilmesini sağlayabilirsin."
+    },
+    {
+      "i": "s22",
+      "t": "Süreç takvimi şöyledir: e-Devlet TÜBİS ortalama 2 ila 4 ayda ürünün eski fiyattan teslimine karar verirken, Ticaret Bakanlığı Reklam Kurulu aldatıcı kampanya yapan firmaya ayrıca ağır idari para cezası uygular."
+    },
+    {
+      "i": "s23",
+      "t": "İndirimli siparişini tek taraflı iptal eden e-ticaret satıcısına karşı haklarını öğrendin; fiziki marketlerde de rafta ucuz gösterip kasada yüksek fiyat çıkaran mağazalara karşı aynı güçte bir yasal kalkanın var."
+    },
+    {
+      "i": "s24",
+      "t": "Ekrandaki videoda market raf-kasa farkı şikayetini ve iade yolunu anlattım, hemen izle."
+    }
+  ],
+  "hook": "İndirimde yakaladığın siparişi satıcı 'stok bitti' diyerek iptal edip ertesi gün aynı ürünü zamlı fiyattan tekrar satışa koyduysa buna sessiz kalma. Ancak açık yazım hatası istisnasını bilmeden başvuru yaparsan reddedilebilirsin; sınırları hemen netleştirelim.",
+  "titleShort": "İndirimde yakaladığın siparişi satıcı 'stok bitti' diyerek"
+}

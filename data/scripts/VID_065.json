@@ -1,0 +1,105 @@
+{
+  "id": "VID_065",
+  "endScreenId": "VID_044",
+  "text": "Yıllarca prim ödediğin sağlık sigortan tam ameliyat veya MR anında 'bu hastalık poliçeden önce varmış' deyip provizyonu reddettiyse faturayı hemen kabullenme. e-Nabız geçmişinde eski tanı yoksa sigortanın varsayıma dayalı reddini çürütecek iki somut tıbbi kanıtla süreci tersine çevirebilirsin. İlk nokta, e-Nabız’dan geçmiş tanı kanıtını indirmek. e-Nabız’a gir, sol menüden Hastalıklarım ve Ziyaretlerim sekmelerini aç. Poliçeni başlattığın tarihten önceki tüm tıbbi geçmişini PDF olarak indir. Sigorta genel şartlarına göre poliçe başlangıcından önce bu hastalıkla ilgili konulmuş kesin bir doktor tanısı veya tedavi kaydı yoksa şirket bu hastalık yıllar içinde gelişir diyerek varsayımla ret veremez. İkinci nokta, hekiminden akut başlangıç yazısı ve şirketten yazılı ret istemek. Seni muayene eden uzman doktordan rahatsızlığın yeni ve akut geliştiğine dair kaşeli tıbbi görüş yazısı al. Hastanedeki provizyon reddi ekranının çıktısını veya sigorta şirketinin ret gerekçesini içeren resmi e-postayı mutlaka iste. Sigorta şirketi provizyon merkezi sana bu rahatsızlık poliçe öncesinde de varmış gibi görünüyor, masrafı karşılamıyoruz derse vereceğin net cevap şu: e-Nabız geçmişimde bu tanı yoktur, uzman hekimin akut başlangıç raporuyla yazılı itirazımı açıyorum. Şimdi acil tedavide alman gereken belgelere geçiyoruz. Üçüncü nokta, acil tedavide detaylı fatura almak. Tedavin bekleyemeyecek durumdaysa ödemeyi yapıp SUT kodlu detaylı hastane faturasını ve dekontunu mutlaka kendi adına al. Senin de özel veya tamamlayıcı sağlık sigortanın önceden varmış bahanesiyle ameliyat veya tahlil onayını reddettiği oldu mu? Tahkim’le alabildin mi, aşağıya yaz. Dördüncü nokta, sigorta şirketine yazılı itiraz ve 15 iş günü kuralı. Sigorta şirketinin müşteri şikayet hattına e-Nabız dökümün, doktor yazın ve faturanla birlikte yazılı itiraz gönderip tazminat ödemesi talep et. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. 15 iş günü ve Sigorta Tahkim adımlarını unutmamak için ekrandaki kontrol kartının ekran görüntüsünü alabilirsin. Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol. Şirket 15 iş gününde ödeme yapmazsa tüm tedavi masrafını faiziyle hangi online kurumdan tahsil edeceksin? Son nokta, Sigorta Tahkim Komisyonu’na online başvurmak. Şirket 15 iş günü içinde ödeme yapmazsa sigortatahkim.org adresine gir, Online Başvuru ekranından tüm belgelerini yükle; hakem kararıyla ödediğin tedavi masrafını faiziyle geri alırsın. Süreç takvimi nettir: Şirket yazılı itirazına 15 iş günü içinde yanıt vermek zorundadır; ödeme yapılmazsa Sigorta Tahkim Komisyonu ortalama 2 ila 4 ayda tedavi bedelini faiziyle tahsil ettirir. Özel veya tamamlayıcı sağlık sigortasının 'önceden varmış' reddini e-Nabız ve Tahkim ile nasıl bozacağını öğrendin; sigortanın karşılamadığı özel hastane işlemlerinde de hastanelerin yasal yüzde 200 fark sınırı vardır. Ekrandaki videoda fazla ödediğin hastane farkını e-Nabız’dan yakalayıp geri almayı anlattım, hemen izle.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Yıllarca prim ödediğin sağlık sigortan tam ameliyat veya MR anında 'bu hastalık poliçeden önce varmış' deyip provizyonu reddettiyse faturayı hemen kabullenme. e-Nabız geçmişinde eski tanı yoksa sigortanın varsayıma dayalı reddini çürütecek iki somut tıbbi kanıtla süreci tersine çevirebilirsin."
+    },
+    {
+      "i": "s2",
+      "t": "İlk nokta, e-Nabız’dan geçmiş tanı kanıtını indirmek. e-Nabız’a gir, sol menüden Hastalıklarım ve Ziyaretlerim sekmelerini aç."
+    },
+    {
+      "i": "s3",
+      "t": "Poliçeni başlattığın tarihten önceki tüm tıbbi geçmişini PDF olarak indir."
+    },
+    {
+      "i": "s4",
+      "t": "Sigorta genel şartlarına göre poliçe başlangıcından önce bu hastalıkla ilgili konulmuş kesin bir doktor tanısı veya tedavi kaydı yoksa şirket bu hastalık yıllar içinde gelişir diyerek varsayımla ret veremez."
+    },
+    {
+      "i": "s5",
+      "t": "İkinci nokta, hekiminden akut başlangıç yazısı ve şirketten yazılı ret istemek."
+    },
+    {
+      "i": "s6",
+      "t": "Seni muayene eden uzman doktordan rahatsızlığın yeni ve akut geliştiğine dair kaşeli tıbbi görüş yazısı al."
+    },
+    {
+      "i": "s7",
+      "t": "Hastanedeki provizyon reddi ekranının çıktısını veya sigorta şirketinin ret gerekçesini içeren resmi e-postayı mutlaka iste."
+    },
+    {
+      "i": "s8",
+      "t": "Sigorta şirketi provizyon merkezi sana bu rahatsızlık poliçe öncesinde de varmış gibi görünüyor, masrafı karşılamıyoruz derse vereceğin net cevap şu: e-Nabız geçmişimde bu tanı yoktur, uzman hekimin akut başlangıç raporuyla yazılı itirazımı açıyorum."
+    },
+    {
+      "i": "s9",
+      "t": "Şimdi acil tedavide alman gereken belgelere geçiyoruz."
+    },
+    {
+      "i": "s10",
+      "t": "Üçüncü nokta, acil tedavide detaylı fatura almak."
+    },
+    {
+      "i": "s11",
+      "t": "Tedavin bekleyemeyecek durumdaysa ödemeyi yapıp SUT kodlu detaylı hastane faturasını ve dekontunu mutlaka kendi adına al."
+    },
+    {
+      "i": "s12",
+      "t": "Senin de özel veya tamamlayıcı sağlık sigortanın önceden varmış bahanesiyle ameliyat veya tahlil onayını reddettiği oldu mu?"
+    },
+    {
+      "i": "s13",
+      "t": "Tahkim’le alabildin mi, aşağıya yaz."
+    },
+    {
+      "i": "s14",
+      "t": "Dördüncü nokta, sigorta şirketine yazılı itiraz ve 15 iş günü kuralı."
+    },
+    {
+      "i": "s15",
+      "t": "Sigorta şirketinin müşteri şikayet hattına e-Nabız dökümün, doktor yazın ve faturanla birlikte yazılı itiraz gönderip tazminat ödemesi talep et."
+    },
+    {
+      "i": "s16",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s17",
+      "t": "15 iş günü ve Sigorta Tahkim adımlarını unutmamak için ekrandaki kontrol kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s18",
+      "t": "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol."
+    },
+    {
+      "i": "s19",
+      "t": "Şirket 15 iş gününde ödeme yapmazsa tüm tedavi masrafını faiziyle hangi online kurumdan tahsil edeceksin?"
+    },
+    {
+      "i": "s20",
+      "t": "Son nokta, Sigorta Tahkim Komisyonu’na online başvurmak."
+    },
+    {
+      "i": "s21",
+      "t": "Şirket 15 iş günü içinde ödeme yapmazsa sigortatahkim.org adresine gir, Online Başvuru ekranından tüm belgelerini yükle; hakem kararıyla ödediğin tedavi masrafını faiziyle geri alırsın."
+    },
+    {
+      "i": "s22",
+      "t": "Süreç takvimi nettir: Şirket yazılı itirazına 15 iş günü içinde yanıt vermek zorundadır; ödeme yapılmazsa Sigorta Tahkim Komisyonu ortalama 2 ila 4 ayda tedavi bedelini faiziyle tahsil ettirir."
+    },
+    {
+      "i": "s23",
+      "t": "Özel veya tamamlayıcı sağlık sigortasının 'önceden varmış' reddini e-Nabız ve Tahkim ile nasıl bozacağını öğrendin; sigortanın karşılamadığı özel hastane işlemlerinde de hastanelerin yasal yüzde 200 fark sınırı vardır."
+    },
+    {
+      "i": "s24",
+      "t": "Ekrandaki videoda fazla ödediğin hastane farkını e-Nabız’dan yakalayıp geri almayı anlattım, hemen izle."
+    }
+  ],
+  "hook": "Yıllarca prim ödediğin sağlık sigortan tam ameliyat veya MR anında 'bu hastalık poliçeden önce varmış' deyip provizyonu reddettiyse faturayı hemen kabullenme. e-Nabız geçmişinde eski tanı yoksa sigortanın varsayıma dayalı reddini çürütecek iki somut tıbbi kanıtla süreci tersine çevirebilirsin. İlk nokta, e-Nabız’dan geçmiş tanı kanıtını indirmek. e-Nabız’a gir, sol menüden Hastalıklarım ve Ziyaretlerim sekmelerini aç.",
+  "titleShort": "Yıllarca prim ödediğin sağlık sigortan tam ameliyat"
+}

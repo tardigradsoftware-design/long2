@@ -1,0 +1,105 @@
+{
+  "id": "VID_016",
+  "endScreenId": "VID_002",
+  "text": "Eski adresinde muhtara bırakılan tek bir tebligat yüzünden, sen hiçbir şeyden habersizken icra takibin kesinleşip bir sabah maaş hesabına bloke gelebilir. Bu sürprizi yaşamamak için e-Devlet’te ayda bir kontrol etmen gereken kritik ekranlara ve ücretsiz SMS kalkanına hemen geçelim. İlk kural, UYAP dava dosyalarını taramak. e-Devlet’e gir, arama çubuğuna Dava Dosyası Sorgulama yaz ve Adalet Bakanlığı hizmetini aç. Tarafı olduğun açık veya kapalı herhangi bir hukuk ya da ceza dosyası varsa dosya numarasını ve mahkemesini not et; detaya girmek için aynı sayfadan UYAP Vatandaş’a geçip evrakları indir. İkinci kritik nokta, icra dosyalarını kontrol etmek. Arama çubuğuna İcra Dosyası Sorgulama yaz. Adına yeni açılmış bir icra takibi görürsen tebligatın eline ulaşmasını beklemeden dosya içeriğine bak ki 7 günlük itiraz süresini kaçırma. Birçok kişi bana hiçbir icra veya dava kağıdı gelmedi, demek ki tertemizim diye düşünüyor; oysa eski adresinde muhtara bırakılan tek bir zarf sen görmesen bile 7 günlük itiraz süreni yakar. Şimdi en çok gözden kaçan gizli vergi, radar ve KYK ekranına geçiyoruz. Üçüncü hamle, gizli vergi, radar ve KYK borçlarına bakmak. Arama çubuğuna Vergi Borcu Sorgulama yazıp Gelir İdaresi Başkanlığı ekranını aç. Ödemeyi unuttuğun MTV, trafik cezası, köprü geçişi veya vergi harçları e-haciz gelmeden önce burada görünür. Sen e-Devlet’ten bu üç ekranı en son ne zaman kontrol ettin? Hiç haberin olmadan biriken vergi, radar veya icra borcuyla karşılaştın mı, aşağıya yaz. Dördüncü detay, yerleşim yeri adresini doğrulamak. Yerleşim Yeri Bilgileri Sorgulama ekranından ikametgahının güncel olduğundan emin ol; eski adresinde muhtara bırakılan tebligat kanunen eline ulaşmış sayılır ve itiraz hakkın yanar. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. Aylık güvenlik rutinini unutmamak için ekrandaki üç sorgulama kontrol listesinin ekran görüntüsünü alabilirsin. Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol. Peki her ay tek tek ekran gezmek yerine adına bir evrak açıldığı saniye telefonuna ücretsiz SMS gelmesini nasıl sağlarsın? Son hamle, UETS ile otomatik uyarı kurmak. e-Devlet’te PTT Ulusal Elektronik Tebligat Sistemi’ne ücretsiz kayıt olup SMS bildirimini aç ki bundan sonra adına açılan her resmi tebligat anında cebine mesaj olarak düşsün. Bu üç kontrol toplam 3 dakika sürer; son adımda UETS’yi açtığın günden itibaren adına kesilen her resmi evrak aynı saniye cebine SMS olarak düşer. Adına açılmış gizli dava, icra ve vergi borçlarını nasıl tarayacağını öğrendin; yeni bir borç sürprizinin en ağır kaynağı ise haberin olmadan adına açılan paravan şirketlerdir. Ekrandaki videoda e-Devlet MERSİS kilidiyle bunu 1 dakikada nasıl engelleyeceğini gösteriyorum, hemen oradan devam et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Eski adresinde muhtara bırakılan tek bir tebligat yüzünden, sen hiçbir şeyden habersizken icra takibin kesinleşip bir sabah maaş hesabına bloke gelebilir."
+    },
+    {
+      "i": "s2",
+      "t": "Bu sürprizi yaşamamak için e-Devlet’te ayda bir kontrol etmen gereken kritik ekranlara ve ücretsiz SMS kalkanına hemen geçelim."
+    },
+    {
+      "i": "s3",
+      "t": "İlk kural, UYAP dava dosyalarını taramak. e-Devlet’e gir, arama çubuğuna Dava Dosyası Sorgulama yaz ve Adalet Bakanlığı hizmetini aç."
+    },
+    {
+      "i": "s4",
+      "t": "Tarafı olduğun açık veya kapalı herhangi bir hukuk ya da ceza dosyası varsa dosya numarasını ve mahkemesini not et; detaya girmek için aynı sayfadan UYAP Vatandaş’a geçip evrakları indir."
+    },
+    {
+      "i": "s5",
+      "t": "İkinci kritik nokta, icra dosyalarını kontrol etmek."
+    },
+    {
+      "i": "s6",
+      "t": "Arama çubuğuna İcra Dosyası Sorgulama yaz."
+    },
+    {
+      "i": "s7",
+      "t": "Adına yeni açılmış bir icra takibi görürsen tebligatın eline ulaşmasını beklemeden dosya içeriğine bak ki 7 günlük itiraz süresini kaçırma."
+    },
+    {
+      "i": "s8",
+      "t": "Birçok kişi bana hiçbir icra veya dava kağıdı gelmedi, demek ki tertemizim diye düşünüyor; oysa eski adresinde muhtara bırakılan tek bir zarf sen görmesen bile 7 günlük itiraz süreni yakar."
+    },
+    {
+      "i": "s9",
+      "t": "Şimdi en çok gözden kaçan gizli vergi, radar ve KYK ekranına geçiyoruz."
+    },
+    {
+      "i": "s10",
+      "t": "Üçüncü hamle, gizli vergi, radar ve KYK borçlarına bakmak."
+    },
+    {
+      "i": "s11",
+      "t": "Arama çubuğuna Vergi Borcu Sorgulama yazıp Gelir İdaresi Başkanlığı ekranını aç."
+    },
+    {
+      "i": "s12",
+      "t": "Ödemeyi unuttuğun MTV, trafik cezası, köprü geçişi veya vergi harçları e-haciz gelmeden önce burada görünür."
+    },
+    {
+      "i": "s13",
+      "t": "Sen e-Devlet’ten bu üç ekranı en son ne zaman kontrol ettin?"
+    },
+    {
+      "i": "s14",
+      "t": "Hiç haberin olmadan biriken vergi, radar veya icra borcuyla karşılaştın mı, aşağıya yaz."
+    },
+    {
+      "i": "s15",
+      "t": "Dördüncü detay, yerleşim yeri adresini doğrulamak."
+    },
+    {
+      "i": "s16",
+      "t": "Yerleşim Yeri Bilgileri Sorgulama ekranından ikametgahının güncel olduğundan emin ol; eski adresinde muhtara bırakılan tebligat kanunen eline ulaşmış sayılır ve itiraz hakkın yanar."
+    },
+    {
+      "i": "s17",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s18",
+      "t": "Aylık güvenlik rutinini unutmamak için ekrandaki üç sorgulama kontrol listesinin ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s19",
+      "t": "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol."
+    },
+    {
+      "i": "s20",
+      "t": "Peki her ay tek tek ekran gezmek yerine adına bir evrak açıldığı saniye telefonuna ücretsiz SMS gelmesini nasıl sağlarsın?"
+    },
+    {
+      "i": "s21",
+      "t": "Son hamle, UETS ile otomatik uyarı kurmak. e-Devlet’te PTT Ulusal Elektronik Tebligat Sistemi’ne ücretsiz kayıt olup SMS bildirimini aç ki bundan sonra adına açılan her resmi tebligat anında cebine mesaj olarak düşsün."
+    },
+    {
+      "i": "s22",
+      "t": "Bu üç kontrol toplam 3 dakika sürer; son adımda UETS’yi açtığın günden itibaren adına kesilen her resmi evrak aynı saniye cebine SMS olarak düşer."
+    },
+    {
+      "i": "s23",
+      "t": "Adına açılmış gizli dava, icra ve vergi borçlarını nasıl tarayacağını öğrendin; yeni bir borç sürprizinin en ağır kaynağı ise haberin olmadan adına açılan paravan şirketlerdir."
+    },
+    {
+      "i": "s24",
+      "t": "Ekrandaki videoda e-Devlet MERSİS kilidiyle bunu 1 dakikada nasıl engelleyeceğini gösteriyorum, hemen oradan devam et."
+    }
+  ],
+  "hook": "Eski adresinde muhtara bırakılan tek bir tebligat yüzünden, sen hiçbir şeyden habersizken icra takibin kesinleşip bir sabah maaş hesabına bloke gelebilir. Bu sürprizi yaşamamak için e-Devlet’te ayda bir kontrol etmen gereken kritik ekranlara ve ücretsiz SMS kalkanına hemen geçelim.",
+  "titleShort": "Eski adresinde muhtara bırakılan tek bir tebligat"
+}

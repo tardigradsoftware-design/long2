@@ -1,0 +1,121 @@
+{
+  "id": "VID_004",
+  "endScreenId": "VID_001",
+  "text": "Gece yarısı özel hastanenin acil servisine girdin, çıkışta önüne binlerce liralık fatura koydular. Sağlık Uygulama Tebliği’ne göre hastanenin SGK anlaşması olsun ya da olmasın, acil hallerde tek kuruş ilave ücret alınması yasak. Ama hastanelerin önemli bir kısmı e-Nabız’daki tek bir kayıt oyunuyla ilk iade talebini reddettiriyor; şimdi o tuzağı bozalım. İlk kural, hastaneden çıkarken üç belgeyi eksiksiz almak. Acil anda tartışmak istemeyip kartla ödeme yaptıysan bile asla sadece POS slibiyle çıkma. Vezneye gidip şu üç belgeyi mutlaka iste: Yapılan işlemlerin kalem kalem yazılı olduğu detaylı hizmet faturası, ödeme dekontu ve doktorun acil müdahaleyi yazdığı acil servis epikriz raporu. Epikriz vermekten kaçınırlarsa Hasta Hakları Yönetmeliği gereği tıbbi kayıt örneği almanın yasal hakkın olduğunu hatırlat. İkinci kritik nokta, yeşil alan ve poliklinik tuzağını e-Nabız’dan yakalamak. Bazı hastaneler ücret kesebilmek için acil girişini sisteme normal poliklinik veya acil olmayan yeşil alan olarak işler. e-Nabız’a gir, sol menüden Ziyaretlerim sekmesine tıkla, ilgili hastane kaydını aç. Bölüm adının Acil Servis göründüğünü ve tanı kodlarını kontrol edip ekran görüntüsü al; acil gittiğin halde poliklinik yazılmışsa şikayet metninde bu usulsüzlüğü mutlaka vurgula. Hastane veznesi sana acil servisimiz sistemde ücretli görünüyor, iade yapamıyoruz derse vereceğin net cevap şu: Acil giriş kaydımı ve bu reddi gösteren kaşeli belgeyi yazılı olarak verin. Şimdi e-Devlet üzerinden resmi şikayeti açma adımına geçiyoruz. Üçüncü hamle, e-Devlet üzerinden SGK şikayeti oluşturmak. e-Devlet’te CİMER yazıp uygulamaya git, başvuru türünü mutlaka Şikayet seç. Metin kutusuna şu tarihte şu hastanenin acil servisine başvurduğunu, Sağlık Uygulama Tebliği’ne aykırı olarak şu tutarda haksız ilave ücret alındığını, tutarın kendi IBAN numarana iadesini ve hastaneye yaptırım uygulanmasını talep ettiğini yaz. Dosya Ekle bölümünden fatura, dekont, epikriz ve e-Nabız görüntünü yükle; kurum olarak Sosyal Güvenlik Kurumu’nu seçip onayla. Senden de özel hastane acil servisinde muayene, tahlil veya serum ücreti istendi mi? Hangi bahaneyi öne sürdüler, aşağıya yaz ki kimse aynı tuzağa düşmesin. Dördüncü detay, 184 SABİM paralel kaydı açmak. Aynı gün 184 Sağlık Bakanlığı iletişim merkezini arayıp fatura numaranla haksız acil ücreti bildirimi oluştur; çift denetim açıldığında hastaneler genellikle hızla arayıp iade yapar. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. Unutmamak için ekranda gördüğün üç belge ve çifte şikayet özet kartının ekran görüntüsünü alabilirsin. Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol. Peki çift denetime rağmen hastane iadeyi geciktirirse kesin sonuç aldıran B planı nedir? İşte B planı. İade gecikirse elindeki aynı belgelerle e-Devlet’ten Tüketici Hakem Heyetlerine Başvuru ekranına girip bedel iadesi talebi aç; karar çıktığında paran hesabına yatar ve hastaneye idari ceza kesilir. Süreç takvimi şöyledir: 184 SABİM ve CİMER çifte kaydı açıldığında hastaneler genellikle 7 ila 15 gün içinde seni arayıp iade teklif eder; hakem heyeti yolu ise ortalama 2 ila 4 ayda kesin iadeyle biter. Özel hastanede ödediğin haksız acil ücretini geri alma yolunu artık biliyorsun; buna ek olarak e-Devlet SGK şahıs ödemeleri ekranında rapor parası veya sağlık iadesi olarak adına bekleyen başka tutarlar da olabilir. Ekrandaki videoda bu ödemeleri doğrudan IBAN’ına nasıl çekeceğini gösteriyorum, oradan devam et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Gece yarısı özel hastanenin acil servisine girdin, çıkışta önüne binlerce liralık fatura koydular."
+    },
+    {
+      "i": "s2",
+      "t": "Sağlık Uygulama Tebliği’ne göre hastanenin SGK anlaşması olsun ya da olmasın, acil hallerde tek kuruş ilave ücret alınması yasak."
+    },
+    {
+      "i": "s3",
+      "t": "Ama hastanelerin önemli bir kısmı e-Nabız’daki tek bir kayıt oyunuyla ilk iade talebini reddettiriyor; şimdi o tuzağı bozalım."
+    },
+    {
+      "i": "s4",
+      "t": "İlk kural, hastaneden çıkarken üç belgeyi eksiksiz almak."
+    },
+    {
+      "i": "s5",
+      "t": "Acil anda tartışmak istemeyip kartla ödeme yaptıysan bile asla sadece POS slibiyle çıkma."
+    },
+    {
+      "i": "s6",
+      "t": "Vezneye gidip şu üç belgeyi mutlaka iste: Yapılan işlemlerin kalem kalem yazılı olduğu detaylı hizmet faturası, ödeme dekontu ve doktorun acil müdahaleyi yazdığı acil servis epikriz raporu."
+    },
+    {
+      "i": "s7",
+      "t": "Epikriz vermekten kaçınırlarsa Hasta Hakları Yönetmeliği gereği tıbbi kayıt örneği almanın yasal hakkın olduğunu hatırlat."
+    },
+    {
+      "i": "s8",
+      "t": "İkinci kritik nokta, yeşil alan ve poliklinik tuzağını e-Nabız’dan yakalamak."
+    },
+    {
+      "i": "s9",
+      "t": "Bazı hastaneler ücret kesebilmek için acil girişini sisteme normal poliklinik veya acil olmayan yeşil alan olarak işler. e-Nabız’a gir, sol menüden Ziyaretlerim sekmesine tıkla, ilgili hastane kaydını aç."
+    },
+    {
+      "i": "s10",
+      "t": "Bölüm adının Acil Servis göründüğünü ve tanı kodlarını kontrol edip ekran görüntüsü al; acil gittiğin halde poliklinik yazılmışsa şikayet metninde bu usulsüzlüğü mutlaka vurgula."
+    },
+    {
+      "i": "s11",
+      "t": "Hastane veznesi sana acil servisimiz sistemde ücretli görünüyor, iade yapamıyoruz derse vereceğin net cevap şu: Acil giriş kaydımı ve bu reddi gösteren kaşeli belgeyi yazılı olarak verin."
+    },
+    {
+      "i": "s12",
+      "t": "Şimdi e-Devlet üzerinden resmi şikayeti açma adımına geçiyoruz."
+    },
+    {
+      "i": "s13",
+      "t": "Üçüncü hamle, e-Devlet üzerinden SGK şikayeti oluşturmak. e-Devlet’te CİMER yazıp uygulamaya git, başvuru türünü mutlaka Şikayet seç."
+    },
+    {
+      "i": "s14",
+      "t": "Metin kutusuna şu tarihte şu hastanenin acil servisine başvurduğunu, Sağlık Uygulama Tebliği’ne aykırı olarak şu tutarda haksız ilave ücret alındığını, tutarın kendi IBAN numarana iadesini ve hastaneye yaptırım uygulanmasını talep ettiğini yaz."
+    },
+    {
+      "i": "s15",
+      "t": "Dosya Ekle bölümünden fatura, dekont, epikriz ve e-Nabız görüntünü yükle; kurum olarak Sosyal Güvenlik Kurumu’nu seçip onayla."
+    },
+    {
+      "i": "s16",
+      "t": "Senden de özel hastane acil servisinde muayene, tahlil veya serum ücreti istendi mi?"
+    },
+    {
+      "i": "s17",
+      "t": "Hangi bahaneyi öne sürdüler, aşağıya yaz ki kimse aynı tuzağa düşmesin."
+    },
+    {
+      "i": "s18",
+      "t": "Dördüncü detay, 184 SABİM paralel kaydı açmak."
+    },
+    {
+      "i": "s19",
+      "t": "Aynı gün 184 Sağlık Bakanlığı iletişim merkezini arayıp fatura numaranla haksız acil ücreti bildirimi oluştur; çift denetim açıldığında hastaneler genellikle hızla arayıp iade yapar."
+    },
+    {
+      "i": "s20",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s21",
+      "t": "Unutmamak için ekranda gördüğün üç belge ve çifte şikayet özet kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s22",
+      "t": "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol."
+    },
+    {
+      "i": "s23",
+      "t": "Peki çift denetime rağmen hastane iadeyi geciktirirse kesin sonuç aldıran B planı nedir?"
+    },
+    {
+      "i": "s24",
+      "t": "İşte B planı."
+    },
+    {
+      "i": "s25",
+      "t": "İade gecikirse elindeki aynı belgelerle e-Devlet’ten Tüketici Hakem Heyetlerine Başvuru ekranına girip bedel iadesi talebi aç; karar çıktığında paran hesabına yatar ve hastaneye idari ceza kesilir."
+    },
+    {
+      "i": "s26",
+      "t": "Süreç takvimi şöyledir: 184 SABİM ve CİMER çifte kaydı açıldığında hastaneler genellikle 7 ila 15 gün içinde seni arayıp iade teklif eder; hakem heyeti yolu ise ortalama 2 ila 4 ayda kesin iadeyle biter."
+    },
+    {
+      "i": "s27",
+      "t": "Özel hastanede ödediğin haksız acil ücretini geri alma yolunu artık biliyorsun; buna ek olarak e-Devlet SGK şahıs ödemeleri ekranında rapor parası veya sağlık iadesi olarak adına bekleyen başka tutarlar da olabilir."
+    },
+    {
+      "i": "s28",
+      "t": "Ekrandaki videoda bu ödemeleri doğrudan IBAN’ına nasıl çekeceğini gösteriyorum, oradan devam et."
+    }
+  ],
+  "hook": "Gece yarısı özel hastanenin acil servisine girdin, çıkışta önüne binlerce liralık fatura koydular. Sağlık Uygulama Tebliği’ne göre hastanenin SGK anlaşması olsun ya da olmasın, acil hallerde tek kuruş ilave ücret alınması yasak.",
+  "titleShort": "Gece yarısı özel hastanenin acil servisine girdin,"
+}

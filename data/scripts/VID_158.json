@@ -1,0 +1,101 @@
+{
+  "id": "VID_158",
+  "endScreenId": "VID_027",
+  "text": "Banka hesabın aniden dondurulduysa ve e-Devlet’te icra dosyan görünmüyorsa hesabında vergi e-haczi, MASAK tedbiri ya da savcılık el koyması vardır. Çağrı merkezleri telefonda 'bilgi veremiyoruz' deyip kapatır; şubeden hangi karar numarasını alıp blokeyi çözeceğine bakalım. Öncelikle, bankadan resmi bloke karar numarasını al. Çağrı merkezi genelde detay vermez; kimliğinle hesabının bulunduğu banka şubesine git ve Blokenin Hangi Kurum, Mahkeme veya Savcılık Dosya Numarasıyla Konulduğunu gösteren yazılı bilgi talebinde bulun. Bunun yanında, MASAK geçici erteleme süresini bil. MASAK kaynaklı şüpheli işlem incelemesinde işlemler genellikle en fazla 7 iş günü süreyle askıya alınır; bu sürede suç unsuru bulunmazsa veya savcılıktan yeni el koyma kararı gelmezse bloke kendiliğinden kalkar. Banka çağrı merkezi sana hesabınızda kısıtlama var ama sebebini telefonda göremiyoruz, bekleyin derse vereceğin net cevap şu: Blokenin hangi kurum, dosya veya karar numarasıyla konulduğunu şubeden yazılı olarak öğrenme hakkım var. Şimdi vergi e-haczi varsa onu kaldırma adımına geçiyoruz. Gelelim asıl kısma, vergi e-haczi varsa Dijital Vergi Dairesi’nden çöz. Bloke Gelir İdaresi Başkanlığı’nın vergi, MTV veya trafik cezası e-haczinden kaynaklanıyorsa dijital.gib.gov.tr adresinden borcu öde veya taksitlendirme yap; ödeme sonrası e-haciz kaldırma yazısı bankalara elektronik olarak iletilir. Senin veya bir yakınının banka hesabına hiç önceden bildirim yapılmadan ani bloke veya vergi e-haczi konulduğu oldu mu? Ne kadar sürede açtırabildiniz, aşağıya yaz. Bir diğer önemli nokta, savcılık veya Sulh Ceza el koyması varsa UYAP’tan incele. Bankadan aldığın soruşturma dosya numarasını UYAP Vatandaş’tan kontrol et; hesabına bilmeden üçüncü bir kişinin gönderdiği bir transfer yüzünden tedbir konulduysa ilgili Cumhuriyet Başsavcılığı’na dekontlarınla ve ticari ya da kişisel işlemin gerçek kaynağını gösteren belgelerle tedbirin kaldırılması dilekçesi ver. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. MASAK 7 iş günü ve bloke kaldırma sırasını unutmamak için ekrandaki kontrol kartının ekran görüntüsünü alabilirsin. Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol. Savcılık tedbir kaldırma dilekçeni reddederse kaç gün içinde hangi hakimliğe itiraz edeceksin? Son olarak, ret gelirse Sulh Ceza Hakimliği’ne itiraz. Savcılık talebini reddederse 7 gün içinde Sulh Ceza Hakimliği’ne itiraz ederek özellikle maaş ve geçim hesabındaki haksız blokenin kaldırılmasını talep et. Süreç takvimi kaynağa göre değişir: MASAK geçici ertelemesi en fazla 7 iş günü sürer, vergi e-haczi ödeme veya yapılandırmayla 1 ila 3 günde kalkar, savcılık tedbirine ise Sulh Ceza’dan itiraz edilir. Banka hesabındaki MASAK, savcılık ve vergi e-haciz blokelerinin kaynağını öğrenip nasıl kaldıracağını artık biliyorsun; eğer bloke icra dairesinden geliyorsa ve maaş hesabının tamamı ya da emekli aylığın dondurulduysa ayrı bir kanun kalkanı devreye girer. Ekrandaki videoda icra banka blokesini 7 günde kaldırmayı gösteriyorum, oradan devam et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Banka hesabın aniden dondurulduysa ve e-Devlet’te icra dosyan görünmüyorsa hesabında vergi e-haczi, MASAK tedbiri ya da savcılık el koyması vardır."
+    },
+    {
+      "i": "s2",
+      "t": "Çağrı merkezleri telefonda 'bilgi veremiyoruz' deyip kapatır; şubeden hangi karar numarasını alıp blokeyi çözeceğine bakalım."
+    },
+    {
+      "i": "s3",
+      "t": "Öncelikle, bankadan resmi bloke karar numarasını al."
+    },
+    {
+      "i": "s4",
+      "t": "Çağrı merkezi genelde detay vermez; kimliğinle hesabının bulunduğu banka şubesine git ve Blokenin Hangi Kurum, Mahkeme veya Savcılık Dosya Numarasıyla Konulduğunu gösteren yazılı bilgi talebinde bulun."
+    },
+    {
+      "i": "s5",
+      "t": "Bunun yanında, MASAK geçici erteleme süresini bil."
+    },
+    {
+      "i": "s6",
+      "t": "MASAK kaynaklı şüpheli işlem incelemesinde işlemler genellikle en fazla 7 iş günü süreyle askıya alınır; bu sürede suç unsuru bulunmazsa veya savcılıktan yeni el koyma kararı gelmezse bloke kendiliğinden kalkar."
+    },
+    {
+      "i": "s7",
+      "t": "Banka çağrı merkezi sana hesabınızda kısıtlama var ama sebebini telefonda göremiyoruz, bekleyin derse vereceğin net cevap şu: Blokenin hangi kurum, dosya veya karar numarasıyla konulduğunu şubeden yazılı olarak öğrenme hakkım var."
+    },
+    {
+      "i": "s8",
+      "t": "Şimdi vergi e-haczi varsa onu kaldırma adımına geçiyoruz."
+    },
+    {
+      "i": "s9",
+      "t": "Gelelim asıl kısma, vergi e-haczi varsa Dijital Vergi Dairesi’nden çöz."
+    },
+    {
+      "i": "s10",
+      "t": "Bloke Gelir İdaresi Başkanlığı’nın vergi, MTV veya trafik cezası e-haczinden kaynaklanıyorsa dijital.gib.gov.tr adresinden borcu öde veya taksitlendirme yap; ödeme sonrası e-haciz kaldırma yazısı bankalara elektronik olarak iletilir."
+    },
+    {
+      "i": "s11",
+      "t": "Senin veya bir yakınının banka hesabına hiç önceden bildirim yapılmadan ani bloke veya vergi e-haczi konulduğu oldu mu?"
+    },
+    {
+      "i": "s12",
+      "t": "Ne kadar sürede açtırabildiniz, aşağıya yaz."
+    },
+    {
+      "i": "s13",
+      "t": "Bir diğer önemli nokta, savcılık veya Sulh Ceza el koyması varsa UYAP’tan incele."
+    },
+    {
+      "i": "s14",
+      "t": "Bankadan aldığın soruşturma dosya numarasını UYAP Vatandaş’tan kontrol et; hesabına bilmeden üçüncü bir kişinin gönderdiği bir transfer yüzünden tedbir konulduysa ilgili Cumhuriyet Başsavcılığı’na dekontlarınla ve ticari ya da kişisel işlemin gerçek kaynağını gösteren belgelerle tedbirin kaldırılması dilekçesi ver."
+    },
+    {
+      "i": "s15",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s16",
+      "t": "MASAK 7 iş günü ve bloke kaldırma sırasını unutmamak için ekrandaki kontrol kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s17",
+      "t": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol."
+    },
+    {
+      "i": "s18",
+      "t": "Savcılık tedbir kaldırma dilekçeni reddederse kaç gün içinde hangi hakimliğe itiraz edeceksin?"
+    },
+    {
+      "i": "s19",
+      "t": "Son olarak, ret gelirse Sulh Ceza Hakimliği’ne itiraz."
+    },
+    {
+      "i": "s20",
+      "t": "Savcılık talebini reddederse 7 gün içinde Sulh Ceza Hakimliği’ne itiraz ederek özellikle maaş ve geçim hesabındaki haksız blokenin kaldırılmasını talep et."
+    },
+    {
+      "i": "s21",
+      "t": "Süreç takvimi kaynağa göre değişir: MASAK geçici ertelemesi en fazla 7 iş günü sürer, vergi e-haczi ödeme veya yapılandırmayla 1 ila 3 günde kalkar, savcılık tedbirine ise Sulh Ceza’dan itiraz edilir."
+    },
+    {
+      "i": "s22",
+      "t": "Banka hesabındaki MASAK, savcılık ve vergi e-haciz blokelerinin kaynağını öğrenip nasıl kaldıracağını artık biliyorsun; eğer bloke icra dairesinden geliyorsa ve maaş hesabının tamamı ya da emekli aylığın dondurulduysa ayrı bir kanun kalkanı devreye girer."
+    },
+    {
+      "i": "s23",
+      "t": "Ekrandaki videoda icra banka blokesini 7 günde kaldırmayı gösteriyorum, oradan devam et."
+    }
+  ],
+  "hook": "Banka hesabın aniden dondurulduysa ve e-Devlet’te icra dosyan görünmüyorsa hesabında vergi e-haczi, MASAK tedbiri ya da savcılık el koyması vardır. Çağrı merkezleri telefonda 'bilgi veremiyoruz' deyip kapatır; şubeden hangi karar numarasını alıp blokeyi çözeceğine bakalım.",
+  "titleShort": "Banka hesabın aniden dondurulduysa ve e-Devlet’te icra"
+}

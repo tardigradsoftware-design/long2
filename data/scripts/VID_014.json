@@ -1,0 +1,109 @@
+{
+  "id": "VID_014",
+  "endScreenId": "VID_006",
+  "text": "Telefonuna bir bildirim düştü: Hiç girmediğin bir siteden kredi kartından binlerce lira çekilmiş. Panikle sadece bankayı arayıp beklemek yetmez; bankacılıkta ters ibraz yani chargeback sürecini doğru kurmazsan iaden aylarca sürünür. Özellikle 3D Secure kuralını dilekçeye işleyenler parayı çok daha hızlı geri alıyor. Öncelikle, kartı saniyeler içinde kalıcı kapatmak. Bilgin dışında harcama SMS’i geldiği an mobil bankacılığa gir, Kartlarım ve Kart Ayarları menüsünden kartı sadece internete kapatmakla kalma, Kayıp veya Çalıntı seçeneğiyle kalıcı iptal edip yeni kart talep et; böylece art arda çekimleri kesersin. Bunun yanında, işlemin dönem içine düşmesini bekle ve itiraz formu aç. Harcama provizyondan çıkıp Dönem İçi Hareketler ekranına düştüğünde bankanın uygulamasındaki Harcama İtirazı menüsüne gir veya bankanın resmi harcama itiraz dilekçesini doldurup imzalayarak destek e-postasına gönder. Gerekçe kutusunda haberin olmayan işlemse Kart bilgim dışında harcama yapıldı, ürün gelmediyse Mal veya hizmet teslim edilmedi seçeneğini işaretle. Banka temsilcisi sana kart şifrenizle işlem yapılmış, bu harcama sizin sorumluluğunuzda, iade çıkmaz derse vereceğin net cevap şu: İşlem 3D Secure SMS onayım olmadan gerçekleşmiştir, harcama itirazımı yazılı olarak kayıt altına alın. Şimdi dilekçeye mutlaka yazacağın o kritik kurala geçiyoruz. Gelelim asıl kısma, 3D Secure kuralını dilekçeye mutlaka yazmak. Telefonuna 3D Secure tek kullanımlık şifre gelmeden kartından para çekildiyse, Yargıtay kararlarına göre güvenlik zaafı bankaya aittir; dilekçende 3D Secure onayı olmadan işlem yapıldığını açıkça vurgula. Senin veya bir yakınının kartından haberin olmadan internet alışverişi çekildiği oldu mu? Banka ne kadar sürede iade yaptı, aşağıya yaz ki herkes süreci bilsin. Bir diğer önemli nokta, süreyi kaçırma. Ters ibraz başvurusu işlem tarihinden itibaren uluslararası kart kurallarına göre genellikle 120 güne kadar yapılabilir; ancak ilk 30 gün içinde başvurmak süreci çok hızlandırır. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. Acil müdahale sırasını unutmamak için ekrandaki ters ibraz kontrol kartının ekran görüntüsünü alabilirsin. Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol. Peki banka harcama itirazını reddederse hangi ücretsiz üst hakem heyetine gideceksin? Son olarak, banka reddederse B planı. Banka itirazına olumsuz dönerse elindeki itiraz formu, ekstre ve varsa savcılık tutanağıyla e-Devlet’ten Türkiye Bankalar Birliği Bireysel Müşteri Hakem Heyeti’ne ücretsiz başvurarak paranı geri alırsın. Süreç takvimi şöyledir: Bankalar ters ibraz incelemesini genellikle 30 ila 45 gün içinde tamamlar; haksız ret gelirse TBB Hakem Heyeti ortalama 60 ila 90 günde ücretsiz ve bağlayıcı karar verir. Kredi kartındaki izinsiz çekimi ters ibrazla nasıl geri alacağını artık biliyorsun; kart ekstreni açmışken bankanın her yıl kestiği yıllık üyelik aidatlarını da geriye dönük 10 yıla kadar nakit geri alabilirsin. Ekrandaki videoda tam e-Devlet başvuru adımlarını gösteriyorum, hemen oradan devam et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Telefonuna bir bildirim düştü: Hiç girmediğin bir siteden kredi kartından binlerce lira çekilmiş."
+    },
+    {
+      "i": "s2",
+      "t": "Panikle sadece bankayı arayıp beklemek yetmez; bankacılıkta ters ibraz yani chargeback sürecini doğru kurmazsan iaden aylarca sürünür."
+    },
+    {
+      "i": "s3",
+      "t": "Özellikle 3D Secure kuralını dilekçeye işleyenler parayı çok daha hızlı geri alıyor."
+    },
+    {
+      "i": "s4",
+      "t": "Öncelikle, kartı saniyeler içinde kalıcı kapatmak."
+    },
+    {
+      "i": "s5",
+      "t": "Bilgin dışında harcama SMS’i geldiği an mobil bankacılığa gir, Kartlarım ve Kart Ayarları menüsünden kartı sadece internete kapatmakla kalma, Kayıp veya Çalıntı seçeneğiyle kalıcı iptal edip yeni kart talep et; böylece art arda çekimleri kesersin."
+    },
+    {
+      "i": "s6",
+      "t": "Bunun yanında, işlemin dönem içine düşmesini bekle ve itiraz formu aç."
+    },
+    {
+      "i": "s7",
+      "t": "Harcama provizyondan çıkıp Dönem İçi Hareketler ekranına düştüğünde bankanın uygulamasındaki Harcama İtirazı menüsüne gir veya bankanın resmi harcama itiraz dilekçesini doldurup imzalayarak destek e-postasına gönder."
+    },
+    {
+      "i": "s8",
+      "t": "Gerekçe kutusunda haberin olmayan işlemse Kart bilgim dışında harcama yapıldı, ürün gelmediyse Mal veya hizmet teslim edilmedi seçeneğini işaretle."
+    },
+    {
+      "i": "s9",
+      "t": "Banka temsilcisi sana kart şifrenizle işlem yapılmış, bu harcama sizin sorumluluğunuzda, iade çıkmaz derse vereceğin net cevap şu: İşlem 3D Secure SMS onayım olmadan gerçekleşmiştir, harcama itirazımı yazılı olarak kayıt altına alın."
+    },
+    {
+      "i": "s10",
+      "t": "Şimdi dilekçeye mutlaka yazacağın o kritik kurala geçiyoruz."
+    },
+    {
+      "i": "s11",
+      "t": "Gelelim asıl kısma, 3D Secure kuralını dilekçeye mutlaka yazmak."
+    },
+    {
+      "i": "s12",
+      "t": "Telefonuna 3D Secure tek kullanımlık şifre gelmeden kartından para çekildiyse, Yargıtay kararlarına göre güvenlik zaafı bankaya aittir; dilekçende 3D Secure onayı olmadan işlem yapıldığını açıkça vurgula."
+    },
+    {
+      "i": "s13",
+      "t": "Senin veya bir yakınının kartından haberin olmadan internet alışverişi çekildiği oldu mu?"
+    },
+    {
+      "i": "s14",
+      "t": "Banka ne kadar sürede iade yaptı, aşağıya yaz ki herkes süreci bilsin."
+    },
+    {
+      "i": "s15",
+      "t": "Bir diğer önemli nokta, süreyi kaçırma."
+    },
+    {
+      "i": "s16",
+      "t": "Ters ibraz başvurusu işlem tarihinden itibaren uluslararası kart kurallarına göre genellikle 120 güne kadar yapılabilir; ancak ilk 30 gün içinde başvurmak süreci çok hızlandırır."
+    },
+    {
+      "i": "s17",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s18",
+      "t": "Acil müdahale sırasını unutmamak için ekrandaki ters ibraz kontrol kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s19",
+      "t": "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol."
+    },
+    {
+      "i": "s20",
+      "t": "Peki banka harcama itirazını reddederse hangi ücretsiz üst hakem heyetine gideceksin?"
+    },
+    {
+      "i": "s21",
+      "t": "Son olarak, banka reddederse B planı."
+    },
+    {
+      "i": "s22",
+      "t": "Banka itirazına olumsuz dönerse elindeki itiraz formu, ekstre ve varsa savcılık tutanağıyla e-Devlet’ten Türkiye Bankalar Birliği Bireysel Müşteri Hakem Heyeti’ne ücretsiz başvurarak paranı geri alırsın."
+    },
+    {
+      "i": "s23",
+      "t": "Süreç takvimi şöyledir: Bankalar ters ibraz incelemesini genellikle 30 ila 45 gün içinde tamamlar; haksız ret gelirse TBB Hakem Heyeti ortalama 60 ila 90 günde ücretsiz ve bağlayıcı karar verir."
+    },
+    {
+      "i": "s24",
+      "t": "Kredi kartındaki izinsiz çekimi ters ibrazla nasıl geri alacağını artık biliyorsun; kart ekstreni açmışken bankanın her yıl kestiği yıllık üyelik aidatlarını da geriye dönük 10 yıla kadar nakit geri alabilirsin."
+    },
+    {
+      "i": "s25",
+      "t": "Ekrandaki videoda tam e-Devlet başvuru adımlarını gösteriyorum, hemen oradan devam et."
+    }
+  ],
+  "hook": "Telefonuna bir bildirim düştü: Hiç girmediğin bir siteden kredi kartından binlerce lira çekilmiş. Panikle sadece bankayı arayıp beklemek yetmez; bankacılıkta ters ibraz yani chargeback sürecini doğru kurmazsan iaden aylarca sürünür.",
+  "titleShort": "Telefonuna bir bildirim düştü: Hiç girmediğin bir"
+}

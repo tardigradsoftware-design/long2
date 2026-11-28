@@ -1,0 +1,101 @@
+{
+  "id": "VID_151",
+  "endScreenId": "VID_090",
+  "text": "Yüksek Hızlı Tren veya TCDD biletini iptal ederken ya da uzun rötar yaşadığında standart ile esnek bilet farkını bilmezsen paranı yakarsın. Özellikle tren rötar yaptığında gişeden alman gereken o tek belgeyi unutmamak için tüm yolcu haklarına hızlıca bakalım. İlk hamle, bilet türüne göre iptal ve kesinti sürelerini bilmek. Esnek biletlerde tren hareket saatine 1 saat kalana kadar yüzde 100 kesintisiz iade veya 6 ay geçerli açık bilete çevirme hakkın vardır. Standart biletlerde hareket gününden önceki gün iade yaparsan yüzde 10, hareket günü trene 1 saat kalana kadar iade yaparsan yüzde 20 kesintiyle paran kartına geri yatar. Hemen ardından, EYBİS uygulaması veya web üzerinden saniyeler içinde iade al. e-Bilet yani ebilet.tcddtasimacilik.gov.tr ekranına gir, Biletlerim sekmesinden PNR ve soyadını yaz, İptal Et veya Açığa Al butonuna tıkla; istasyona gitmeden iade doğrudan ödeme yaptığın karta işlenir. Gişe görevlisi sana sefer gecikti ama bu bizim kontrolümüzde değil, promosyon bilette iade yapamayız derse vereceğin net cevap şu: TCDD kaynaklı iptal ve gecikmede bilet türüne bakılmaksızın kesintisiz tam iade hakkım vardır, gecikme belgemi düzenleyin. Şimdi sefer iptali ve gecikme haklarına geçiyoruz. Sıradaki hamle, sefer iptali ve gecikmede kesintisiz tam iade. Tren seferi TCDD kaynaklı iptal edilirse veya önemli gecikme yaşanırsa bilet türün kampanyalı olsa bile hiçbir kesinti yapılmadan yüzde 100 para iadesi veya bir sonraki ilk uygun trende ücretsiz seyahat hakkın doğar. Sen de YHT veya TCDD tren biletini iptal ederken kesintiyle karşılaştın mı ya da uzun rötar yaşadın mı? Süreci nasıl çözdün, aşağıya yaz. Atlamaman gereken detay, trenin uzun rötarında gecikme belgesi al. Sefer 1 saati aşan gecikmeyle ulaşırsa varış garındaki gişeden Gecikme Tespit Belgesi al; bu belgeyle aktarma kayıpların veya konaklama mağduriyetin için TCDD müşteri hizmetlerinden tazminat ve bilet indirimi talep edebilirsin. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. YHT esnek-standart kesinti oranlarını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin. Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol. Haksız kesinti yapılır veya iaden gecikirse hangi iki resmi kanaldan paranı alacaksın? Son aşamada, hak ihlali durumunda şikayet kanalı. Haksız kesinti veya iade gecikmesinde PNR numaran ve dekontunla 444 82 33 hattına ve e-Devlet Tüketici Hakem Heyeti’ne ücretsiz başvur. Süreç takvimi hızlıdır: EYBİS üzerinden yapılan iptallerde tutar banka işlemine göre genellikle 3 ila 7 iş gününde kartına döner; haksız kesintide CİMER ve TÜBİS paranı geri aldırır. YHT ve TCDD tren biletinde iptal, açık bilet ve rötar haklarını öğrendin; şehirlerarası yolculuğunu tren yerine otobüsle yapıyorsan yazıhanenin 'bilet yandı' sözüne karşı 24 saat tam iade ve kayıp bagaj hakların da aynı netlikle korunuyor. Ekrandaki videoda otobüs yolcu haklarını anlattım, oradan devam et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Yüksek Hızlı Tren veya TCDD biletini iptal ederken ya da uzun rötar yaşadığında standart ile esnek bilet farkını bilmezsen paranı yakarsın."
+    },
+    {
+      "i": "s2",
+      "t": "Özellikle tren rötar yaptığında gişeden alman gereken o tek belgeyi unutmamak için tüm yolcu haklarına hızlıca bakalım."
+    },
+    {
+      "i": "s3",
+      "t": "İlk hamle, bilet türüne göre iptal ve kesinti sürelerini bilmek."
+    },
+    {
+      "i": "s4",
+      "t": "Esnek biletlerde tren hareket saatine 1 saat kalana kadar yüzde 100 kesintisiz iade veya 6 ay geçerli açık bilete çevirme hakkın vardır."
+    },
+    {
+      "i": "s5",
+      "t": "Standart biletlerde hareket gününden önceki gün iade yaparsan yüzde 10, hareket günü trene 1 saat kalana kadar iade yaparsan yüzde 20 kesintiyle paran kartına geri yatar."
+    },
+    {
+      "i": "s6",
+      "t": "Hemen ardından, EYBİS uygulaması veya web üzerinden saniyeler içinde iade al. e-Bilet yani ebilet.tcddtasimacilik.gov.tr ekranına gir, Biletlerim sekmesinden PNR ve soyadını yaz, İptal Et veya Açığa Al butonuna tıkla; istasyona gitmeden iade doğrudan ödeme yaptığın karta işlenir."
+    },
+    {
+      "i": "s7",
+      "t": "Gişe görevlisi sana sefer gecikti ama bu bizim kontrolümüzde değil, promosyon bilette iade yapamayız derse vereceğin net cevap şu: TCDD kaynaklı iptal ve gecikmede bilet türüne bakılmaksızın kesintisiz tam iade hakkım vardır, gecikme belgemi düzenleyin."
+    },
+    {
+      "i": "s8",
+      "t": "Şimdi sefer iptali ve gecikme haklarına geçiyoruz."
+    },
+    {
+      "i": "s9",
+      "t": "Sıradaki hamle, sefer iptali ve gecikmede kesintisiz tam iade."
+    },
+    {
+      "i": "s10",
+      "t": "Tren seferi TCDD kaynaklı iptal edilirse veya önemli gecikme yaşanırsa bilet türün kampanyalı olsa bile hiçbir kesinti yapılmadan yüzde 100 para iadesi veya bir sonraki ilk uygun trende ücretsiz seyahat hakkın doğar."
+    },
+    {
+      "i": "s11",
+      "t": "Sen de YHT veya TCDD tren biletini iptal ederken kesintiyle karşılaştın mı ya da uzun rötar yaşadın mı?"
+    },
+    {
+      "i": "s12",
+      "t": "Süreci nasıl çözdün, aşağıya yaz."
+    },
+    {
+      "i": "s13",
+      "t": "Atlamaman gereken detay, trenin uzun rötarında gecikme belgesi al."
+    },
+    {
+      "i": "s14",
+      "t": "Sefer 1 saati aşan gecikmeyle ulaşırsa varış garındaki gişeden Gecikme Tespit Belgesi al; bu belgeyle aktarma kayıpların veya konaklama mağduriyetin için TCDD müşteri hizmetlerinden tazminat ve bilet indirimi talep edebilirsin."
+    },
+    {
+      "i": "s15",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s16",
+      "t": "YHT esnek-standart kesinti oranlarını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s17",
+      "t": "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol."
+    },
+    {
+      "i": "s18",
+      "t": "Haksız kesinti yapılır veya iaden gecikirse hangi iki resmi kanaldan paranı alacaksın?"
+    },
+    {
+      "i": "s19",
+      "t": "Son aşamada, hak ihlali durumunda şikayet kanalı."
+    },
+    {
+      "i": "s20",
+      "t": "Haksız kesinti veya iade gecikmesinde PNR numaran ve dekontunla 444 82 33 hattına ve e-Devlet Tüketici Hakem Heyeti’ne ücretsiz başvur."
+    },
+    {
+      "i": "s21",
+      "t": "Süreç takvimi hızlıdır: EYBİS üzerinden yapılan iptallerde tutar banka işlemine göre genellikle 3 ila 7 iş gününde kartına döner; haksız kesintide CİMER ve TÜBİS paranı geri aldırır."
+    },
+    {
+      "i": "s22",
+      "t": "YHT ve TCDD tren biletinde iptal, açık bilet ve rötar haklarını öğrendin; şehirlerarası yolculuğunu tren yerine otobüsle yapıyorsan yazıhanenin 'bilet yandı' sözüne karşı 24 saat tam iade ve kayıp bagaj hakların da aynı netlikle korunuyor."
+    },
+    {
+      "i": "s23",
+      "t": "Ekrandaki videoda otobüs yolcu haklarını anlattım, oradan devam et."
+    }
+  ],
+  "hook": "Yüksek Hızlı Tren veya TCDD biletini iptal ederken ya da uzun rötar yaşadığında standart ile esnek bilet farkını bilmezsen paranı yakarsın. Özellikle tren rötar yaptığında gişeden alman gereken o tek belgeyi unutmamak için tüm yolcu haklarına hızlıca bakalım.",
+  "titleShort": "Yüksek Hızlı Tren veya TCDD biletini iptal"
+}

@@ -1,0 +1,109 @@
+{
+  "id": "VID_111",
+  "endScreenId": "VID_025",
+  "text": "Elektrik, su veya doğalgaz faturan kullanımın hiç değişmediği halde bir anda iki üç katına fırladıysa sessizce ödeme. Ama itiraz etmeden doğrudan ödersen düzeltme zorlaşır; aboneliğin kesilmeden ihtirazi kayıtla nasıl güvende kalacağına ve sayacı nasıl test ettireceğine hemen geçelim. Başlangıçta, sayaç endeksini kendi gözünle kontrol etmek. Faturanın üzerindeki Son Endeks rakamını evindeki elektrik, su veya doğalgaz sayacının ekranındaki güncel rakamla karşılaştır ve tarihli fotoğraf çek. Eğer faturadaki rakam sayacın üstündeki rakamdan büyükse açıkça yanlış okuma yapılmıştır. Devamında, son ödeme tarihinden önce resmi itiraz kaydı açmak. Dağıtım şirketinin veya belediye su idaresinin online işlemler ekranından Fatura İtirazı ve Sayaç Muayene Talebi oluştur; çektiğin sayaç fotoğrafını ve geçmiş 6 aylık ortalama faturalarını ekle. Dağıtım şirketi gişesi sana sayaç ne yazdıysa tüketimin odur, faturayı ödeyip git, itiraz etsen de değişmez derse vereceğin net cevap şu: Son ödeme tarihi geçmeden resmi sayaç muayene talebimi açıyorum ve itiraz kayıt numaramı yazılı istiyorum. Şimdi sayaç laboratuvar testi ve ücret kuralına geçiyoruz. Bundan sonra, sayaç laboratuvar testi ve ücret kuralı. Kurum sayacını söküp yerine yedek sayaç takarak Sanayi ve Teknoloji Bakanlığı denetimindeki muayene istasyonuna gönderir. Sayaç hatalı veya hızlı dönüyor çıkarsa hiçbir muayene ücreti ödemezsin ve son faturaların geriye dönük ortalama tüketimine göre yeniden hesaplanır. Sana da bir ay normalin üç dört katı gelen akıl almaz elektrik, su veya doğalgaz faturası oldu mu? Sayaç testinden ne sonuç çıktı, aşağıya yaz. Unutmaman gereken nokta, icra ve kesme riskine karşı ödeme taktiği. İtiraz sürerken aboneliğinin kesilmemesi için faturaya İhtirazi kayıtla ödenmiştir notu düşerek ödeyebilir; hata tespit edildiğinde tüm fazlalığı nakit ya da sonraki faturalardan indirimle geri alırsın. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. Sayaç kontrolü ve ihtirazi kayıt adımını unutmamak için ekrandaki fatura itiraz kartının ekran görüntüsünü alabilirsin. Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol. Dağıtım şirketi haklı itirazını reddederse hangi iki resmi e-Devlet kanalına başvuracaksın? Kapanışta, kurum reddederse B planı. Haksız ret gelirse sayaç fotoğrafı ve geçmiş faturalarla e-Devlet’ten EPDK’ya ve Tüketici Hakem Heyeti’ne ücretsiz başvur. Süreç takvimi nettir: Sanayi ve Teknoloji Bakanlığı laboratuvarında sayaç hatalı çıkarsa test ücreti alınmaz, faturan düzeltilir ve ihtirazi kayıtla ödediğin fazla tutar doğrudan hesabına iade edilir. Normalin kat kat üstünde gelen elektrik, su ve doğalgaz faturasında sayaç muayenesi ve itiraz yolunu öğrendin; elektrik tarafında voltaj dalgalanması yüzünden kombin veya beyaz eşyan arızalandıysa tüm tamir masrafını da dağıtım şirketi ödemek zorundadır. Ekrandaki videoda cihaz hasarı tazminatını anlattım, hemen bak.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Elektrik, su veya doğalgaz faturan kullanımın hiç değişmediği halde bir anda iki üç katına fırladıysa sessizce ödeme."
+    },
+    {
+      "i": "s2",
+      "t": "Ama itiraz etmeden doğrudan ödersen düzeltme zorlaşır; aboneliğin kesilmeden ihtirazi kayıtla nasıl güvende kalacağına ve sayacı nasıl test ettireceğine hemen geçelim."
+    },
+    {
+      "i": "s3",
+      "t": "Başlangıçta, sayaç endeksini kendi gözünle kontrol etmek."
+    },
+    {
+      "i": "s4",
+      "t": "Faturanın üzerindeki Son Endeks rakamını evindeki elektrik, su veya doğalgaz sayacının ekranındaki güncel rakamla karşılaştır ve tarihli fotoğraf çek."
+    },
+    {
+      "i": "s5",
+      "t": "Eğer faturadaki rakam sayacın üstündeki rakamdan büyükse açıkça yanlış okuma yapılmıştır."
+    },
+    {
+      "i": "s6",
+      "t": "Devamında, son ödeme tarihinden önce resmi itiraz kaydı açmak."
+    },
+    {
+      "i": "s7",
+      "t": "Dağıtım şirketinin veya belediye su idaresinin online işlemler ekranından Fatura İtirazı ve Sayaç Muayene Talebi oluştur; çektiğin sayaç fotoğrafını ve geçmiş 6 aylık ortalama faturalarını ekle."
+    },
+    {
+      "i": "s8",
+      "t": "Dağıtım şirketi gişesi sana sayaç ne yazdıysa tüketimin odur, faturayı ödeyip git, itiraz etsen de değişmez derse vereceğin net cevap şu: Son ödeme tarihi geçmeden resmi sayaç muayene talebimi açıyorum ve itiraz kayıt numaramı yazılı istiyorum."
+    },
+    {
+      "i": "s9",
+      "t": "Şimdi sayaç laboratuvar testi ve ücret kuralına geçiyoruz."
+    },
+    {
+      "i": "s10",
+      "t": "Bundan sonra, sayaç laboratuvar testi ve ücret kuralı."
+    },
+    {
+      "i": "s11",
+      "t": "Kurum sayacını söküp yerine yedek sayaç takarak Sanayi ve Teknoloji Bakanlığı denetimindeki muayene istasyonuna gönderir."
+    },
+    {
+      "i": "s12",
+      "t": "Sayaç hatalı veya hızlı dönüyor çıkarsa hiçbir muayene ücreti ödemezsin ve son faturaların geriye dönük ortalama tüketimine göre yeniden hesaplanır."
+    },
+    {
+      "i": "s13",
+      "t": "Sana da bir ay normalin üç dört katı gelen akıl almaz elektrik, su veya doğalgaz faturası oldu mu?"
+    },
+    {
+      "i": "s14",
+      "t": "Sayaç testinden ne sonuç çıktı, aşağıya yaz."
+    },
+    {
+      "i": "s15",
+      "t": "Unutmaman gereken nokta, icra ve kesme riskine karşı ödeme taktiği."
+    },
+    {
+      "i": "s16",
+      "t": "İtiraz sürerken aboneliğinin kesilmemesi için faturaya İhtirazi kayıtla ödenmiştir notu düşerek ödeyebilir; hata tespit edildiğinde tüm fazlalığı nakit ya da sonraki faturalardan indirimle geri alırsın."
+    },
+    {
+      "i": "s17",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s18",
+      "t": "Sayaç kontrolü ve ihtirazi kayıt adımını unutmamak için ekrandaki fatura itiraz kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s19",
+      "t": "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol."
+    },
+    {
+      "i": "s20",
+      "t": "Dağıtım şirketi haklı itirazını reddederse hangi iki resmi e-Devlet kanalına başvuracaksın?"
+    },
+    {
+      "i": "s21",
+      "t": "Kapanışta, kurum reddederse B planı."
+    },
+    {
+      "i": "s22",
+      "t": "Haksız ret gelirse sayaç fotoğrafı ve geçmiş faturalarla e-Devlet’ten EPDK’ya ve Tüketici Hakem Heyeti’ne ücretsiz başvur."
+    },
+    {
+      "i": "s23",
+      "t": "Süreç takvimi nettir: Sanayi ve Teknoloji Bakanlığı laboratuvarında sayaç hatalı çıkarsa test ücreti alınmaz, faturan düzeltilir ve ihtirazi kayıtla ödediğin fazla tutar doğrudan hesabına iade edilir."
+    },
+    {
+      "i": "s24",
+      "t": "Normalin kat kat üstünde gelen elektrik, su ve doğalgaz faturasında sayaç muayenesi ve itiraz yolunu öğrendin; elektrik tarafında voltaj dalgalanması yüzünden kombin veya beyaz eşyan arızalandıysa tüm tamir masrafını da dağıtım şirketi ödemek zorundadır."
+    },
+    {
+      "i": "s25",
+      "t": "Ekrandaki videoda cihaz hasarı tazminatını anlattım, hemen bak."
+    }
+  ],
+  "hook": "Elektrik, su veya doğalgaz faturan kullanımın hiç değişmediği halde bir anda iki üç katına fırladıysa sessizce ödeme. Ama itiraz etmeden doğrudan ödersen düzeltme zorlaşır; aboneliğin kesilmeden ihtirazi kayıtla nasıl güvende kalacağına ve sayacı nasıl test ettireceğine hemen geçelim.",
+  "titleShort": "Elektrik, su veya doğalgaz faturan kullanımın hiç"
+}

@@ -1,0 +1,105 @@
+{
+  "id": "VID_023",
+  "endScreenId": "VID_007",
+  "text": "Patronun maaşının asgari ücret kısmını bankaya yatırıp kalanını elden veriyorsa, sadece bugünkü gelirin değil kıdem tazminatın ve gelecekteki emekli maaşın da yarı yarıya eriyor. Üstelik işten atılma korkusu yaşamadan, kimliğini gizleyerek resmi müfettiş denetimi başlatmanın yasal yolu var. İlk nokta, e-Devlet’ten gerçek prim matrahını kontrol etmek. e-Devlet’e gir, arama çubuğuna SGK Tescil ve Hizmet Dökümü yaz, Barkodlu Belge Oluştur butonuna bas. Her ayın karşısındaki Prime Esas Kazanç sütunundaki brüt tutara bak; gerçek maaşından düşükse eksik sigorta bildirimi yapılıyor demektir. İkinci nokta, elden ödemeyi ispatlayacak delilleri işten ayrılmadan toplamak. İşe girerken insan kaynaklarından gelen maaş teklifi e-postasını, elden ödeme günlerinde gelen WhatsApp mesajlarını, o tarihlerde kendi banka hesabına bankamatikten yatırdığın düzenli nakit dekontlarını ve varsa şirket içi imzalı elden ödeme pusulalarının fotoğrafını arşivle. Patronun sana sigortanı yüksek gösterirsek eline daha az para geçer, bu senin iyiliğin için derse vereceğin net cevap şu: Eksik prim hem kıdem tazminatımı hem emekli maaşımı yakıyor, maaşımın tamamının gerçek tutardan yatırılmasını istiyorum. Şimdi kimliğini gizleyerek resmi denetim başlatma adımına geçiyoruz. Üçüncü nokta, kimliğini gizleyerek resmi denetim başlatmak. ALO 170 Çalışma Hayatım iletişim merkezini ara veya e-Devlet’te CİMER üzerinden Çalışma ve Sosyal Güvenlik Bakanlığı’nı seçerek eksik prim ihbarı yap; müfettiş incelemesinde ihbar eden işçinin kimliği gizli tutulur. Senin çalıştığın veya daha önce çalıştığın işyerinde de maaşın asgari ücret kısmı bankaya, kalanı elden mi ödeniyordu? Aşağıya yaz, bu mağduriyetin boyutunu görelim. Dördüncü nokta, haklı fesihle gerçek maaştan kıdem tazminatı almak. SGK priminin gerçek ücret üzerinden yatırılmaması İş Kanunu madde 24/2 gereği kesin haklı fesih sebebidir. Noterden bu gerekçeyle fesih ihtarnamesi çekip arabuluculuğa ve iş mahkemesine başvur; mahkeme meslek odalarından emsal ücret sorarak kıdem tazminatını gerçek maaşın üzerinden hesaplatır. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. Delil listesini ve ALO 170 adımını unutmamak için ekrandaki kontrol kartının ekran görüntüsünü alabilirsin. Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol. Peki geçmiş yıllarda eksik yatan tüm sigorta primlerini işverene geriye dönük nasıl tamamlatacaksın? Son nokta, geriye dönük 5 yıllık hizmet tespit davası. İşten ayrıldıktan itibaren 5 yıl içinde prim düzeltme davası açarak eksik yatan tüm sigorta primlerini işverene faiziyle tamamlatabilirsin. Süreç takvimi şöyledir: ALO 170 denetimi işyerinde resmi tutanak oluşturur; haklı fesih sonrası arabuluculuk 3 ila 4 haftada biter ve 5 yıl geriye dönük primlerin işverenden tahsil edilir. Elden maaş ve eksik SGK primini nasıl ispatlayacağını öğrendin; bu durum sana aynı zamanda kendi isteğinle ayrılıp tüm kıdem tazminatını alma hakkı verir. Ekrandaki videoda haklı fesih noter ihtarnamesini hatasız nasıl çekeceğini adım adım gösteriyorum, oradan devam et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Patronun maaşının asgari ücret kısmını bankaya yatırıp kalanını elden veriyorsa, sadece bugünkü gelirin değil kıdem tazminatın ve gelecekteki emekli maaşın da yarı yarıya eriyor."
+    },
+    {
+      "i": "s2",
+      "t": "Üstelik işten atılma korkusu yaşamadan, kimliğini gizleyerek resmi müfettiş denetimi başlatmanın yasal yolu var."
+    },
+    {
+      "i": "s3",
+      "t": "İlk nokta, e-Devlet’ten gerçek prim matrahını kontrol etmek. e-Devlet’e gir, arama çubuğuna SGK Tescil ve Hizmet Dökümü yaz, Barkodlu Belge Oluştur butonuna bas."
+    },
+    {
+      "i": "s4",
+      "t": "Her ayın karşısındaki Prime Esas Kazanç sütunundaki brüt tutara bak; gerçek maaşından düşükse eksik sigorta bildirimi yapılıyor demektir."
+    },
+    {
+      "i": "s5",
+      "t": "İkinci nokta, elden ödemeyi ispatlayacak delilleri işten ayrılmadan toplamak."
+    },
+    {
+      "i": "s6",
+      "t": "İşe girerken insan kaynaklarından gelen maaş teklifi e-postasını, elden ödeme günlerinde gelen WhatsApp mesajlarını, o tarihlerde kendi banka hesabına bankamatikten yatırdığın düzenli nakit dekontlarını ve varsa şirket içi imzalı elden ödeme pusulalarının fotoğrafını arşivle."
+    },
+    {
+      "i": "s7",
+      "t": "Patronun sana sigortanı yüksek gösterirsek eline daha az para geçer, bu senin iyiliğin için derse vereceğin net cevap şu: Eksik prim hem kıdem tazminatımı hem emekli maaşımı yakıyor, maaşımın tamamının gerçek tutardan yatırılmasını istiyorum."
+    },
+    {
+      "i": "s8",
+      "t": "Şimdi kimliğini gizleyerek resmi denetim başlatma adımına geçiyoruz."
+    },
+    {
+      "i": "s9",
+      "t": "Üçüncü nokta, kimliğini gizleyerek resmi denetim başlatmak."
+    },
+    {
+      "i": "s10",
+      "t": "ALO 170 Çalışma Hayatım iletişim merkezini ara veya e-Devlet’te CİMER üzerinden Çalışma ve Sosyal Güvenlik Bakanlığı’nı seçerek eksik prim ihbarı yap; müfettiş incelemesinde ihbar eden işçinin kimliği gizli tutulur."
+    },
+    {
+      "i": "s11",
+      "t": "Senin çalıştığın veya daha önce çalıştığın işyerinde de maaşın asgari ücret kısmı bankaya, kalanı elden mi ödeniyordu?"
+    },
+    {
+      "i": "s12",
+      "t": "Aşağıya yaz, bu mağduriyetin boyutunu görelim."
+    },
+    {
+      "i": "s13",
+      "t": "Dördüncü nokta, haklı fesihle gerçek maaştan kıdem tazminatı almak."
+    },
+    {
+      "i": "s14",
+      "t": "SGK priminin gerçek ücret üzerinden yatırılmaması İş Kanunu madde 24/2 gereği kesin haklı fesih sebebidir."
+    },
+    {
+      "i": "s15",
+      "t": "Noterden bu gerekçeyle fesih ihtarnamesi çekip arabuluculuğa ve iş mahkemesine başvur; mahkeme meslek odalarından emsal ücret sorarak kıdem tazminatını gerçek maaşın üzerinden hesaplatır."
+    },
+    {
+      "i": "s16",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s17",
+      "t": "Delil listesini ve ALO 170 adımını unutmamak için ekrandaki kontrol kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s18",
+      "t": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol."
+    },
+    {
+      "i": "s19",
+      "t": "Peki geçmiş yıllarda eksik yatan tüm sigorta primlerini işverene geriye dönük nasıl tamamlatacaksın?"
+    },
+    {
+      "i": "s20",
+      "t": "Son nokta, geriye dönük 5 yıllık hizmet tespit davası."
+    },
+    {
+      "i": "s21",
+      "t": "İşten ayrıldıktan itibaren 5 yıl içinde prim düzeltme davası açarak eksik yatan tüm sigorta primlerini işverene faiziyle tamamlatabilirsin."
+    },
+    {
+      "i": "s22",
+      "t": "Süreç takvimi şöyledir: ALO 170 denetimi işyerinde resmi tutanak oluşturur; haklı fesih sonrası arabuluculuk 3 ila 4 haftada biter ve 5 yıl geriye dönük primlerin işverenden tahsil edilir."
+    },
+    {
+      "i": "s23",
+      "t": "Elden maaş ve eksik SGK primini nasıl ispatlayacağını öğrendin; bu durum sana aynı zamanda kendi isteğinle ayrılıp tüm kıdem tazminatını alma hakkı verir."
+    },
+    {
+      "i": "s24",
+      "t": "Ekrandaki videoda haklı fesih noter ihtarnamesini hatasız nasıl çekeceğini adım adım gösteriyorum, oradan devam et."
+    }
+  ],
+  "hook": "Patronun maaşının asgari ücret kısmını bankaya yatırıp kalanını elden veriyorsa, sadece bugünkü gelirin değil kıdem tazminatın ve gelecekteki emekli maaşın da yarı yarıya eriyor. Üstelik işten atılma korkusu yaşamadan, kimliğini gizleyerek resmi müfettiş denetimi başlatmanın yasal yolu var.",
+  "titleShort": "Patronun maaşının asgari ücret kısmını bankaya yatırıp"
+}

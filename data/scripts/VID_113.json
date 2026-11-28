@@ -1,0 +1,105 @@
+{
+  "id": "VID_113",
+  "endScreenId": "VID_013",
+  "text": "Telefonuna 'IMEI numaranız klonlanmıştır, 30 gün içinde kapanacaktır' mesajı geldiyse cihazın çöp olmadı. Faturan varsa tek hat eşleştirme işlemiyle telefonunu ömür boyu sorunsuz kullanabilir, satıcı sana kaçak cihaz sattıysa paranı geri alabilirsin. İlk nokta, satın almadan önce e-Devlet’ten IMEI sorgula. Telefonun arama ekranında yıldız kare sıfır altı kare tuşla ve 15 haneli IMEI numarasını gör. e-Devlet arama çubuğuna IMEI Sorgulama yazıp BTK ekranına gir; cihazın marka-modelinin elindeki telefonla birebir eşleştiğini ve ithalat yoluyla kaydedildiğini mutlaka doğrula. İkinci nokta, cihazın faturası varsa tek telefon numarasıyla eşleştir. Telefonun faturalı ama başkasının cihazına klonlandığı için kapanma mesajı geldiyse panik yapma; cihazı satın aldığın ithalatçı firmaya veya markanın yetkili servisine faturanla başvur. Firma BTK sisteminde o IMEI’yi sadece senin T.C. kimlik numarana kayıtlı telefon hattınla eşleştirir ve telefonun ömür boyu sorunsuz çalışır. Telefonu aldığın satıcı sana IMEI klonlanması bizim suçumuz değil, BTK’ya sor, biz iade almayız derse vereceğin net cevap şu: Faturasız veya klonlu cihaz satışı ayıplı maldır, hem Tüketici Hakem Heyeti’ne hem Ticaret Bakanlığı’na başvuruyorum. Şimdi çift SIM’li cihazlardaki kritik detaya geçiyoruz. Üçüncü nokta, çift SIM’li cihazda iki IMEI’yi de bildir. Başvuruda kutudaki ve telefondaki hem IMEI 1 hem IMEI 2 numaralarını birlikte ver. Senin telefonuna da hiç IMEI numaranız klonlanmıştır, 30 gün içinde kapanacaktır mesajı geldi mi? Tek hat eşleştirmeyle kurtarabildin mi, aşağıya yaz. Dördüncü nokta, satıcı sana kaçak veya klonlu cihaz sattıysa ayıplı mal iadesi iste. Cihaz faturasız ve sahte IMEI atılmış çıktıysa bu gizli ayıptır; satıcı telefoncu veya mağazaysa fatura ya da ödeme dekontu ve BTK klon mesajıyla e-Devlet Tüketici Hakem Heyeti’ne başvurup paranı eksiksiz geri al. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. IMEI sorgulama ve tek hat eşleştirme adımlarını unutmamak için ekrandaki kontrol kartının ekran görüntüsünü alabilirsin. Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol. Cihazı bir mağazadan değil şahıstan satın aldıysan hangi ceza şikayetiyle süreci başlatacaksın? Son nokta, şahıstan aldıysan savcılık şikayeti. Elektronik Haberleşme Kanunu’na göre IMEI klonlamak suçtur; dekont ve yazışmalarınla Cumhuriyet Başsavcılığı’na dolandırıcılık ve IMEI klonlama suç duyurusu yap. Süreç takvimi hızlıdır: Faturalı cihazlarda ithalatçı veya BTK eşleştirmesi birkaç gün içinde hattına kilitlenir ve telefonun ömür boyu kapanmaz; kaçak satışta ise TÜBİS ve savcılık paranı geri aldırır. Klonlanmış IMEI uyarısı alan telefonu tek hat eşleştirmesiyle kurtarmayı ve kaçak satışta paranı satıcıdan almayı öğrendin; internetten aldığın elektronik cihazlarda 14 gün içinde kutusunu açsan bile koşulsuz iade hakkın olduğunu da unutma. Ekrandaki videoda iade reddini bozma adımlarını gösteriyorum, oradan devam et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Telefonuna 'IMEI numaranız klonlanmıştır, 30 gün içinde kapanacaktır' mesajı geldiyse cihazın çöp olmadı."
+    },
+    {
+      "i": "s2",
+      "t": "Faturan varsa tek hat eşleştirme işlemiyle telefonunu ömür boyu sorunsuz kullanabilir, satıcı sana kaçak cihaz sattıysa paranı geri alabilirsin."
+    },
+    {
+      "i": "s3",
+      "t": "İlk nokta, satın almadan önce e-Devlet’ten IMEI sorgula."
+    },
+    {
+      "i": "s4",
+      "t": "Telefonun arama ekranında yıldız kare sıfır altı kare tuşla ve 15 haneli IMEI numarasını gör. e-Devlet arama çubuğuna IMEI Sorgulama yazıp BTK ekranına gir; cihazın marka-modelinin elindeki telefonla birebir eşleştiğini ve ithalat yoluyla kaydedildiğini mutlaka doğrula."
+    },
+    {
+      "i": "s5",
+      "t": "İkinci nokta, cihazın faturası varsa tek telefon numarasıyla eşleştir."
+    },
+    {
+      "i": "s6",
+      "t": "Telefonun faturalı ama başkasının cihazına klonlandığı için kapanma mesajı geldiyse panik yapma; cihazı satın aldığın ithalatçı firmaya veya markanın yetkili servisine faturanla başvur."
+    },
+    {
+      "i": "s7",
+      "t": "Firma BTK sisteminde o IMEI’yi sadece senin T.C. kimlik numarana kayıtlı telefon hattınla eşleştirir ve telefonun ömür boyu sorunsuz çalışır."
+    },
+    {
+      "i": "s8",
+      "t": "Telefonu aldığın satıcı sana IMEI klonlanması bizim suçumuz değil, BTK’ya sor, biz iade almayız derse vereceğin net cevap şu: Faturasız veya klonlu cihaz satışı ayıplı maldır, hem Tüketici Hakem Heyeti’ne hem Ticaret Bakanlığı’na başvuruyorum."
+    },
+    {
+      "i": "s9",
+      "t": "Şimdi çift SIM’li cihazlardaki kritik detaya geçiyoruz."
+    },
+    {
+      "i": "s10",
+      "t": "Üçüncü nokta, çift SIM’li cihazda iki IMEI’yi de bildir."
+    },
+    {
+      "i": "s11",
+      "t": "Başvuruda kutudaki ve telefondaki hem IMEI 1 hem IMEI 2 numaralarını birlikte ver."
+    },
+    {
+      "i": "s12",
+      "t": "Senin telefonuna da hiç IMEI numaranız klonlanmıştır, 30 gün içinde kapanacaktır mesajı geldi mi?"
+    },
+    {
+      "i": "s13",
+      "t": "Tek hat eşleştirmeyle kurtarabildin mi, aşağıya yaz."
+    },
+    {
+      "i": "s14",
+      "t": "Dördüncü nokta, satıcı sana kaçak veya klonlu cihaz sattıysa ayıplı mal iadesi iste."
+    },
+    {
+      "i": "s15",
+      "t": "Cihaz faturasız ve sahte IMEI atılmış çıktıysa bu gizli ayıptır; satıcı telefoncu veya mağazaysa fatura ya da ödeme dekontu ve BTK klon mesajıyla e-Devlet Tüketici Hakem Heyeti’ne başvurup paranı eksiksiz geri al."
+    },
+    {
+      "i": "s16",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s17",
+      "t": "IMEI sorgulama ve tek hat eşleştirme adımlarını unutmamak için ekrandaki kontrol kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s18",
+      "t": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol."
+    },
+    {
+      "i": "s19",
+      "t": "Cihazı bir mağazadan değil şahıstan satın aldıysan hangi ceza şikayetiyle süreci başlatacaksın?"
+    },
+    {
+      "i": "s20",
+      "t": "Son nokta, şahıstan aldıysan savcılık şikayeti."
+    },
+    {
+      "i": "s21",
+      "t": "Elektronik Haberleşme Kanunu’na göre IMEI klonlamak suçtur; dekont ve yazışmalarınla Cumhuriyet Başsavcılığı’na dolandırıcılık ve IMEI klonlama suç duyurusu yap."
+    },
+    {
+      "i": "s22",
+      "t": "Süreç takvimi hızlıdır: Faturalı cihazlarda ithalatçı veya BTK eşleştirmesi birkaç gün içinde hattına kilitlenir ve telefonun ömür boyu kapanmaz; kaçak satışta ise TÜBİS ve savcılık paranı geri aldırır."
+    },
+    {
+      "i": "s23",
+      "t": "Klonlanmış IMEI uyarısı alan telefonu tek hat eşleştirmesiyle kurtarmayı ve kaçak satışta paranı satıcıdan almayı öğrendin; internetten aldığın elektronik cihazlarda 14 gün içinde kutusunu açsan bile koşulsuz iade hakkın olduğunu da unutma."
+    },
+    {
+      "i": "s24",
+      "t": "Ekrandaki videoda iade reddini bozma adımlarını gösteriyorum, oradan devam et."
+    }
+  ],
+  "hook": "Telefonuna 'IMEI numaranız klonlanmıştır, 30 gün içinde kapanacaktır' mesajı geldiyse cihazın çöp olmadı. Faturan varsa tek hat eşleştirme işlemiyle telefonunu ömür boyu sorunsuz kullanabilir, satıcı sana kaçak cihaz sattıysa paranı geri alabilirsin.",
+  "titleShort": "Telefonuna 'IMEI numaranız klonlanmıştır, 30 gün içinde"
+}

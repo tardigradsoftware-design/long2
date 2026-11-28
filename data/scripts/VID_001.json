@@ -1,0 +1,121 @@
+{
+  "id": "VID_001",
+  "endScreenId": null,
+  "text": "Şu an e-Devlet’te adına bekleyen ama haberin olmadığı için zamanaşımına uğrayıp devlete devredilmek üzere olan paran olabilir. Üstelik çoğu kişi sadece tek bir ekrana bakıp çıktığı için asıl büyük birikimleri ve eski banka hesaplarını içeride bırakıyor. Şimdi üç farklı kaynağı tek seferde tarayıp bu paraları doğrudan kendi IBAN’ına nasıl çekeceğine geçiyoruz. İlk hamle, SGK şahıs ödemelerini kontrol etmek. Tarayıcıdan veya mobil uygulamadan e-Devlet’e T.C. kimlik numaran ve şifrenle giriş yap. Üstteki arama çubuğuna Şahıs Ödemeleri Sorgulama yaz ve Sosyal Güvenlik Kurumu’na ait hizmete tıkla. Açılan tabloda rapor parası, emzirme ödeneği, yol gideri, cenaze yardımı veya fazla prim iadesi gibi adına bekleyen bir ödeme varsa tutarı, tarihi ve durumu kuruşu kuruşuna görünür. Hemen ardından, eski işyerlerinden kalan otomatik bireysel emeklilik birikimlerini taramak. Tekrar arama çubuğuna dön, Bireysel Emeklilik ve Otomatik Katılım Sistemlerinde Devlet Katkısı ve Birikim Sorgulama yaz ve Takasbank ekranını aç. Geçmişte çalıştığın firmaların senin adına kesip unuttuğun otomatik BES fonlarını ve şirket adını buradan gör; şirket uygulamasından veya çağrı merkezinden çıkış ya da birleştirme talimatı vererek birikimini IBAN’ına çek. Çoğu kişi benim adıma ne para kalmış olabilir ki deyip bu iki ekranı açmadan kapatıyor; oysa yıllar önce değişen işyerlerinden kalan küçük kesintiler birikerek binlerce liraya ulaşabiliyor. Şimdi üçüncü ve en çok unutulan banka ekranına geçiyoruz. Sıradaki hamle, zamanaşımına uğrayan banka hesaplarını kontrol etmek. Arama çubuğuna Mevduat ve Katılım Fonu Zamanaşımı Sorgulama yaz. Son on yıldır işlem yapmadığın eski bir maaş ya da öğrenci hesabında unutulan para varsa banka şubesiyle birlikte listelenir; haziran ayından önce kimliğinle ilgili şubeye gidip paranı geri alabilirsin. Senin e-Devlet taramanda hiç beklemediğin bir SGK veya BES bakiyesi çıktı mı? Çıktıysa aşağıya yaz, herkes kontrol etmenin ne kadar kritik olduğunu görsün. Atlamaman gereken detay, SGK ödemelerini otomatik olarak banka hesabına bağlamak. Arama çubuğuna Şahıs Ödemeleri Banka Hesabı Tanımlama yaz, Yeni Hesap Ekle butonuna bas, sadece kendi adına açılmış vadesiz TL IBAN numaranı girip kaydet. Böylece PTT şubelerinde sıra beklemeden biriken tüm ödemeler doğrudan hesabına aktarılır. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. Ekranda gördüğün üç sorgulama ekranı ve IBAN tanımlama özet kartının ekran görüntüsünü alıp yılda bir kontrol listesi olarak saklayabilirsin. Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol. Peki ekranda ödeme görünüyor ama PTT’ye aktarıldı ya da kuruma iade edildi yazıyorsa paranı nasıl kurtaracaksın? Son hamle, B planı. Ekranda ödemen PTT’ye aktarıldı veya kuruma iade edildi görünüyorsa, nüfus cüzdanınla PTT şubesine gidip sorgulatabilir; kuruma döndüyse bağlı olduğun SGK merkezine dilekçe vererek yeniden hesabına yatırtabilirsin. Süreç net işler: IBAN tanımladığın gün sistem güncellenir, mevcut şahıs ödemeleri genellikle 5 ila 15 iş günü içinde doğrudan banka hesabına aktarılır. Haklarını koruyan ve tek kuruşunu sistemde bırakmayan yeni rehberler için abone olmayı unutma.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Şu an e-Devlet’te adına bekleyen ama haberin olmadığı için zamanaşımına uğrayıp devlete devredilmek üzere olan paran olabilir."
+    },
+    {
+      "i": "s2",
+      "t": "Üstelik çoğu kişi sadece tek bir ekrana bakıp çıktığı için asıl büyük birikimleri ve eski banka hesaplarını içeride bırakıyor."
+    },
+    {
+      "i": "s3",
+      "t": "Şimdi üç farklı kaynağı tek seferde tarayıp bu paraları doğrudan kendi IBAN’ına nasıl çekeceğine geçiyoruz."
+    },
+    {
+      "i": "s4",
+      "t": "İlk hamle, SGK şahıs ödemelerini kontrol etmek."
+    },
+    {
+      "i": "s5",
+      "t": "Tarayıcıdan veya mobil uygulamadan e-Devlet’e T.C. kimlik numaran ve şifrenle giriş yap."
+    },
+    {
+      "i": "s6",
+      "t": "Üstteki arama çubuğuna Şahıs Ödemeleri Sorgulama yaz ve Sosyal Güvenlik Kurumu’na ait hizmete tıkla."
+    },
+    {
+      "i": "s7",
+      "t": "Açılan tabloda rapor parası, emzirme ödeneği, yol gideri, cenaze yardımı veya fazla prim iadesi gibi adına bekleyen bir ödeme varsa tutarı, tarihi ve durumu kuruşu kuruşuna görünür."
+    },
+    {
+      "i": "s8",
+      "t": "Hemen ardından, eski işyerlerinden kalan otomatik bireysel emeklilik birikimlerini taramak."
+    },
+    {
+      "i": "s9",
+      "t": "Tekrar arama çubuğuna dön, Bireysel Emeklilik ve Otomatik Katılım Sistemlerinde Devlet Katkısı ve Birikim Sorgulama yaz ve Takasbank ekranını aç."
+    },
+    {
+      "i": "s10",
+      "t": "Geçmişte çalıştığın firmaların senin adına kesip unuttuğun otomatik BES fonlarını ve şirket adını buradan gör; şirket uygulamasından veya çağrı merkezinden çıkış ya da birleştirme talimatı vererek birikimini IBAN’ına çek."
+    },
+    {
+      "i": "s11",
+      "t": "Çoğu kişi benim adıma ne para kalmış olabilir ki deyip bu iki ekranı açmadan kapatıyor; oysa yıllar önce değişen işyerlerinden kalan küçük kesintiler birikerek binlerce liraya ulaşabiliyor."
+    },
+    {
+      "i": "s12",
+      "t": "Şimdi üçüncü ve en çok unutulan banka ekranına geçiyoruz."
+    },
+    {
+      "i": "s13",
+      "t": "Sıradaki hamle, zamanaşımına uğrayan banka hesaplarını kontrol etmek."
+    },
+    {
+      "i": "s14",
+      "t": "Arama çubuğuna Mevduat ve Katılım Fonu Zamanaşımı Sorgulama yaz."
+    },
+    {
+      "i": "s15",
+      "t": "Son on yıldır işlem yapmadığın eski bir maaş ya da öğrenci hesabında unutulan para varsa banka şubesiyle birlikte listelenir; haziran ayından önce kimliğinle ilgili şubeye gidip paranı geri alabilirsin."
+    },
+    {
+      "i": "s16",
+      "t": "Senin e-Devlet taramanda hiç beklemediğin bir SGK veya BES bakiyesi çıktı mı?"
+    },
+    {
+      "i": "s17",
+      "t": "Çıktıysa aşağıya yaz, herkes kontrol etmenin ne kadar kritik olduğunu görsün."
+    },
+    {
+      "i": "s18",
+      "t": "Atlamaman gereken detay, SGK ödemelerini otomatik olarak banka hesabına bağlamak."
+    },
+    {
+      "i": "s19",
+      "t": "Arama çubuğuna Şahıs Ödemeleri Banka Hesabı Tanımlama yaz, Yeni Hesap Ekle butonuna bas, sadece kendi adına açılmış vadesiz TL IBAN numaranı girip kaydet."
+    },
+    {
+      "i": "s20",
+      "t": "Böylece PTT şubelerinde sıra beklemeden biriken tüm ödemeler doğrudan hesabına aktarılır."
+    },
+    {
+      "i": "s21",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s22",
+      "t": "Ekranda gördüğün üç sorgulama ekranı ve IBAN tanımlama özet kartının ekran görüntüsünü alıp yılda bir kontrol listesi olarak saklayabilirsin."
+    },
+    {
+      "i": "s23",
+      "t": "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol."
+    },
+    {
+      "i": "s24",
+      "t": "Peki ekranda ödeme görünüyor ama PTT’ye aktarıldı ya da kuruma iade edildi yazıyorsa paranı nasıl kurtaracaksın?"
+    },
+    {
+      "i": "s25",
+      "t": "Son hamle, B planı."
+    },
+    {
+      "i": "s26",
+      "t": "Ekranda ödemen PTT’ye aktarıldı veya kuruma iade edildi görünüyorsa, nüfus cüzdanınla PTT şubesine gidip sorgulatabilir; kuruma döndüyse bağlı olduğun SGK merkezine dilekçe vererek yeniden hesabına yatırtabilirsin."
+    },
+    {
+      "i": "s27",
+      "t": "Süreç net işler: IBAN tanımladığın gün sistem güncellenir, mevcut şahıs ödemeleri genellikle 5 ila 15 iş günü içinde doğrudan banka hesabına aktarılır."
+    },
+    {
+      "i": "s28",
+      "t": "Haklarını koruyan ve tek kuruşunu sistemde bırakmayan yeni rehberler için abone olmayı unutma."
+    }
+  ],
+  "hook": "Şu an e-Devlet’te adına bekleyen ama haberin olmadığı için zamanaşımına uğrayıp devlete devredilmek üzere olan paran olabilir. Üstelik çoğu kişi sadece tek bir ekrana bakıp çıktığı için asıl büyük birikimleri ve eski banka hesaplarını içeride bırakıyor.",
+  "titleShort": "Şu an e-Devlet’te adına bekleyen ama haberin"
+}

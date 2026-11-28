@@ -1,0 +1,109 @@
+{
+  "id": "VID_040",
+  "endScreenId": "VID_031",
+  "text": "Kendi kusurun dışında işten çıkarıldığında en pahalı hata, 'nasıl olsa yakında iş bulurum' deyip ilk 30 günü geçirmektir. O süreyi kaçırdığın her gün hak ettiğin işsizlik maaşından kesilir; şimdi şubeye gitmeden 2 dakikada e-Devlet başvurunu nasıl eksiksiz tamamlayacağına geçelim. İlk kural, üç yasal şartı kontrol etmek. İşten kendi isteğin ve kusurun dışında çıkarılmış olmalısın yani çıkış kodun hak kazandıran kodlarda olmalı, işten ayrılmadan önceki son 120 gün kesintisiz hizmet akdine tabi çalışmış olmalısın ve son üç yıl içinde en az 600 gün işsizlik sigortası primin yatmış olmalı. Son üç yılda 600 gün primin varsa 6 ay, 900 gün varsa 8 ay, 1080 gün ve üzeri varsa tam 10 ay işsizlik maaşı alırsın. İkinci kritik nokta, 30 günlük altın süreyi sakın kaçırmamak. İşten çıkış tarihini izleyen günden itibaren en geç 30 gün içinde başvurunu yapmalısın. 30 günü geçirirsen hakkın tamamen yanmaz ama mücbir sebep dışında geciktiğin her bir gün toplam maaş alacağın süreden tek tek kesilir. Çoğu çalışan nasıl olsa kıdem tazminatım var veya yeni iş bulurum diyerek ilk 30 günü geçiriyor; oysa 30. günden sonra geciktiğin her gün hak ettiğin toplam işsizlik maaşından doğrudan kesilir. Şimdi şubeye gitmeden 2 dakikada e-Devlet başvuru adımına geçiyoruz. Üçüncü hamle, e-Devlet’ten iki dakikada başvuru yapmak. e-Devlet’e giriş yap, arama çubuğuna İşsizlik Ödeneği Başvurusu yaz ve İŞKUR hizmetine tıkla. Yeni Başvuru butonuna bas, ekranda görünen işten ayrılış tarihini ve iletişim bilgilerini onayla, sadece kendi adına kayıtlı IBAN numaranı girip başvuruyu tamamla. Sen daha önce işsizlik maaşına başvurduğunda ilk ödemen kaç günde hesabına yattı? Süreçte yaşadığın bir sorun olduysa aşağıya yaz, yeni başvuranlar faydalansın. Dördüncü detay, ödeme takibi ve sağlık sigortası hakkını bilmek. Başvuru sonucunu e-Devlet’te İşsizlik Ödeneği Ödeme Bilgileri ekranından gör; onaylandığında her ayın 5’inde paran hesabına yatar ve maaş aldığın tüm aylar boyunca sen ve ailen ücretsiz Genel Sağlık Sigortası’ndan yararlanırsın. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. 600-900-1080 gün tablosunu ve 30 gün kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin. Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol. Peki işsizlik maaşı alırken yeni bir işe girdiğinde ceza faizi yememek için kaç gün içinde ne yapmalısın? Son hamle, yeni işe girersen bildirimi unutma. Maaş alırken yeniden sigortalı işe girersen 15 gün içinde İŞKUR’a veya e-Devlet’ten bildir ki yersiz ödeme faizi çıkmasın; kullanmadığın kalan aylar yeni bir işsizlikte hakkın olarak saklı kalır. Süreç takvimi düzenlidir: Başvurunu izleyen ayın sonuna kadar değerlendirme tamamlanır ve hak kazandığın işsizlik maaşı her ayın 5’inde doğrudan IBAN hesabına yatırılır. İşsizlik maaşına 30 gün dolmadan e-Devlet’ten nasıl başvuracağını öğrendin; ancak işverenin SGK çıkış kodunu hatalı girdiyse başvurun sistemden otomatik reddedilir. Ekrandaki videoda yanlış çıkış kodunu nasıl sorgulayıp düzelttireceğini adım adım gösteriyorum, başvurudan önce mutlaka kontrol et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Kendi kusurun dışında işten çıkarıldığında en pahalı hata, 'nasıl olsa yakında iş bulurum' deyip ilk 30 günü geçirmektir."
+    },
+    {
+      "i": "s2",
+      "t": "O süreyi kaçırdığın her gün hak ettiğin işsizlik maaşından kesilir; şimdi şubeye gitmeden 2 dakikada e-Devlet başvurunu nasıl eksiksiz tamamlayacağına geçelim."
+    },
+    {
+      "i": "s3",
+      "t": "İlk kural, üç yasal şartı kontrol etmek."
+    },
+    {
+      "i": "s4",
+      "t": "İşten kendi isteğin ve kusurun dışında çıkarılmış olmalısın yani çıkış kodun hak kazandıran kodlarda olmalı, işten ayrılmadan önceki son 120 gün kesintisiz hizmet akdine tabi çalışmış olmalısın ve son üç yıl içinde en az 600 gün işsizlik sigortası primin yatmış olmalı."
+    },
+    {
+      "i": "s5",
+      "t": "Son üç yılda 600 gün primin varsa 6 ay, 900 gün varsa 8 ay, 1080 gün ve üzeri varsa tam 10 ay işsizlik maaşı alırsın."
+    },
+    {
+      "i": "s6",
+      "t": "İkinci kritik nokta, 30 günlük altın süreyi sakın kaçırmamak."
+    },
+    {
+      "i": "s7",
+      "t": "İşten çıkış tarihini izleyen günden itibaren en geç 30 gün içinde başvurunu yapmalısın."
+    },
+    {
+      "i": "s8",
+      "t": "30 günü geçirirsen hakkın tamamen yanmaz ama mücbir sebep dışında geciktiğin her bir gün toplam maaş alacağın süreden tek tek kesilir."
+    },
+    {
+      "i": "s9",
+      "t": "Çoğu çalışan nasıl olsa kıdem tazminatım var veya yeni iş bulurum diyerek ilk 30 günü geçiriyor; oysa 30. günden sonra geciktiğin her gün hak ettiğin toplam işsizlik maaşından doğrudan kesilir."
+    },
+    {
+      "i": "s10",
+      "t": "Şimdi şubeye gitmeden 2 dakikada e-Devlet başvuru adımına geçiyoruz."
+    },
+    {
+      "i": "s11",
+      "t": "Üçüncü hamle, e-Devlet’ten iki dakikada başvuru yapmak. e-Devlet’e giriş yap, arama çubuğuna İşsizlik Ödeneği Başvurusu yaz ve İŞKUR hizmetine tıkla."
+    },
+    {
+      "i": "s12",
+      "t": "Yeni Başvuru butonuna bas, ekranda görünen işten ayrılış tarihini ve iletişim bilgilerini onayla, sadece kendi adına kayıtlı IBAN numaranı girip başvuruyu tamamla."
+    },
+    {
+      "i": "s13",
+      "t": "Sen daha önce işsizlik maaşına başvurduğunda ilk ödemen kaç günde hesabına yattı?"
+    },
+    {
+      "i": "s14",
+      "t": "Süreçte yaşadığın bir sorun olduysa aşağıya yaz, yeni başvuranlar faydalansın."
+    },
+    {
+      "i": "s15",
+      "t": "Dördüncü detay, ödeme takibi ve sağlık sigortası hakkını bilmek."
+    },
+    {
+      "i": "s16",
+      "t": "Başvuru sonucunu e-Devlet’te İşsizlik Ödeneği Ödeme Bilgileri ekranından gör; onaylandığında her ayın 5’inde paran hesabına yatar ve maaş aldığın tüm aylar boyunca sen ve ailen ücretsiz Genel Sağlık Sigortası’ndan yararlanırsın."
+    },
+    {
+      "i": "s17",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s18",
+      "t": "600-900-1080 gün tablosunu ve 30 gün kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s19",
+      "t": "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol."
+    },
+    {
+      "i": "s20",
+      "t": "Peki işsizlik maaşı alırken yeni bir işe girdiğinde ceza faizi yememek için kaç gün içinde ne yapmalısın?"
+    },
+    {
+      "i": "s21",
+      "t": "Son hamle, yeni işe girersen bildirimi unutma."
+    },
+    {
+      "i": "s22",
+      "t": "Maaş alırken yeniden sigortalı işe girersen 15 gün içinde İŞKUR’a veya e-Devlet’ten bildir ki yersiz ödeme faizi çıkmasın; kullanmadığın kalan aylar yeni bir işsizlikte hakkın olarak saklı kalır."
+    },
+    {
+      "i": "s23",
+      "t": "Süreç takvimi düzenlidir: Başvurunu izleyen ayın sonuna kadar değerlendirme tamamlanır ve hak kazandığın işsizlik maaşı her ayın 5’inde doğrudan IBAN hesabına yatırılır."
+    },
+    {
+      "i": "s24",
+      "t": "İşsizlik maaşına 30 gün dolmadan e-Devlet’ten nasıl başvuracağını öğrendin; ancak işverenin SGK çıkış kodunu hatalı girdiyse başvurun sistemden otomatik reddedilir."
+    },
+    {
+      "i": "s25",
+      "t": "Ekrandaki videoda yanlış çıkış kodunu nasıl sorgulayıp düzelttireceğini adım adım gösteriyorum, başvurudan önce mutlaka kontrol et."
+    }
+  ],
+  "hook": "Kendi kusurun dışında işten çıkarıldığında en pahalı hata, 'nasıl olsa yakında iş bulurum' deyip ilk 30 günü geçirmektir. O süreyi kaçırdığın her gün hak ettiğin işsizlik maaşından kesilir; şimdi şubeye gitmeden 2 dakikada e-Devlet başvurunu nasıl eksiksiz tamamlayacağına geçelim.",
+  "titleShort": "Kendi kusurun dışında işten çıkarıldığında en pahalı"
+}

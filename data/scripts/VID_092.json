@@ -1,0 +1,109 @@
+{
+  "id": "VID_092",
+  "endScreenId": "VID_002",
+  "text": "Üye olduğun bir site siber saldırıya uğradığında e-posta ve şifre kombinasyonun dakikalar içinde karanlık ağda satışa çıkar ve doğrudan banka ile e-Devlet hesapların denenir. Sadece şifre değiştirmek yetmez; 2 dakikada hesaplarını kırılmaz hale getirecek kilitlere hemen geçelim. Öncelikle, KVKK resmi veri ihlali listesini kontrol et. Tarayıcıdan kvkk.gov.tr adresine gir ve Veri İhlali Bildirimleri bölümünü aç. Türkiye’de faaliyet gösteren ve sızıntı yaşayan tüm markalar resmi olarak burada duyurulur; üye olduğun bir firma varsa hemen o hesaptan şifreni değiştir. Bunun yanında, en kritik üç hesabının şifresini tamamen ayrıştır. Birçok kişi tüm sitelerde aynı şifreyi kullanır. Ana e-posta adresin, mobil bankacılık uygulamaların ve e-Devlet şifren kesinlikle başka hiçbir alışveriş sitesinde kullanılmamış, tamamen benzersiz şifreler olmalıdır. Çoğu kişi benim hesabım zaten önemli değil, çalsalar ne olacak diye düşünüyor; oysa tek bir e-posta ve aynı şifreyle e-Devlet’ten bankacılığa kadar tüm dijital kimliğin ele geçirilebilir. Şimdi kırılmaz e-Devlet İki Aşamalı Giriş kilidini açma adımına geçiyoruz. Gelelim asıl kısma, e-Devlet İki Aşamalı Giriş kilidini mutlaka aç. e-Devlet’e gir, sağ üstte adının altındaki Güvenlik ve Ayarlar menüsüne tıkla, İki Aşamalı Giriş İşlemleri sekmesinden mobil uygulama onayını aktif et. Artık şifreni çalan biri bile telefonundan senin verdiğin anlık onay olmadan e-Devlet’e giremez. Sen e-Devlet’te İki Aşamalı Giriş kilidini daha önce aktif etmiş miydin? Şifrelerini farklı platformlarda aynı kullanıyorsan bugün değiştireceğini aşağıya yaz. Bir diğer önemli nokta, kullanmadığın sitelerden verilerini yasal olarak sildir. KVKK madde 11 kapsamında artık kullanmadığın firmaların destek e-postasına kişisel verilerinin ve kayıtlı kart bilgilerinin tamamen silinmesi talebini gönder; firma 30 gün içinde silip cevap vermek zorundadır. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. Üçlü dijital koruma adımını unutmamak için ekrandaki veri güvenliği kartının ekran görüntüsünü alabilirsin. Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol. Verilerinin gereksiz sitelerde durmasını önlemek için KVKK madde 11 hakkını nasıl kullanacaksın? Son olarak, e-posta oturum geçmişini temizle. Gmail veya iCloud güvenlik ayarlarından açık olan tüm tanınmayan cihazlardan çıkış yaparak gizli erişimleri kes. Kurulum toplam 2 dakika sürer: İki aşamalı giriş açıldığı saniye telefon onayın olmadan kimse şifreni bilse bile e-Devlet hesabına adım atamaz. Veri sızıntılarını KVKK’dan kontrol edip e-Devlet iki aşamalı giriş kilidini açtın; kimlik bilgilerin daha önce sızdıysa adına sahte şirket kurulmasını engelleyen MERSİS kilidini de aynı e-Devlet ekranından hemen açmalısın. Ekrandaki videoda 1 dakikalık şirket kilidini gösteriyorum, oradan devam et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Üye olduğun bir site siber saldırıya uğradığında e-posta ve şifre kombinasyonun dakikalar içinde karanlık ağda satışa çıkar ve doğrudan banka ile e-Devlet hesapların denenir."
+    },
+    {
+      "i": "s2",
+      "t": "Sadece şifre değiştirmek yetmez; 2 dakikada hesaplarını kırılmaz hale getirecek kilitlere hemen geçelim."
+    },
+    {
+      "i": "s3",
+      "t": "Öncelikle, KVKK resmi veri ihlali listesini kontrol et."
+    },
+    {
+      "i": "s4",
+      "t": "Tarayıcıdan kvkk.gov.tr adresine gir ve Veri İhlali Bildirimleri bölümünü aç."
+    },
+    {
+      "i": "s5",
+      "t": "Türkiye’de faaliyet gösteren ve sızıntı yaşayan tüm markalar resmi olarak burada duyurulur; üye olduğun bir firma varsa hemen o hesaptan şifreni değiştir."
+    },
+    {
+      "i": "s6",
+      "t": "Bunun yanında, en kritik üç hesabının şifresini tamamen ayrıştır."
+    },
+    {
+      "i": "s7",
+      "t": "Birçok kişi tüm sitelerde aynı şifreyi kullanır."
+    },
+    {
+      "i": "s8",
+      "t": "Ana e-posta adresin, mobil bankacılık uygulamaların ve e-Devlet şifren kesinlikle başka hiçbir alışveriş sitesinde kullanılmamış, tamamen benzersiz şifreler olmalıdır."
+    },
+    {
+      "i": "s9",
+      "t": "Çoğu kişi benim hesabım zaten önemli değil, çalsalar ne olacak diye düşünüyor; oysa tek bir e-posta ve aynı şifreyle e-Devlet’ten bankacılığa kadar tüm dijital kimliğin ele geçirilebilir."
+    },
+    {
+      "i": "s10",
+      "t": "Şimdi kırılmaz e-Devlet İki Aşamalı Giriş kilidini açma adımına geçiyoruz."
+    },
+    {
+      "i": "s11",
+      "t": "Gelelim asıl kısma, e-Devlet İki Aşamalı Giriş kilidini mutlaka aç. e-Devlet’e gir, sağ üstte adının altındaki Güvenlik ve Ayarlar menüsüne tıkla, İki Aşamalı Giriş İşlemleri sekmesinden mobil uygulama onayını aktif et."
+    },
+    {
+      "i": "s12",
+      "t": "Artık şifreni çalan biri bile telefonundan senin verdiğin anlık onay olmadan e-Devlet’e giremez."
+    },
+    {
+      "i": "s13",
+      "t": "Sen e-Devlet’te İki Aşamalı Giriş kilidini daha önce aktif etmiş miydin?"
+    },
+    {
+      "i": "s14",
+      "t": "Şifrelerini farklı platformlarda aynı kullanıyorsan bugün değiştireceğini aşağıya yaz."
+    },
+    {
+      "i": "s15",
+      "t": "Bir diğer önemli nokta, kullanmadığın sitelerden verilerini yasal olarak sildir."
+    },
+    {
+      "i": "s16",
+      "t": "KVKK madde 11 kapsamında artık kullanmadığın firmaların destek e-postasına kişisel verilerinin ve kayıtlı kart bilgilerinin tamamen silinmesi talebini gönder; firma 30 gün içinde silip cevap vermek zorundadır."
+    },
+    {
+      "i": "s17",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s18",
+      "t": "Üçlü dijital koruma adımını unutmamak için ekrandaki veri güvenliği kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s19",
+      "t": "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol."
+    },
+    {
+      "i": "s20",
+      "t": "Verilerinin gereksiz sitelerde durmasını önlemek için KVKK madde 11 hakkını nasıl kullanacaksın?"
+    },
+    {
+      "i": "s21",
+      "t": "Son olarak, e-posta oturum geçmişini temizle."
+    },
+    {
+      "i": "s22",
+      "t": "Gmail veya iCloud güvenlik ayarlarından açık olan tüm tanınmayan cihazlardan çıkış yaparak gizli erişimleri kes."
+    },
+    {
+      "i": "s23",
+      "t": "Kurulum toplam 2 dakika sürer: İki aşamalı giriş açıldığı saniye telefon onayın olmadan kimse şifreni bilse bile e-Devlet hesabına adım atamaz."
+    },
+    {
+      "i": "s24",
+      "t": "Veri sızıntılarını KVKK’dan kontrol edip e-Devlet iki aşamalı giriş kilidini açtın; kimlik bilgilerin daha önce sızdıysa adına sahte şirket kurulmasını engelleyen MERSİS kilidini de aynı e-Devlet ekranından hemen açmalısın."
+    },
+    {
+      "i": "s25",
+      "t": "Ekrandaki videoda 1 dakikalık şirket kilidini gösteriyorum, oradan devam et."
+    }
+  ],
+  "hook": "Üye olduğun bir site siber saldırıya uğradığında e-posta ve şifre kombinasyonun dakikalar içinde karanlık ağda satışa çıkar ve doğrudan banka ile e-Devlet hesapların denenir. Sadece şifre değiştirmek yetmez; 2 dakikada hesaplarını kırılmaz hale getirecek kilitlere hemen geçelim.",
+  "titleShort": "Üye olduğun bir site siber saldırıya uğradığında"
+}

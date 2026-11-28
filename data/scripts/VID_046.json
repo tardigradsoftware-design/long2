@@ -1,0 +1,105 @@
+{
+  "id": "VID_046",
+  "endScreenId": "VID_021",
+  "text": "Oturduğun ev satıldı diye yeni ev sahibi telefon açıp 'bir aya çık' diyorsa hemen taşınma. Türk Borçlar Kanunu madde 351 kiracıya çok net bir zaman ve usul kalkanı verir; üstelik yeni ev sahiplerinin büyük kısmı 1 aylık noter ihtarı süresini kaçırdığı için o yıl tahliye hakkını tamamen kaybeder. İlk kural, mevcut kira sözleşmenin aynen devam ettiğini bilmek. Ev satıldığında yeni malik kanunen eski kira sözleşmenin tüm şartlarıyla tarafı olur; yeni sözleşme imzalamaya veya fahiş zam yapmaya seni zorlayamaz. İkinci kritik nokta, yeni malikin 1 aylık noter ihtarı şartını kontrol etmek. Yeni ev sahibi sadece kendisi, eşi, altsoyu, üstsoyu veya bakmakla yükümlü olduğu yakınının gerçek ve samimi konut ihtiyacı varsa tahliye isteyebilir. Bunun için de tapuyu devraldığı tarihten itibaren tam 1 ay içinde sana noterden yazılı ihtarname göndermek zorundadır; tapudan sonra bir ayı bir gün bile geçirirse bu özel hakkını kaybeder ve kira dönem sonunu beklemek zorunda kalır. Yeni ev sahibi seni arayıp evi yeni aldım, bir ay içinde boşalt yoksa kiranı üç katına çıkarırım derse vereceğin net cevap şu: Tapu devrinden itibaren bir ay içinde noter ihtarı çekilse bile kanunen altı ay oturma hakkım vardır, yasal prosedüre uyun. Şimdi 6 aylık kesin kalkanın detayına geçiyoruz. Üçüncü hamle, 6 aylık kesin oturma süresini bilmek. İhtarname zamanında eline ulaşsa bile seni anında çıkaramaz; kanuna göre tapu devrinden itibaren tam 6 ay dolmadan tahliye davası dahi açılamaz. Oturduğun ev satıldığında yeni ev sahibi seni yasal süreyi beklemeden hemen çıkarmaya çalıştı mı? Süreci nasıl yönettiğini aşağıya yaz. Dördüncü detay, yeni IBAN’a ödeme yapmadan belge istemek. Evi satın aldığını söyleyen kişiye hemen para gönderme; yeni tapu fotokopisini ve kendi adına kayıtlı IBAN bilgisini yazılı olarak talep et, ardından kiranı açıklamalı şekilde yeni hesaba yatır. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. 1 ay ihtar ve 6 ay kuralını unutmamak için ekrandaki kiracı kalkanı kartının ekran görüntüsünü alabilirsin. Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol. Peki yeni malik seni ihtiyaç diyerek çıkardıktan sonra evi başkasına kiralarsa hangi hakkın doğar? Son hamle, 3 yıl yeniden kiralama yasağını unutma. Yeni ev sahibi ihtiyaç nedeniyle tahliye ettirdikten sonra 3 yıl içinde evi başkasına kiraya verirse ona karşı da 1 yıllık kira bedeli tutarında tazminat davası açabilirsin. Süreç takvimi nettir: Yeni malik tapudan sonra 1 ay içinde noter ihtarı çekmezse o yıl tahliye hakkını kaybeder; ihtar çekse bile en az 6 ay oturma ve ardından dava süreci boyunca evde kalma güvencen sürer. Oturduğun ev satıldığında 1 ay ihtar ve 6 ay oturma kalkanını öğrendin; eğer yeni ev sahibi ihtiyaç gerekçesiyle seni çıkardıktan sonra 3 yıl içinde evi başkasına daha pahalıya kiralarsa sana 1 yıllık kira tazminatı ödemek zorundadır. Ekrandaki videoda bu tazminatı nasıl alacağını anlattım, mutlaka izle.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Oturduğun ev satıldı diye yeni ev sahibi telefon açıp 'bir aya çık' diyorsa hemen taşınma."
+    },
+    {
+      "i": "s2",
+      "t": "Türk Borçlar Kanunu madde 351 kiracıya çok net bir zaman ve usul kalkanı verir; üstelik yeni ev sahiplerinin büyük kısmı 1 aylık noter ihtarı süresini kaçırdığı için o yıl tahliye hakkını tamamen kaybeder."
+    },
+    {
+      "i": "s3",
+      "t": "İlk kural, mevcut kira sözleşmenin aynen devam ettiğini bilmek."
+    },
+    {
+      "i": "s4",
+      "t": "Ev satıldığında yeni malik kanunen eski kira sözleşmenin tüm şartlarıyla tarafı olur; yeni sözleşme imzalamaya veya fahiş zam yapmaya seni zorlayamaz."
+    },
+    {
+      "i": "s5",
+      "t": "İkinci kritik nokta, yeni malikin 1 aylık noter ihtarı şartını kontrol etmek."
+    },
+    {
+      "i": "s6",
+      "t": "Yeni ev sahibi sadece kendisi, eşi, altsoyu, üstsoyu veya bakmakla yükümlü olduğu yakınının gerçek ve samimi konut ihtiyacı varsa tahliye isteyebilir."
+    },
+    {
+      "i": "s7",
+      "t": "Bunun için de tapuyu devraldığı tarihten itibaren tam 1 ay içinde sana noterden yazılı ihtarname göndermek zorundadır; tapudan sonra bir ayı bir gün bile geçirirse bu özel hakkını kaybeder ve kira dönem sonunu beklemek zorunda kalır."
+    },
+    {
+      "i": "s8",
+      "t": "Yeni ev sahibi seni arayıp evi yeni aldım, bir ay içinde boşalt yoksa kiranı üç katına çıkarırım derse vereceğin net cevap şu: Tapu devrinden itibaren bir ay içinde noter ihtarı çekilse bile kanunen altı ay oturma hakkım vardır, yasal prosedüre uyun."
+    },
+    {
+      "i": "s9",
+      "t": "Şimdi 6 aylık kesin kalkanın detayına geçiyoruz."
+    },
+    {
+      "i": "s10",
+      "t": "Üçüncü hamle, 6 aylık kesin oturma süresini bilmek."
+    },
+    {
+      "i": "s11",
+      "t": "İhtarname zamanında eline ulaşsa bile seni anında çıkaramaz; kanuna göre tapu devrinden itibaren tam 6 ay dolmadan tahliye davası dahi açılamaz."
+    },
+    {
+      "i": "s12",
+      "t": "Oturduğun ev satıldığında yeni ev sahibi seni yasal süreyi beklemeden hemen çıkarmaya çalıştı mı?"
+    },
+    {
+      "i": "s13",
+      "t": "Süreci nasıl yönettiğini aşağıya yaz."
+    },
+    {
+      "i": "s14",
+      "t": "Dördüncü detay, yeni IBAN’a ödeme yapmadan belge istemek."
+    },
+    {
+      "i": "s15",
+      "t": "Evi satın aldığını söyleyen kişiye hemen para gönderme; yeni tapu fotokopisini ve kendi adına kayıtlı IBAN bilgisini yazılı olarak talep et, ardından kiranı açıklamalı şekilde yeni hesaba yatır."
+    },
+    {
+      "i": "s16",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s17",
+      "t": "1 ay ihtar ve 6 ay kuralını unutmamak için ekrandaki kiracı kalkanı kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s18",
+      "t": "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol."
+    },
+    {
+      "i": "s19",
+      "t": "Peki yeni malik seni ihtiyaç diyerek çıkardıktan sonra evi başkasına kiralarsa hangi hakkın doğar?"
+    },
+    {
+      "i": "s20",
+      "t": "Son hamle, 3 yıl yeniden kiralama yasağını unutma."
+    },
+    {
+      "i": "s21",
+      "t": "Yeni ev sahibi ihtiyaç nedeniyle tahliye ettirdikten sonra 3 yıl içinde evi başkasına kiraya verirse ona karşı da 1 yıllık kira bedeli tutarında tazminat davası açabilirsin."
+    },
+    {
+      "i": "s22",
+      "t": "Süreç takvimi nettir: Yeni malik tapudan sonra 1 ay içinde noter ihtarı çekmezse o yıl tahliye hakkını kaybeder; ihtar çekse bile en az 6 ay oturma ve ardından dava süreci boyunca evde kalma güvencen sürer."
+    },
+    {
+      "i": "s23",
+      "t": "Oturduğun ev satıldığında 1 ay ihtar ve 6 ay oturma kalkanını öğrendin; eğer yeni ev sahibi ihtiyaç gerekçesiyle seni çıkardıktan sonra 3 yıl içinde evi başkasına daha pahalıya kiralarsa sana 1 yıllık kira tazminatı ödemek zorundadır."
+    },
+    {
+      "i": "s24",
+      "t": "Ekrandaki videoda bu tazminatı nasıl alacağını anlattım, mutlaka izle."
+    }
+  ],
+  "hook": "Oturduğun ev satıldı diye yeni ev sahibi telefon açıp 'bir aya çık' diyorsa hemen taşınma. Türk Borçlar Kanunu madde 351 kiracıya çok net bir zaman ve usul kalkanı verir; üstelik yeni ev sahiplerinin büyük kısmı 1 aylık noter ihtarı süresini kaçırdığı için o yıl tahliye hakkını tamamen kaybeder.",
+  "titleShort": "Oturduğun ev satıldı diye yeni ev sahibi"
+}

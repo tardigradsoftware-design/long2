@@ -1,0 +1,105 @@
+{
+  "id": "VID_109",
+  "endScreenId": "VID_008",
+  "text": "Garanti kapsamındaki telefonunu, bilgisayarını veya beyaz eşyanı yetkili servise verdin ama parça bahanesiyle aylardır bekletiliyorsun. Üstelik birçok tüketici cumartesi günlerinin de 20 iş günlük yasal tamir süresine dahil olduğunu bilmediği için haftalarca fazladan bekliyor. İlk hamle, teslim tarihini kanıtlayan Servis Kabul Fişi’ni saklamak. Cihazı kargoyla veya elden servise verdiğin gün üzerinde teslim tarihi, seri numarası ve arıza kaydı bulunan servis fişini veya kargo teslim çıktısını mutlaka sakla; yasal sayaç bu tarihten başlar. Hemen ardından, 10 iş gününde ücretsiz yedek cihaz hakkını talep et. Yönetmelik madde 14’e göre tamir süresi 10 iş gününü aşarsa, üretici veya yetkili servis tamir bitene kadar kullanman için benzer özellikte ücretsiz ikame cihaz yani yedek telefon, bilgisayar veya buzdolabı vermek zorundadır. Yetkili servis sana parça yurt dışından gelecek, 20 iş günü dolsa da beklemek zorundasınız, yedek cihazımız yok derse vereceğin net cevap şu: Cumartesi günleri dahil 20 iş günü yasal azami tamir süresidir, süre dolduğu an tamiri reddedip sıfır ürün veya para iadesi talep ediyorum. Şimdi 20 iş günü kuralına geçiyoruz. Sıradaki hamle, 20 iş günü dolduğu an tamir zorunluluğu biter. Azami tamir süresi çoğu üründe 20 iş günüdür; cumartesi günleri de iş günü sayılır, sadece pazar ve resmi tatiller hariçtir. 20 iş günü dolduğunda cihaz hala teslim edilmediyse artık tamir edilmiş ürünü almak zorunda değilsin. Senin de telefonun, bilgisayarın veya beyaz eşyan yetkili serviste 20 iş gününden uzun bekletildi mi? Cumartesi günlerinin de sayıldığını biliyor muydun, aşağıya yaz. Atlamaman gereken detay, sıfır değişim veya para iadesini yazılı bildir. 21. iş günü markanın resmi destek e-postasına servis fişi numaranla birlikte 20 iş günü yasal süresinin aşıldığını, bu nedenle ürünün sıfır misli ile değişimini ya da fatura bedeli iadesini seçtiğini yazılı bildir. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. 10 iş günü yedek cihaz ve 20 iş günü tamir tavanını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin. Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol. Marka 20 iş günü aşıldığı halde sıfır ürün veya iade talebini reddederse hangi ücretsiz e-Devlet ekranından karar çıkartacaksın? Son aşamada, ret gelirse e-Devlet TÜBİS başvurusu. Fatura, servis kabul fişi ve yazılı bildiriminle e-Devlet Tüketici Hakem Heyetlerine Başvuru ekranından ücretsiz karar çıkartıp sıfır ürününü veya paranı kesin olarak alırsın. Süreç takvimi nettir: 20 iş günü dolduğu gün yazılı sıfır değişim talebi gönderilir; marka reddederse e-Devlet TÜBİS ortalama 2 ila 4 ay içinde kesin değişim veya nakit iade kararı verir. Yetkili serviste 10 iş gününde yedek cihaz ve 20 iş gününde sıfır ürün hakkını öğrendin; eğer servis 20 günü beklemeden cihazına 'kullanıcı hatası' yazıp senden tamir parası isterse 6 ay kuralı devreye girer. Ekrandaki videoda kullanıcı hatası itirazıyla ücretsiz değişim alma yolunu anlattım, hemen izle.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Garanti kapsamındaki telefonunu, bilgisayarını veya beyaz eşyanı yetkili servise verdin ama parça bahanesiyle aylardır bekletiliyorsun."
+    },
+    {
+      "i": "s2",
+      "t": "Üstelik birçok tüketici cumartesi günlerinin de 20 iş günlük yasal tamir süresine dahil olduğunu bilmediği için haftalarca fazladan bekliyor."
+    },
+    {
+      "i": "s3",
+      "t": "İlk hamle, teslim tarihini kanıtlayan Servis Kabul Fişi’ni saklamak."
+    },
+    {
+      "i": "s4",
+      "t": "Cihazı kargoyla veya elden servise verdiğin gün üzerinde teslim tarihi, seri numarası ve arıza kaydı bulunan servis fişini veya kargo teslim çıktısını mutlaka sakla; yasal sayaç bu tarihten başlar."
+    },
+    {
+      "i": "s5",
+      "t": "Hemen ardından, 10 iş gününde ücretsiz yedek cihaz hakkını talep et."
+    },
+    {
+      "i": "s6",
+      "t": "Yönetmelik madde 14’e göre tamir süresi 10 iş gününü aşarsa, üretici veya yetkili servis tamir bitene kadar kullanman için benzer özellikte ücretsiz ikame cihaz yani yedek telefon, bilgisayar veya buzdolabı vermek zorundadır."
+    },
+    {
+      "i": "s7",
+      "t": "Yetkili servis sana parça yurt dışından gelecek, 20 iş günü dolsa da beklemek zorundasınız, yedek cihazımız yok derse vereceğin net cevap şu: Cumartesi günleri dahil 20 iş günü yasal azami tamir süresidir, süre dolduğu an tamiri reddedip sıfır ürün veya para iadesi talep ediyorum."
+    },
+    {
+      "i": "s8",
+      "t": "Şimdi 20 iş günü kuralına geçiyoruz."
+    },
+    {
+      "i": "s9",
+      "t": "Sıradaki hamle, 20 iş günü dolduğu an tamir zorunluluğu biter."
+    },
+    {
+      "i": "s10",
+      "t": "Azami tamir süresi çoğu üründe 20 iş günüdür; cumartesi günleri de iş günü sayılır, sadece pazar ve resmi tatiller hariçtir."
+    },
+    {
+      "i": "s11",
+      "t": "20 iş günü dolduğunda cihaz hala teslim edilmediyse artık tamir edilmiş ürünü almak zorunda değilsin."
+    },
+    {
+      "i": "s12",
+      "t": "Senin de telefonun, bilgisayarın veya beyaz eşyan yetkili serviste 20 iş gününden uzun bekletildi mi?"
+    },
+    {
+      "i": "s13",
+      "t": "Cumartesi günlerinin de sayıldığını biliyor muydun, aşağıya yaz."
+    },
+    {
+      "i": "s14",
+      "t": "Atlamaman gereken detay, sıfır değişim veya para iadesini yazılı bildir."
+    },
+    {
+      "i": "s15",
+      "t": "21. iş günü markanın resmi destek e-postasına servis fişi numaranla birlikte 20 iş günü yasal süresinin aşıldığını, bu nedenle ürünün sıfır misli ile değişimini ya da fatura bedeli iadesini seçtiğini yazılı bildir."
+    },
+    {
+      "i": "s16",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s17",
+      "t": "10 iş günü yedek cihaz ve 20 iş günü tamir tavanını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s18",
+      "t": "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol."
+    },
+    {
+      "i": "s19",
+      "t": "Marka 20 iş günü aşıldığı halde sıfır ürün veya iade talebini reddederse hangi ücretsiz e-Devlet ekranından karar çıkartacaksın?"
+    },
+    {
+      "i": "s20",
+      "t": "Son aşamada, ret gelirse e-Devlet TÜBİS başvurusu."
+    },
+    {
+      "i": "s21",
+      "t": "Fatura, servis kabul fişi ve yazılı bildiriminle e-Devlet Tüketici Hakem Heyetlerine Başvuru ekranından ücretsiz karar çıkartıp sıfır ürününü veya paranı kesin olarak alırsın."
+    },
+    {
+      "i": "s22",
+      "t": "Süreç takvimi nettir: 20 iş günü dolduğu gün yazılı sıfır değişim talebi gönderilir; marka reddederse e-Devlet TÜBİS ortalama 2 ila 4 ay içinde kesin değişim veya nakit iade kararı verir."
+    },
+    {
+      "i": "s23",
+      "t": "Yetkili serviste 10 iş gününde yedek cihaz ve 20 iş gününde sıfır ürün hakkını öğrendin; eğer servis 20 günü beklemeden cihazına 'kullanıcı hatası' yazıp senden tamir parası isterse 6 ay kuralı devreye girer."
+    },
+    {
+      "i": "s24",
+      "t": "Ekrandaki videoda kullanıcı hatası itirazıyla ücretsiz değişim alma yolunu anlattım, hemen izle."
+    }
+  ],
+  "hook": "Garanti kapsamındaki telefonunu, bilgisayarını veya beyaz eşyanı yetkili servise verdin ama parça bahanesiyle aylardır bekletiliyorsun. Üstelik birçok tüketici cumartesi günlerinin de 20 iş günlük yasal tamir süresine dahil olduğunu bilmediği için haftalarca fazladan bekliyor.",
+  "titleShort": "Garanti kapsamındaki telefonunu, bilgisayarını veya beyaz eşyanı"
+}

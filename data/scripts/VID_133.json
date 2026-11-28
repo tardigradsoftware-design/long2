@@ -1,0 +1,105 @@
+{
+  "id": "VID_133",
+  "endScreenId": "VID_055",
+  "text": "Eski bir borç yüzünden kara listede kaldığını ve ömür boyu kredi çekemeyeceğini sanıyorsan yanılıyorsun. Ama borcu kapattığın halde bankanın kapanış tarihini sisteme işlemediği tek bir hata yüzünden 5 yıl geçse bile ret yemeye devam edebilirsin. İlk hamle, 5 yıl kuralını doğru bilmek. Bankacılık mevzuatına göre yasal takibe düşen bir kredi veya kredi kartı borcunun tamamı ödendiği tarihten itibaren en fazla 5 yıl boyunca Risk Merkezi kayıtlarında görünür; 5 yıl dolduğu gün o olumsuz kayıt sistemden kalıcı olarak silinir. Borç ödenmediği sürece ise bu 5 yıllık süre başlamaz. Hemen ardından, e-Devlet’ten sicil durumunu ücretsiz kontrol etmek. e-Devlet arama çubuğuna Risk Merkezi Raporu Başvurusu yaz ve son raporu indir. Kapatılmış takip dosyalarının yanında Kapanış Tarihi doğru işlenmiş mi mutlaka kontrol et. Birçok kişi eski borcunu tamamen kapatmasına rağmen bir kez kara listeye girdim, ömür boyu kredi çıkmaz sanıp pes ediyor; oysa borç kapandıktan sonra 5 yıl dolunca kayıt silinir ve kapalı kaydı güncelleyerek notunu hızla yükseltebilirsin. Şimdi kapanış tarihi girilmemişse bankaya itiraz adımına geçiyoruz. Sıradaki hamle, kapanış tarihi girilmemişse bankaya itiraz et. Borcunu 5 yıldan önce ödediğin halde banka sisteme kapanış tarihi girmeyi unuttuysa hala kara listede görünürsün; bankadan Borcu Yoktur yazısı alıp riskmerkezi.org üzerinden kaydın silinmesi için itiraz aç. Sen eski borcunu kapattıktan sonra e-Devlet Risk Merkezi raporunu kontrol ettiğinde kapanış tarihinin doğru işlendiğini gördün mü? Aşağıya yaz. Atlamaman gereken detay, sicil affı çıksa bile bankaların kendi iç hafızasını aşmak. Borcun kapandıktan sonra kredi notunu hızla yükseltmek için en etkili yöntem, blokeli düşük limitli bir kredi kartı alıp her ay limitinin en fazla yüzde 30’unu kullanmak ve ekstreyi asgari değil tam olarak son ödeme gününden önce kapatmaktır. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. 5 yıl silinme ve blokeli kart taktiğini unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin. Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol. Ret aldıktan sonra üst üste farklı bankalara başvurmak puanına ne yapar ve doğru zamanlama nedir? Son aşamada, art arda kredi başvurusu yapma. Ret aldıktan sonra aynı hafta 5 farklı bankaya başvurmak kredi notunu daha da düşürür; 3 ay düzenli ödeme sonrası tek seferde başvur. Süreç takvimi şöyledir: Hatalı kapanış tarihi banka itirazıyla 15 iş gününde düzeltilir; ardından düşük limitli düzenli ödemelerle kredi notu genellikle 6 ila 12 ay içinde belirgin biçimde toparlanır. Banka kara listesinden 5 yıl kuralıyla çıkıp kredi sicilini yeniden inşa etmeyi öğrendin; borcunu kapattığın halde bir banka kaydını sistemde hala açık unuttuysa notun boşuna düşük kalır. Ekrandaki videoda e-Devlet’ten ücretsiz Risk Merkezi raporuyla hatalı kayıtları nasıl düzelttireceğini gösteriyorum, hemen kontrol et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "Eski bir borç yüzünden kara listede kaldığını ve ömür boyu kredi çekemeyeceğini sanıyorsan yanılıyorsun."
+    },
+    {
+      "i": "s2",
+      "t": "Ama borcu kapattığın halde bankanın kapanış tarihini sisteme işlemediği tek bir hata yüzünden 5 yıl geçse bile ret yemeye devam edebilirsin."
+    },
+    {
+      "i": "s3",
+      "t": "İlk hamle, 5 yıl kuralını doğru bilmek."
+    },
+    {
+      "i": "s4",
+      "t": "Bankacılık mevzuatına göre yasal takibe düşen bir kredi veya kredi kartı borcunun tamamı ödendiği tarihten itibaren en fazla 5 yıl boyunca Risk Merkezi kayıtlarında görünür; 5 yıl dolduğu gün o olumsuz kayıt sistemden kalıcı olarak silinir."
+    },
+    {
+      "i": "s5",
+      "t": "Borç ödenmediği sürece ise bu 5 yıllık süre başlamaz."
+    },
+    {
+      "i": "s6",
+      "t": "Hemen ardından, e-Devlet’ten sicil durumunu ücretsiz kontrol etmek. e-Devlet arama çubuğuna Risk Merkezi Raporu Başvurusu yaz ve son raporu indir."
+    },
+    {
+      "i": "s7",
+      "t": "Kapatılmış takip dosyalarının yanında Kapanış Tarihi doğru işlenmiş mi mutlaka kontrol et."
+    },
+    {
+      "i": "s8",
+      "t": "Birçok kişi eski borcunu tamamen kapatmasına rağmen bir kez kara listeye girdim, ömür boyu kredi çıkmaz sanıp pes ediyor; oysa borç kapandıktan sonra 5 yıl dolunca kayıt silinir ve kapalı kaydı güncelleyerek notunu hızla yükseltebilirsin."
+    },
+    {
+      "i": "s9",
+      "t": "Şimdi kapanış tarihi girilmemişse bankaya itiraz adımına geçiyoruz."
+    },
+    {
+      "i": "s10",
+      "t": "Sıradaki hamle, kapanış tarihi girilmemişse bankaya itiraz et."
+    },
+    {
+      "i": "s11",
+      "t": "Borcunu 5 yıldan önce ödediğin halde banka sisteme kapanış tarihi girmeyi unuttuysa hala kara listede görünürsün; bankadan Borcu Yoktur yazısı alıp riskmerkezi.org üzerinden kaydın silinmesi için itiraz aç."
+    },
+    {
+      "i": "s12",
+      "t": "Sen eski borcunu kapattıktan sonra e-Devlet Risk Merkezi raporunu kontrol ettiğinde kapanış tarihinin doğru işlendiğini gördün mü?"
+    },
+    {
+      "i": "s13",
+      "t": "Aşağıya yaz."
+    },
+    {
+      "i": "s14",
+      "t": "Atlamaman gereken detay, sicil affı çıksa bile bankaların kendi iç hafızasını aşmak."
+    },
+    {
+      "i": "s15",
+      "t": "Borcun kapandıktan sonra kredi notunu hızla yükseltmek için en etkili yöntem, blokeli düşük limitli bir kredi kartı alıp her ay limitinin en fazla yüzde 30’unu kullanmak ve ekstreyi asgari değil tam olarak son ödeme gününden önce kapatmaktır."
+    },
+    {
+      "i": "s16",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s17",
+      "t": "5 yıl silinme ve blokeli kart taktiğini unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s18",
+      "t": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol."
+    },
+    {
+      "i": "s19",
+      "t": "Ret aldıktan sonra üst üste farklı bankalara başvurmak puanına ne yapar ve doğru zamanlama nedir?"
+    },
+    {
+      "i": "s20",
+      "t": "Son aşamada, art arda kredi başvurusu yapma."
+    },
+    {
+      "i": "s21",
+      "t": "Ret aldıktan sonra aynı hafta 5 farklı bankaya başvurmak kredi notunu daha da düşürür; 3 ay düzenli ödeme sonrası tek seferde başvur."
+    },
+    {
+      "i": "s22",
+      "t": "Süreç takvimi şöyledir: Hatalı kapanış tarihi banka itirazıyla 15 iş gününde düzeltilir; ardından düşük limitli düzenli ödemelerle kredi notu genellikle 6 ila 12 ay içinde belirgin biçimde toparlanır."
+    },
+    {
+      "i": "s23",
+      "t": "Banka kara listesinden 5 yıl kuralıyla çıkıp kredi sicilini yeniden inşa etmeyi öğrendin; borcunu kapattığın halde bir banka kaydını sistemde hala açık unuttuysa notun boşuna düşük kalır."
+    },
+    {
+      "i": "s24",
+      "t": "Ekrandaki videoda e-Devlet’ten ücretsiz Risk Merkezi raporuyla hatalı kayıtları nasıl düzelttireceğini gösteriyorum, hemen kontrol et."
+    }
+  ],
+  "hook": "Eski bir borç yüzünden kara listede kaldığını ve ömür boyu kredi çekemeyeceğini sanıyorsan yanılıyorsun. Ama borcu kapattığın halde bankanın kapanış tarihini sisteme işlemediği tek bir hata yüzünden 5 yıl geçse bile ret yemeye devam edebilirsin.",
+  "titleShort": "Eski bir borç yüzünden kara listede kaldığını"
+}

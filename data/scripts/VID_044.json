@@ -1,0 +1,109 @@
+{
+  "id": "VID_044",
+  "endScreenId": "VID_004",
+  "text": "SGK anlaşmalı özel hastanelerde ödediğin muayene, tahlil ve ameliyat fark ücretinin kanunen kesin bir üst sınırı vardır. Hastanelerin bu sınırı delmek için kullandığı sahte otelcilik ve profesör farkı oyununu e-Nabız üzerinden kuruşu kuruşuna yakalayıp paranı geri isteyebilirsin. Öncelikle, yüzde 200 tavanını ve yüzde 0 ücretsiz istisnaları bilmek. Sağlık Uygulama Tebliği’ne göre SGK anlaşmalı özel hastaneler, devletin o işlem için belirlediği SUT bedelinin en fazla yüzde 200’ü kadar ilave ücret alabilir. Ayrıca kanser tedavisi, yoğun bakım, acil haller, yanık tedavisi, organ ve doku nakli, yenidoğan hizmetleri ve kalp-damar cerrahisi acil müdahalelerinde hastaneler tek kuruş fark ücreti isteyemez. Bunun yanında, hastaneden çıkarken detaylı fatura almak. Vezneye ödeme yaptıktan sonra mutlaka yapılan her işlemin SUT kodu veya kalem adıyla ayrı ayrı yazıldığı detaylı faturayı ve kredi kartı dekontunu teslim al. Özel hastane veznesi sana profesör farkı ve özel otelcilik dahil olduğu için bu tutar çıktı, standart tarifemiz bu derse vereceğin net cevap şu: Bana kalem kalem SUT kodlu detaylı faturamı verin, e-Nabız’daki SGK ödemesiyle karşılaştırıp yüzde 200 sınırını kontrol edeceğim. Şimdi e-Nabız’daki o gizli rakamı yakalamaya geçiyoruz. Gelelim asıl kısma, e-Nabız’dan hastanenin SGK’ya kestiği rakamı kontrol etmek. Telefonundan e-Nabız’a gir, sol menüden Ziyaretlerim sekmesine tıkla, ilgili özel hastane kaydını aç ve fatura tutarı detayına bak. Hastanenin SGK’dan aldığı tutarın iki katından fazlası senden tahsil edildiyse açıkça yasal sınır aşılmıştır. Sen de özel hastanede ödediğin faturayı e-Nabız’daki SGK tutarıyla karşılaştırdığında büyük bir farkla karşılaştın mı? Aşağıya yaz, bu kontrolü herkes öğrensin. Bir diğer önemli nokta, sahte otelcilik ve öğretim üyesi farkı tuzağına dikkat. Bazı hastaneler sınırı aşmak için faturaya yüksek oda ücreti veya profesör muayene farkı yazar; önceden imzaladığın açık yazılı bilgilendirme ve onayın yoksa bu kalemler de hukuksuzdur. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. Yüzde 200 tavanını ve ücretsiz istisnaları unutmamak için ekrandaki hastane farkı kartının ekran görüntüsünü alabilirsin. Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol. Sınırı aşan tutarı tespit ettiğinde hem paranı geri almak hem hastaneye ceza kestirmek için nereye başvuracaksın? Son olarak, SGK ve Tüketici Hakem Heyeti iade başvurusu. Fatura, dekont ve e-Nabız ekran görüntünü e-Devlet CİMER’den Sosyal Güvenlik Kurumu’na ve paralel olarak Tüketici Hakem Heyeti’ne yükleyip fazla alınan tutarın IBAN’ına iadesini talep et; hastane fazlalığı ödemek ve ceza almak zorunda kalır. Süreç takvimi şöyledir: SGK şikayeti ve e-Devlet TÜBİS başvurusu birlikte açıldığında, yasal sınırı aşan tüm fazla tutar ortalama 2 ila 4 ay içinde hesabına iade edilir ve hastaneye idari ceza kesilir. Özel hastanede normal muayene ve ameliyatlardaki yüzde 200 fark sınırı kontrolünü öğrendin; eğer özel hastanenin acil servisinde senden tek kuruş bile ücret alındıysa orada tavan yüzde 200 değil sıfırdır. Ekrandaki videoda acil servis faturanı kuruşuna kadar nasıl geri alacağını gösteriyorum, oradan devam et.",
+  "sentences": [
+    {
+      "i": "s1",
+      "t": "SGK anlaşmalı özel hastanelerde ödediğin muayene, tahlil ve ameliyat fark ücretinin kanunen kesin bir üst sınırı vardır."
+    },
+    {
+      "i": "s2",
+      "t": "Hastanelerin bu sınırı delmek için kullandığı sahte otelcilik ve profesör farkı oyununu e-Nabız üzerinden kuruşu kuruşuna yakalayıp paranı geri isteyebilirsin."
+    },
+    {
+      "i": "s3",
+      "t": "Öncelikle, yüzde 200 tavanını ve yüzde 0 ücretsiz istisnaları bilmek."
+    },
+    {
+      "i": "s4",
+      "t": "Sağlık Uygulama Tebliği’ne göre SGK anlaşmalı özel hastaneler, devletin o işlem için belirlediği SUT bedelinin en fazla yüzde 200’ü kadar ilave ücret alabilir."
+    },
+    {
+      "i": "s5",
+      "t": "Ayrıca kanser tedavisi, yoğun bakım, acil haller, yanık tedavisi, organ ve doku nakli, yenidoğan hizmetleri ve kalp-damar cerrahisi acil müdahalelerinde hastaneler tek kuruş fark ücreti isteyemez."
+    },
+    {
+      "i": "s6",
+      "t": "Bunun yanında, hastaneden çıkarken detaylı fatura almak."
+    },
+    {
+      "i": "s7",
+      "t": "Vezneye ödeme yaptıktan sonra mutlaka yapılan her işlemin SUT kodu veya kalem adıyla ayrı ayrı yazıldığı detaylı faturayı ve kredi kartı dekontunu teslim al."
+    },
+    {
+      "i": "s8",
+      "t": "Özel hastane veznesi sana profesör farkı ve özel otelcilik dahil olduğu için bu tutar çıktı, standart tarifemiz bu derse vereceğin net cevap şu: Bana kalem kalem SUT kodlu detaylı faturamı verin, e-Nabız’daki SGK ödemesiyle karşılaştırıp yüzde 200 sınırını kontrol edeceğim."
+    },
+    {
+      "i": "s9",
+      "t": "Şimdi e-Nabız’daki o gizli rakamı yakalamaya geçiyoruz."
+    },
+    {
+      "i": "s10",
+      "t": "Gelelim asıl kısma, e-Nabız’dan hastanenin SGK’ya kestiği rakamı kontrol etmek."
+    },
+    {
+      "i": "s11",
+      "t": "Telefonundan e-Nabız’a gir, sol menüden Ziyaretlerim sekmesine tıkla, ilgili özel hastane kaydını aç ve fatura tutarı detayına bak."
+    },
+    {
+      "i": "s12",
+      "t": "Hastanenin SGK’dan aldığı tutarın iki katından fazlası senden tahsil edildiyse açıkça yasal sınır aşılmıştır."
+    },
+    {
+      "i": "s13",
+      "t": "Sen de özel hastanede ödediğin faturayı e-Nabız’daki SGK tutarıyla karşılaştırdığında büyük bir farkla karşılaştın mı?"
+    },
+    {
+      "i": "s14",
+      "t": "Aşağıya yaz, bu kontrolü herkes öğrensin."
+    },
+    {
+      "i": "s15",
+      "t": "Bir diğer önemli nokta, sahte otelcilik ve öğretim üyesi farkı tuzağına dikkat."
+    },
+    {
+      "i": "s16",
+      "t": "Bazı hastaneler sınırı aşmak için faturaya yüksek oda ücreti veya profesör muayene farkı yazar; önceden imzaladığın açık yazılı bilgilendirme ve onayın yoksa bu kalemler de hukuksuzdur."
+    },
+    {
+      "i": "s17",
+      "t": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "i": "s18",
+      "t": "Yüzde 200 tavanını ve ücretsiz istisnaları unutmamak için ekrandaki hastane farkı kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "i": "s19",
+      "t": "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol."
+    },
+    {
+      "i": "s20",
+      "t": "Sınırı aşan tutarı tespit ettiğinde hem paranı geri almak hem hastaneye ceza kestirmek için nereye başvuracaksın?"
+    },
+    {
+      "i": "s21",
+      "t": "Son olarak, SGK ve Tüketici Hakem Heyeti iade başvurusu."
+    },
+    {
+      "i": "s22",
+      "t": "Fatura, dekont ve e-Nabız ekran görüntünü e-Devlet CİMER’den Sosyal Güvenlik Kurumu’na ve paralel olarak Tüketici Hakem Heyeti’ne yükleyip fazla alınan tutarın IBAN’ına iadesini talep et; hastane fazlalığı ödemek ve ceza almak zorunda kalır."
+    },
+    {
+      "i": "s23",
+      "t": "Süreç takvimi şöyledir: SGK şikayeti ve e-Devlet TÜBİS başvurusu birlikte açıldığında, yasal sınırı aşan tüm fazla tutar ortalama 2 ila 4 ay içinde hesabına iade edilir ve hastaneye idari ceza kesilir."
+    },
+    {
+      "i": "s24",
+      "t": "Özel hastanede normal muayene ve ameliyatlardaki yüzde 200 fark sınırı kontrolünü öğrendin; eğer özel hastanenin acil servisinde senden tek kuruş bile ücret alındıysa orada tavan yüzde 200 değil sıfırdır."
+    },
+    {
+      "i": "s25",
+      "t": "Ekrandaki videoda acil servis faturanı kuruşuna kadar nasıl geri alacağını gösteriyorum, oradan devam et."
+    }
+  ],
+  "hook": "SGK anlaşmalı özel hastanelerde ödediğin muayene, tahlil ve ameliyat fark ücretinin kanunen kesin bir üst sınırı vardır. Hastanelerin bu sınırı delmek için kullandığı sahte otelcilik ve profesör farkı oyununu e-Nabız üzerinden kuruşu kuruşuna yakalayıp paranı geri isteyebilirsin.",
+  "titleShort": "SGK anlaşmalı özel hastanelerde ödediğin muayene, tahlil"
+}
