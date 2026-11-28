@@ -12,7 +12,8 @@
     "render": "tsx scripts/render.ts",
     "publish": "tsx scripts/publish.ts",
     "make": "tsx scripts/make.ts",
-    "typecheck": "tsc"
+    "typecheck": "tsc",
+    "stills": "tsx scripts/stills.ts"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.9",

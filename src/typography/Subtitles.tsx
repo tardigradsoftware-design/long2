@@ -5,11 +5,16 @@ import {prog} from '../core/ease';
 import type {AlignedWord} from '../audio/types';
 
 /** Karaoke tarzı altyazı: aktif kelime vurgulu, 2 satıra sığan pencereler. Mutlak karelerle çalışır. */
-export const Subtitles: React.FC<{words: AlignedWord[]; wordsPerPage?: number; bottom?: number; size?: number; highlight?: string; box?: boolean}> = ({words, wordsPerPage = 7, bottom = 70, size = 46, highlight, box = true}) => {
+export const Subtitles: React.FC<{words?: AlignedWord[]; sentences?: {words: AlignedWord[]}[]; wordsPerPage?: number; bottom?: number; size?: number; highlight?: string; box?: boolean}> = ({words = [], sentences, wordsPerPage = 7, bottom = 70, size = 46, highlight, box = true}) => {
   const frame = useCurrentFrame();
   const st = useStyle();
   const pages: AlignedWord[][] = [];
-  for (let i = 0; i < words.length; i += wordsPerPage) pages.push(words.slice(i, i + wordsPerPage));
+  const groups = sentences ? sentences.map((x) => x.words) : [words];
+  for (const g of groups) {
+    const n = Math.max(1, Math.ceil(g.length / wordsPerPage));
+    const per = Math.ceil(g.length / n); // sayfaları dengeli böl (tek kelimelik artık sayfa kalmasın)
+    for (let i = 0; i < g.length; i += per) if (g.slice(i, i + per).length) pages.push(g.slice(i, i + per));
+  }
   const page = pages.find((p, i) => frame >= p[0].startFrame - 3 && (i === pages.length - 1 || frame < pages[i + 1][0].startFrame - 3));
   if (!page) return null;
   const inP = prog(frame, page[0].startFrame - 3, 8, 'out');

@@ -19,5 +19,6 @@ export const makePresentation = (name: TransitionName, seed = 1): TransitionPres
     default: return fade();
   }
 };
+/** Süre HER ZAMAN `frames`'e eşit olmalı: Video.tsx zamanlaması (anlatım senkronu) buna dayanır. */
 export const makeTiming = (name: TransitionName, frames: number) =>
-  name === 'glitch' ? linearTiming({durationInFrames: Math.min(frames, 14)}) : name === 'iris' || name === 'perspectiveFlip' ? springTiming({config: {damping: 200}, durationInFrames: frames}) : linearTiming({durationInFrames: frames});
+  name === 'iris' || name === 'perspectiveFlip' ? springTiming({config: {damping: 200}, durationInFrames: frames}) : linearTiming({durationInFrames: frames});
