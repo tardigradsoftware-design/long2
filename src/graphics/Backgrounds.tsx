@@ -14,7 +14,7 @@ const Aurora: React.FC = () => {
       {blobs.map((c, i) => {
         const x = (0.5 + 0.38 * noise2D('ax' + i, f / 180, i)) * W, y = (0.5 + 0.38 * noise2D('ay' + i, f / 180, i + 9)) * H;
         const r = Math.max(W, H) * (i === 2 ? 0.22 : 0.34);
-        return <div key={i} style={{position: 'absolute', left: x - r, top: y - r, width: r * 2, height: r * 2, borderRadius: '50%', background: `radial-gradient(circle, ${c}${c === st.palette.accent2 ? '30' : '48'} 0%, ${c}00 62%)`, filter: 'blur(40px)', mixBlendMode: 'screen'}} />;
+        return <div key={i} style={{position: 'absolute', left: x - r, top: y - r, width: r * 2, height: r * 2, borderRadius: '50%', background: `radial-gradient(circle, ${c}${c === st.palette.accent2 ? '30' : '48'} 0%, ${c}00 62%)`, mixBlendMode: 'screen'}} />;
       })}
     </AbsoluteFill>
   );

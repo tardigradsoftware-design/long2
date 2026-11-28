@@ -1,0 +1,12 @@
+{
+  "$comment": "Dış varlık kaydı. Her kayıt: kaynak, lisans, atıf gerekliliği, tür, dosya yolu, sahne ilişkisi. Kod ile üretilenler (procedural) kayıt gerektirmez.",
+  "allowedLicenses": ["CC0", "Public-Domain", "MIT", "OFL-1.1", "CC-BY-4.0", "CC-BY-SA-4.0", "Apache-2.0", "Original", "Project-Internal"],
+  "assets": [
+    {"id": "font-playfair", "type": "font", "file": "assets/fonts/playfair-display-*.woff2", "source": "npm:@fontsource/playfair-display", "license": "OFL-1.1", "attribution": false, "usedIn": ["*"]},
+    {"id": "font-inter", "type": "font", "file": "assets/fonts/inter-*.woff2", "source": "npm:@fontsource/inter", "license": "OFL-1.1", "attribution": false, "usedIn": ["*"]},
+    {"id": "font-jetbrains-mono", "type": "font", "file": "assets/fonts/jetbrains-mono-*.woff2", "source": "npm:@fontsource/jetbrains-mono", "license": "OFL-1.1", "attribution": false, "usedIn": ["*"]},
+    {"id": "sfx-set", "type": "audio", "file": "assets/sfx/*.wav", "source": "scripts/gen-sfx.py (prosedürel)", "license": "Original", "attribution": false, "usedIn": ["*"]},
+    {"id": "lottie-bounce", "type": "lottie", "file": "assets/lottie/bounce.json", "source": "elle yazıldı (bu repo)", "license": "Original", "attribution": false, "usedIn": ["TechCheck"]},
+    {"id": "icons-lucide", "type": "icon", "file": "npm:lucide-react", "source": "https://lucide.dev", "license": "Apache-2.0", "attribution": false, "usedIn": ["process", "Icon"]}
+  ]
+}

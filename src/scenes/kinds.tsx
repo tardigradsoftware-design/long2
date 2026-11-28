@@ -2,7 +2,7 @@ import React from 'react';
 import {AbsoluteFill, useCurrentFrame} from 'remotion';
 import type {Scene, SceneKind} from '../plan/schema';
 import type {AlignedWord} from '../audio/types';
-import {useStyle} from '../core/context';
+import {PortraitCtx, useStyle} from '../core/context';
 import {prog, sprg} from '../core/ease';
 import {Background, ParticleField} from '../graphics/Backgrounds';
 import {Rings, WaveLines, Blob} from '../graphics/Vector';
@@ -23,7 +23,10 @@ const center: React.CSSProperties = {justifyContent: 'center', alignItems: 'cent
 const Cam: React.FC<{c: SceneCtx; def?: any; amt?: number; children: React.ReactNode}> = ({c, def = 'push', amt = 0.06, children}) => (
   <Camera move={c.scene.camera?.move ?? def} amount={c.scene.camera?.amount ?? amt} duration={c.duration} handheld={c.scene.camera?.handheld ?? 0}>{children}</Camera>
 );
-const Bg: React.FC<{c: SceneCtx; kind?: 'gradient' | 'grid' | 'aurora' | 'paper' | 'dots' | 'solid'}> = ({c, kind}) => <Background kind={kind ?? c.scene.background} />;
+type BgKind = 'gradient' | 'grid' | 'aurora' | 'paper' | 'dots' | 'solid' | undefined;
+/** Sahnenin arka plan türü (sahne içi Bg ve dikey tam-kadraj arka plan aynı kaynağı kullanır). */
+export const sceneBgKind = (s: Scene): BgKind => (s.kind === 'minimal' ? 'solid' : s.kind === 'editorial' ? s.background ?? 'paper' : s.background);
+const Bg: React.FC<{c: SceneCtx; kind?: BgKind}> = ({c, kind}) => { const portrait = React.useContext(PortraitCtx); return portrait ? null : <Background kind={kind ?? c.scene.background} />; };
 
 export const OpenScene: SC = (c) => {
   const p = P(c);

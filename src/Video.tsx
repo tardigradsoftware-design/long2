@@ -3,8 +3,9 @@ import {AbsoluteFill, useVideoConfig} from 'remotion';
 import {TransitionSeries} from '@remotion/transitions';
 import {Plan} from './plan/schema';
 import type {Alignment, AlignedWord} from './audio/types';
-import {StyleProvider, Fill} from './core/context';
-import {SCENES} from './scenes/kinds';
+import {StyleProvider, Fill, PortraitCtx} from './core/context';
+import {Background} from './graphics/Backgrounds';
+import {SCENES, sceneBgKind} from './scenes/kinds';
 import {makePresentation, makeTiming} from './transitions';
 import {Finish} from './fx/Fx';
 import {Subtitles} from './typography/Subtitles';
@@ -39,11 +40,16 @@ export const textFor = (al: Alignment, from: string, to: string) => {
 
 /** Sahneler 1920x1080 tasarım tuvalinde çizilir. Dikey çıktıda (ör. 1080x1920) tuval genişliğe ölçeklenip dikeyde ortalanır;
  *  arka plan/efektler tam kadrajı kaplar. 4K için kompozisyonu değil render `scale`ini (2x) kullanın. */
-const Stage: React.FC<{children: React.ReactNode}> = ({children}) => {
+const Stage: React.FC<{children: React.ReactNode; bg?: ReturnType<typeof sceneBgKind>}> = ({children, bg}) => {
   const {width, height} = useVideoConfig();
   if (width >= height) return <>{children}</>;
   const k = width / 1920;
-  return <div style={{position: 'absolute', left: 0, top: (height - 1080 * k) / 2, width: 1920, height: 1080, transform: `scale(${k})`, transformOrigin: '0 0'}}>{children}</div>;
+  return (
+    <PortraitCtx.Provider value>
+      <Background kind={bg} />
+      <div style={{position: 'absolute', left: 0, top: (height - 1080 * k) / 2, width: 1920, height: 1080, transform: `scale(${k})`, transformOrigin: '0 0'}}>{children}</div>
+    </PortraitCtx.Provider>
+  );
 };
 
 export const Video: React.FC<VideoProps> = ({plan, alignment}) => {
@@ -61,7 +67,7 @@ export const Video: React.FC<VideoProps> = ({plan, alignment}) => {
               <TransitionSeries.Sequence key={`s${k}`} durationInFrames={t.length}>
                 {/* Yerel kare 0 = geçişin başladığı an (gelen sahne hemen görünür). Kelime kareleri `lead` kadar kaydırılır -> anlatımla senkron. */}
                 <AbsoluteFill>
-                  <Stage>
+                  <Stage bg={sceneBgKind(sc)}>
                   <Scene scene={sc} words={wordsFor(alignment, sc.from, sc.to, t.start - t.lead)} duration={t.length} text={textFor(alignment, sc.from, sc.to)} />
                   </Stage>
                 </AbsoluteFill>

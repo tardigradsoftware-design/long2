@@ -4,6 +4,8 @@ import {getStyle, Style, StyleName} from './design';
 import {loadFonts} from '../theme/fonts';
 
 const Ctx = createContext<Style>(getStyle('cinematic'));
+/** Dikey çıktıda arka plan sahne kutusunun DIŞINDA tam kadraj çizilir; sahne içi Bg bu durumda kapanır. */
+export const PortraitCtx = createContext(false);
 export const useStyle = () => useContext(Ctx);
 
 /** Fontlar yüklenene kadar render'ı bekletir; stili alt ağaca verir. */

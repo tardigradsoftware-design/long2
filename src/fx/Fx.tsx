@@ -1,22 +1,16 @@
 import React from 'react';
-import {AbsoluteFill, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, useCurrentFrame} from 'remotion';
 import {useStyle} from '../core/context';
 
-/** Film greni: feTurbulence, her karede farklı seed (deterministik). Okunabilirliği bozmaz (düşük opaklık). */
+/** Film greni: 256px'lik feTurbulence dokusu bir kez rasterlenir, kare başına yalnızca konumu kayar (tam ekran filtreye göre ~çok ucuz). */
+const GRAIN_TILE = `url("data:image/svg+xml;utf8,${encodeURIComponent("<svg xmlns='http://www.w3.org/2000/svg' width='256' height='256'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='100%' height='100%' filter='url(#n)'/></svg>")}")`;
 export const Grain: React.FC<{amount?: number}> = ({amount}) => {
   const f = useCurrentFrame();
-  const {width, height} = useVideoConfig();
   const st = useStyle();
   const a = amount ?? st.look.grain;
   if (a <= 0) return null;
-  return (
-    <AbsoluteFill style={{pointerEvents: 'none', mixBlendMode: 'overlay', opacity: Math.min(1, a * 5)}}>
-      <svg width={width} height={height}>
-        <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed={f % 60} stitchTiles="stitch" /><feColorMatrix type="saturate" values="0" /></filter>
-        <rect width="100%" height="100%" filter="url(#grain)" />
-      </svg>
-    </AbsoluteFill>
-  );
+  const ox = (f * 97) % 256, oy = (f * 53) % 256; // deterministik "titreyen" gren
+  return <AbsoluteFill style={{pointerEvents: 'none', mixBlendMode: 'overlay', opacity: Math.min(1, a * 5), backgroundImage: GRAIN_TILE, backgroundSize: '256px 256px', backgroundPosition: `${ox}px ${oy}px`}} />;
 };
 export const Vignette: React.FC<{amount?: number}> = ({amount}) => {
   const st = useStyle();

@@ -15,7 +15,12 @@
     "typecheck": "tsc",
     "stills": "tsx scripts/stills.ts",
     "analyze": "tsx scripts/analyze-audio.ts",
-    "mix": "tsx scripts/mix.ts"
+    "mix": "tsx scripts/mix.ts",
+    "qc": "tsx scripts/qc.ts",
+    "assets": "tsx scripts/assets.ts",
+    "extras": "tsx scripts/extras.ts",
+    "test": "tsx --test tests/*.test.ts",
+    "selftest": "tsx scripts/selftest.ts"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.9",
@@ -26,7 +31,6 @@
     "@remotion/cli": "4.0.547",
     "@remotion/effects": "4.0.547",
     "@remotion/fonts": "4.0.547",
-    "@remotion/gif": "4.0.547",
     "@remotion/layout-utils": "4.0.547",
     "@remotion/light-leaks": "4.0.547",
     "@remotion/lottie": "4.0.547",
@@ -51,11 +55,9 @@
     "gsap": "^3.15.1",
     "lottie-web": "^5.13.0",
     "lucide-react": "^1.83.0",
-    "motion": "^14.14.0",
     "pixi.js": "^8.23.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "recharts": "^3.11.2",
     "remotion": "4.0.547",
     "roughjs": "^4.6.6",
     "simplex-noise": "^4.0.3",

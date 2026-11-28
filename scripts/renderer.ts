@@ -4,7 +4,7 @@ import {selectComposition} from '@remotion/renderer';
 import {p, readJson, workDir} from './lib';
 
 export const CHROMIUM = fs.existsSync('/opt/pw-browsers/chromium') ? '/opt/pw-browsers/chromium' : undefined;
-export const chromiumOptions = {gl: 'swangle' as const};
+export const chromiumOptions = process.env.RENDER_GL === 'none' ? {} : {gl: (process.env.RENDER_GL ?? 'swangle') as 'swangle'};
 export const common = {browserExecutable: CHROMIUM, chromiumOptions, logLevel: 'error' as const};
 
 let cached: string | undefined;
