@@ -4,16 +4,45 @@
   "private": true,
   "scripts": {
     "studio": "remotion studio src/index.ts",
-    "render": "remotion render src/index.ts LongVideo",
-    "still": "remotion still src/index.ts LongVideo"
+    "data": "tsx scripts/parse-xlsx.ts",
+    "audio": "tsx scripts/audio.ts",
+    "draft": "tsx scripts/draft.ts",
+    "validate": "tsx scripts/validate.ts",
+    "sfx": "python3 scripts/gen-sfx.py",
+    "render": "tsx scripts/render.ts",
+    "publish": "tsx scripts/publish.ts",
+    "make": "tsx scripts/make.ts",
+    "typecheck": "tsc"
   },
   "dependencies": {
-    "@remotion/cli": "^4.0.547",
-    "@remotion/media-utils": "^4.0.547",
+    "@remotion/bundler": "4.0.547",
+    "@remotion/cli": "4.0.547",
+    "@remotion/fonts": "4.0.547",
+    "@remotion/layout-utils": "4.0.547",
+    "@remotion/media-utils": "4.0.547",
+    "@remotion/motion-blur": "4.0.547",
+    "@remotion/noise": "4.0.547",
+    "@remotion/paths": "4.0.547",
+    "@remotion/renderer": "4.0.547",
+    "@remotion/shapes": "4.0.547",
+    "@remotion/transitions": "4.0.547",
+    "@remotion/zod-types": "4.0.547",
     "@types/react": "^19.3.3",
+    "d3-scale": "^4.0.3",
+    "d3-shape": "^3.2.1",
+    "lucide-react": "^1.83.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "remotion": "^4.0.547",
-    "typescript": "^7.0.2"
+    "remotion": "4.0.547",
+    "roughjs": "^4.6.6",
+    "typescript": "^7.0.2",
+    "xlsx": "^0.18.5",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/d3-scale": "^4.0.9",
+    "@types/d3-shape": "^3.2.0",
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15"
   }
 }

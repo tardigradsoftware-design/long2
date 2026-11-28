@@ -1,4 +1,9 @@
 node_modules
-out
-public/audio
-data/*.json
+out/
+work/*/stills
+work/*/chunks
+work/*/logs
+work/_setup
+audio/normalized
+audio/raw
+.env

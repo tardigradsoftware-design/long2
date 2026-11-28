@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {"hooks": [{"type": "command", "command": "bash \"$CLAUDE_PROJECT_DIR/scripts/install_pkgs.sh\""}]}
+    ]
+  },
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)", "Bash(npm ci*)", "Bash(npm i *)", "Bash(npx remotion *)", "Bash(npx tsx *)", "Bash(npx tsc*)",
+      "Bash(ffmpeg *)", "Bash(ffprobe *)", "Bash(convert *)", "Bash(montage *)", "Bash(sox *)",
+      "Bash(python3 *)", "Bash(jq *)", "Bash(git status*)", "Bash(git add *)", "Bash(git commit *)", "Bash(git push *)", "Bash(git log *)"
+    ],
+    "deny": [
+      "Read(./node_modules/**)", "Read(./out/**)", "Read(./audio/**)", "Read(./work/*/chunks/**)", "Read(./work/*/logs/**)"
+    ]
+  }
+}
